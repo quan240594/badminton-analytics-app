@@ -46542,8 +46542,12 @@
         "event_id": "23",
         "name": "HE-D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "506"
+          ]
+        ]
       },
       {
         "event_id": "18",
@@ -46626,10 +46630,16 @@
         "event_id": "10",
         "name": "HD D",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "501"
+          ],
+          [
+            "506"
+          ],
+          [
+            "508"
           ]
         ]
       },
@@ -46674,10 +46684,14 @@
         "event_id": "11",
         "name": "DD D",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
+            "505",
             "495"
+          ],
+          [
+            "507"
           ]
         ]
       },
@@ -46731,12 +46745,20 @@
         "event_id": "12",
         "name": "GD D",
         "draws": 0,
-        "entries": 2,
+        "entries": 4,
         "participants": [
           [
-            "501"
+            "505"
           ],
           [
+            "501",
+            "507"
+          ],
+          [
+            "506"
+          ],
+          [
+            "508",
             "495"
           ]
         ]
@@ -46744,6 +46766,11 @@
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "505",
+        "name": "Bastiaans, Sandra"
+      },
       {
         "country": null,
         "player_id": "494",
@@ -46761,6 +46788,11 @@
       },
       {
         "country": null,
+        "player_id": "506",
+        "name": "Kroeze, Zadok"
+      },
+      {
+        "country": null,
         "player_id": "495",
         "name": "Langeweg, Manuela"
       },
@@ -46768,6 +46800,11 @@
         "country": null,
         "player_id": "496",
         "name": "Langeweg, Petra"
+      },
+      {
+        "country": null,
+        "player_id": "507",
+        "name": "Lijten, Marlies"
       },
       {
         "country": null,
@@ -46793,6 +46830,11 @@
         "country": null,
         "player_id": "493",
         "name": "Rutjens, Jasper"
+      },
+      {
+        "country": null,
+        "player_id": "508",
+        "name": "Verheijen, Eric"
       },
       {
         "country": null,
