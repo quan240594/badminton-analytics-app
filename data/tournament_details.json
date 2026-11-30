@@ -42160,8 +42160,12 @@
         "event_id": "1",
         "name": "Jongens Enkel A",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "3",
@@ -42192,10 +42196,13 @@
         "event_id": "8",
         "name": "Enkel C",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "2"
+          ],
+          [
+            "8"
           ]
         ]
       },
@@ -42203,10 +42210,22 @@
         "event_id": "10",
         "name": "Enkel D",
         "draws": 0,
-        "entries": 1,
+        "entries": 5,
         "participants": [
           [
+            "5"
+          ],
+          [
+            "6"
+          ],
+          [
             "3"
+          ],
+          [
+            "9"
+          ],
+          [
+            "10"
           ]
         ]
       },
@@ -42214,8 +42233,12 @@
         "event_id": "6",
         "name": "Jongens Dubbel A",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "7",
@@ -42242,12 +42265,38 @@
         "event_id": "11",
         "name": "Dubbel D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "5"
+          ],
+          [
+            "6"
+          ],
+          [
+            "9",
+            "10"
+          ]
+        ]
       }
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "5",
+        "name": "Agarkar, Om"
+      },
+      {
+        "country": null,
+        "player_id": "6",
+        "name": "Cheung, Jayden"
+      },
+      {
+        "country": null,
+        "player_id": "7",
+        "name": "Eck, Flynn van"
+      },
       {
         "country": null,
         "player_id": "1",
@@ -42260,8 +42309,23 @@
       },
       {
         "country": null,
+        "player_id": "8",
+        "name": "Stap, Roman"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "Vijver, Elliot van de"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "Wong, Nathan"
+      },
+      {
+        "country": null,
+        "player_id": "10",
+        "name": "Yan, Hengjie"
       }
     ]
   },
