@@ -33292,9 +33292,15 @@
       {
         "event_id": "6",
         "name": "HE5",
-        "draws": 10,
-        "entries": 27,
+        "draws": 9,
+        "entries": 25,
         "participants": [
+          [
+            "139"
+          ],
+          [
+            "134"
+          ],
           [
             "20"
           ],
@@ -33309,9 +33315,6 @@
           ],
           [
             "12"
-          ],
-          [
-            "136"
           ],
           [
             "103"
@@ -33332,9 +33335,6 @@
             "92"
           ],
           [
-            "139"
-          ],
-          [
             "122"
           ],
           [
@@ -33345,9 +33345,6 @@
           ],
           [
             "81"
-          ],
-          [
-            "142"
           ],
           [
             "84"
@@ -33365,16 +33362,13 @@
             "97"
           ],
           [
-            "156"
-          ],
-          [
-            "134"
-          ],
-          [
             "73"
           ],
           [
             "127"
+          ],
+          [
+            "136"
           ]
         ]
       },
@@ -33382,8 +33376,17 @@
         "event_id": "11",
         "name": "HE7",
         "draws": 9,
-        "entries": 26,
+        "entries": 24,
         "participants": [
+          [
+            "141"
+          ],
+          [
+            "138"
+          ],
+          [
+            "137"
+          ],
           [
             "128"
           ],
@@ -33400,28 +33403,25 @@
             "45"
           ],
           [
-            "138"
-          ],
-          [
             "64"
           ],
           [
             "2"
           ],
           [
-            "30"
+            "158"
           ],
           [
-            "137"
+            "30"
           ],
           [
             "86"
           ],
           [
-            "77"
+            "156"
           ],
           [
-            "148"
+            "77"
           ],
           [
             "16"
@@ -33449,18 +33449,6 @@
           ],
           [
             "129"
-          ],
-          [
-            "25"
-          ],
-          [
-            "141"
-          ],
-          [
-            "158"
-          ],
-          [
-            "156"
           ]
         ]
       },
@@ -33526,6 +33514,9 @@
             "147"
           ],
           [
+            "146"
+          ],
+          [
             "1"
           ],
           [
@@ -33536,9 +33527,6 @@
           ],
           [
             "98"
-          ],
-          [
-            "146"
           ],
           [
             "48"
@@ -33585,7 +33573,7 @@
         "event_id": "8",
         "name": "MD5",
         "draws": 7,
-        "entries": 21,
+        "entries": 20,
         "participants": [
           [
             "88",
@@ -33604,12 +33592,12 @@
             "103"
           ],
           [
-            "46",
-            "9"
+            "42",
+            "70"
           ],
           [
-            "42",
-            "142"
+            "46",
+            "9"
           ],
           [
             "97",
@@ -33618,10 +33606,6 @@
           [
             "29",
             "44"
-          ],
-          [
-            "61",
-            "70"
           ],
           [
             "7",
@@ -33679,6 +33663,10 @@
         "entries": 12,
         "participants": [
           [
+            "132",
+            "140"
+          ],
+          [
             "128",
             "110"
           ],
@@ -33703,10 +33691,6 @@
             "113"
           ],
           [
-            "148",
-            "25"
-          ],
-          [
             "28",
             "133"
           ],
@@ -33719,8 +33703,8 @@
             "153"
           ],
           [
-            "132",
-            "140"
+            "167",
+            "168"
           ],
           [
             "129",
@@ -33791,16 +33775,16 @@
         "entries": 4,
         "participants": [
           [
+            "150",
+            "151"
+          ],
+          [
             "75",
             "1"
           ],
           [
             "124",
             "112"
-          ],
-          [
-            "150",
-            "151"
           ],
           [
             "59",
@@ -33916,7 +33900,7 @@
         "event_id": "15",
         "name": "GD7",
         "draws": 7,
-        "entries": 20,
+        "entries": 19,
         "participants": [
           [
             "139",
@@ -33993,9 +33977,6 @@
           [
             "160",
             "159"
-          ],
-          [
-            "61"
           ]
         ]
       }
@@ -34034,15 +34015,15 @@
         "loser_round": null
       },
       {
-        "draw_id": "43",
+        "draw_id": "106",
         "name": "HE5",
-        "size": 16,
+        "size": 8,
         "type": "Afvalschema",
         "stage": "Playoff",
         "loser_round": null
       },
       {
-        "draw_id": "34",
+        "draw_id": "98",
         "name": "HE5 - Groep A",
         "size": 3,
         "type": "Poule",
@@ -34050,7 +34031,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "35",
+        "draw_id": "99",
         "name": "HE5 - Groep B",
         "size": 3,
         "type": "Poule",
@@ -34058,7 +34039,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "36",
+        "draw_id": "100",
         "name": "HE5 - Groep C",
         "size": 3,
         "type": "Poule",
@@ -34066,7 +34047,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "37",
+        "draw_id": "101",
         "name": "HE5 - Groep D",
         "size": 3,
         "type": "Poule",
@@ -34074,7 +34055,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "38",
+        "draw_id": "102",
         "name": "HE5 - Groep E",
         "size": 3,
         "type": "Poule",
@@ -34082,7 +34063,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "39",
+        "draw_id": "103",
         "name": "HE5 - Groep F",
         "size": 3,
         "type": "Poule",
@@ -34090,7 +34071,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "40",
+        "draw_id": "104",
         "name": "HE5 - Groep G",
         "size": 3,
         "type": "Poule",
@@ -34098,16 +34079,8 @@
         "loser_round": null
       },
       {
-        "draw_id": "41",
+        "draw_id": "105",
         "name": "HE5 - Groep H",
-        "size": 3,
-        "type": "Poule",
-        "stage": "Hoofdschema",
-        "loser_round": null
-      },
-      {
-        "draw_id": "42",
-        "name": "HE5 - Groep I",
         "size": 3,
         "type": "Poule",
         "stage": "Hoofdschema",
@@ -34316,7 +34289,7 @@
       {
         "draw_id": "95",
         "name": "MD5 - Groep E",
-        "size": 4,
+        "size": 3,
         "type": "Poule",
         "stage": "Hoofdschema",
         "loser_round": null
@@ -34891,11 +34864,6 @@
       },
       {
         "country": null,
-        "player_id": "61",
-        "name": "Kumar, Pulin"
-      },
-      {
-        "country": null,
         "player_id": "138",
         "name": "Kwatra, Gaurav"
       },
@@ -34926,11 +34894,6 @@
       },
       {
         "country": null,
-        "player_id": "148",
-        "name": "Leng, Dylan de"
-      },
-      {
-        "country": null,
         "player_id": "96",
         "name": "Liu, Wenxi"
       },
@@ -34941,8 +34904,18 @@
       },
       {
         "country": null,
+        "player_id": "167",
+        "name": "Luk, Jonathan"
+      },
+      {
+        "country": null,
         "player_id": "62",
         "name": "Malonda, Fabiënne"
+      },
+      {
+        "country": null,
+        "player_id": "168",
+        "name": "Man, Jayden"
       },
       {
         "country": null,
@@ -35106,11 +35079,6 @@
       },
       {
         "country": null,
-        "player_id": "25",
-        "name": "Sharma, Ahaan"
-      },
-      {
-        "country": null,
         "player_id": "101",
         "name": "Sharma, Dhriti"
       },
@@ -35228,11 +35196,6 @@
         "country": null,
         "player_id": "151",
         "name": "Tsang, Winnie"
-      },
-      {
-        "country": null,
-        "player_id": "142",
-        "name": "Velden, Joost van der"
       },
       {
         "country": null,
