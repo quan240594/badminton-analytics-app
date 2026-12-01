@@ -46411,8 +46411,13 @@
         "event_id": "5",
         "name": "GD B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "313",
+            "314"
+          ]
+        ]
       }
     ],
     "draws": [],
@@ -46426,6 +46431,11 @@
         "country": "NED",
         "player_id": "308",
         "name": "Kooistra, Christine"
+      },
+      {
+        "country": null,
+        "player_id": "314",
+        "name": "Lo, Tommy"
       },
       {
         "country": "NED",
@@ -46451,6 +46461,11 @@
         "country": "NED",
         "player_id": "306",
         "name": "Tempelman, Jos"
+      },
+      {
+        "country": null,
+        "player_id": "313",
+        "name": "Wilde, Milla de"
       }
     ]
   },
