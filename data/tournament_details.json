@@ -14090,27 +14090,27 @@
       {
         "event_id": "8",
         "name": "Dubbel Zilver",
-        "draws": 0,
+        "draws": 2,
         "entries": 5,
         "participants": [
           [
-            "8",
-            "15"
+            "7",
+            "18"
           ],
           [
             "31"
           ],
           [
-            "17",
-            "6"
+            "6",
+            "17"
           ],
           [
-            "11",
-            "30"
+            "15",
+            "8"
           ],
           [
-            "18",
-            "7"
+            "30",
+            "11"
           ]
         ]
       },
@@ -14118,21 +14118,14 @@
         "event_id": "2",
         "name": "Dubbel Goud",
         "draws": 0,
-        "entries": 6,
+        "entries": 4,
         "participants": [
           [
             "5",
             "25"
           ],
           [
-            "24",
-            "29"
-          ],
-          [
             "16"
-          ],
-          [
-            "36"
           ],
           [
             "9",
@@ -14147,12 +14140,16 @@
       {
         "event_id": "3",
         "name": "Dubbel Goud Recreant",
-        "draws": 0,
-        "entries": 5,
+        "draws": 2,
+        "entries": 6,
         "participants": [
           [
             "32",
             "2"
+          ],
+          [
+            "24",
+            "29"
           ],
           [
             "19",
@@ -14163,7 +14160,8 @@
             "23"
           ],
           [
-            "20"
+            "20",
+            "36"
           ],
           [
             "10",
@@ -14172,26 +14170,11 @@
         ]
       },
       {
-        "event_id": "4",
-        "name": "Dubbel C",
-        "draws": 0,
-        "entries": 1,
-        "participants": [
-          [
-            "13",
-            "14"
-          ]
-        ]
-      },
-      {
         "event_id": "6",
         "name": "Dubbel D",
         "draws": 0,
-        "entries": 3,
+        "entries": 2,
         "participants": [
-          [
-            "34"
-          ],
           [
             "33"
           ],
@@ -14212,9 +14195,58 @@
             "21"
           ]
         ]
+      },
+      {
+        "event_id": "4",
+        "name": "Dubbel C",
+        "draws": 0,
+        "entries": 2,
+        "participants": [
+          [
+            "34",
+            "37"
+          ],
+          [
+            "13",
+            "14"
+          ]
+        ]
       }
     ],
-    "draws": [],
+    "draws": [
+      {
+        "draw_id": "2",
+        "name": "Dubbel Zilver",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Extra",
+        "loser_round": null
+      },
+      {
+        "draw_id": "1",
+        "name": "Dubbel Zilver",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "4",
+        "name": "Dubbel Goud Recreant",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Extra",
+        "loser_round": null
+      },
+      {
+        "draw_id": "3",
+        "name": "Dubbel Goud Recreant",
+        "size": 6,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      }
+    ],
     "entries": [
       {
         "country": null,
@@ -14340,6 +14372,11 @@
         "country": null,
         "player_id": "15",
         "name": "Schooneman, Rimke"
+      },
+      {
+        "country": null,
+        "player_id": "37",
+        "name": "Schreuder, Beau"
       },
       {
         "country": null,
