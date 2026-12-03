@@ -44038,13 +44038,16 @@
         "event_id": "21",
         "name": "Rol ME A",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "2"
           ],
           [
             "1"
+          ],
+          [
+            "11"
           ]
         ]
       },
@@ -44087,20 +44090,27 @@
         "event_id": "46",
         "name": "Staand ME C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "10"
+          ]
+        ]
       },
       {
         "event_id": "25",
         "name": "Rol GD A",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "2"
           ],
           [
             "3"
+          ],
+          [
+            "11"
           ]
         ]
       },
@@ -44156,8 +44166,12 @@
         "event_id": "56",
         "name": "Staand GD C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "10"
+          ]
+        ]
       }
     ],
     "draws": [],
@@ -44204,8 +44218,18 @@
       },
       {
         "country": "NED",
+        "player_id": "10",
+        "name": "VELLINGA, Patrick"
+      },
+      {
+        "country": "NED",
         "player_id": "6",
         "name": "WEIJDEN, Jareth van der"
+      },
+      {
+        "country": "NED",
+        "player_id": "11",
+        "name": "WIGINK, Mike"
       }
     ]
   },
