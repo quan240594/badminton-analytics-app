@@ -47534,10 +47534,13 @@
         "event_id": "1",
         "name": "Rol ME A",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "2"
+          ],
+          [
+            "5"
           ]
         ]
       },
@@ -47604,8 +47607,8 @@
         "entries": 1,
         "participants": [
           [
-            "4",
-            "3"
+            "3",
+            "4"
           ]
         ]
       },
@@ -47627,8 +47630,12 @@
         "event_id": "3",
         "name": "Rol MD A",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "7",
@@ -47691,6 +47698,11 @@
         "country": "BEL",
         "player_id": "2",
         "name": "SEYS, Rudi"
+      },
+      {
+        "country": "NED",
+        "player_id": "5",
+        "name": "WIGINK, Mike"
       }
     ]
   },
