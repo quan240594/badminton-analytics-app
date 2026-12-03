@@ -46871,10 +46871,16 @@
         "event_id": "17",
         "name": "HE-A",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "502"
+          ],
+          [
+            "510"
+          ],
+          [
+            "515"
           ]
         ]
       },
@@ -46882,8 +46888,15 @@
         "event_id": "19",
         "name": "HE-B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "509"
+          ],
+          [
+            "512"
+          ]
+        ]
       },
       {
         "event_id": "21",
@@ -46942,8 +46955,12 @@
         "event_id": "22",
         "name": "DE-C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "511"
+          ]
+        ]
       },
       {
         "event_id": "24",
@@ -46960,10 +46977,16 @@
         "event_id": "1",
         "name": "HD A",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "502"
+          ],
+          [
+            "510"
+          ],
+          [
+            "515"
           ]
         ]
       },
@@ -46971,8 +46994,15 @@
         "event_id": "4",
         "name": "HD B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "509"
+          ],
+          [
+            "512"
+          ]
+        ]
       },
       {
         "event_id": "15",
@@ -47014,10 +47044,14 @@
         "event_id": "2",
         "name": "DD A",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
+            "513",
             "503"
+          ],
+          [
+            "514"
           ]
         ]
       },
@@ -47066,11 +47100,21 @@
         "event_id": "3",
         "name": "GD A",
         "draws": 0,
-        "entries": 1,
+        "entries": 4,
         "participants": [
+          [
+            "513"
+          ],
           [
             "502",
             "503"
+          ],
+          [
+            "510",
+            "514"
+          ],
+          [
+            "515"
           ]
         ]
       },
@@ -47078,7 +47122,7 @@
         "event_id": "6",
         "name": "GD B",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "498",
@@ -47086,6 +47130,9 @@
           ],
           [
             "504"
+          ],
+          [
+            "512"
           ]
         ]
       },
@@ -47093,11 +47140,14 @@
         "event_id": "16",
         "name": "GD C",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "497",
             "494"
+          ],
+          [
+            "511"
           ],
           [
             "493"
@@ -47140,6 +47190,11 @@
       },
       {
         "country": null,
+        "player_id": "513",
+        "name": "Delsing, Anouk"
+      },
+      {
+        "country": null,
         "player_id": "494",
         "name": "Faaij, Marichelle"
       },
@@ -47147,6 +47202,16 @@
         "country": null,
         "player_id": "501",
         "name": "Gouw, Mark de"
+      },
+      {
+        "country": null,
+        "player_id": "509",
+        "name": "Groot, David de"
+      },
+      {
+        "country": null,
+        "player_id": "514",
+        "name": "Jacobs, Elin"
       },
       {
         "country": null,
@@ -47190,6 +47255,16 @@
       },
       {
         "country": null,
+        "player_id": "510",
+        "name": "Pol, Cas van de"
+      },
+      {
+        "country": null,
+        "player_id": "511",
+        "name": "Rijzewijk, Evelien van"
+      },
+      {
+        "country": null,
         "player_id": "498",
         "name": "Rutjens, Daan"
       },
@@ -47217,6 +47292,16 @@
         "country": null,
         "player_id": "504",
         "name": "Verwegen, Lotte"
+      },
+      {
+        "country": null,
+        "player_id": "515",
+        "name": "Vijfeijken, Wouter Van"
+      },
+      {
+        "country": null,
+        "player_id": "512",
+        "name": "Vondervoort, Jorg vd"
       }
     ]
   },
