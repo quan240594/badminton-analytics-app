@@ -47050,8 +47050,11 @@
         "event_id": "15",
         "name": "HD C",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
+          [
+            "518"
+          ],
           [
             "492",
             "493"
@@ -47093,7 +47096,8 @@
             "503"
           ],
           [
-            "514"
+            "514",
+            "516"
           ]
         ]
       },
@@ -47127,11 +47131,14 @@
         "event_id": "11",
         "name": "DD D",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "505",
             "495"
+          ],
+          [
+            "517"
           ],
           [
             "507"
@@ -47156,7 +47163,8 @@
             "514"
           ],
           [
-            "515"
+            "515",
+            "516"
           ]
         ]
       },
@@ -47182,8 +47190,11 @@
         "event_id": "16",
         "name": "GD C",
         "draws": 0,
-        "entries": 4,
+        "entries": 5,
         "participants": [
+          [
+            "518"
+          ],
           [
             "497",
             "494"
@@ -47214,7 +47225,8 @@
             "507"
           ],
           [
-            "506"
+            "506",
+            "517"
           ],
           [
             "508",
@@ -47225,6 +47237,11 @@
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "518",
+        "name": "Bakker, Bram"
+      },
       {
         "country": null,
         "player_id": "505",
@@ -47254,6 +47271,11 @@
         "country": null,
         "player_id": "514",
         "name": "Jacobs, Elin"
+      },
+      {
+        "country": null,
+        "player_id": "517",
+        "name": "Kampen, Jinthe"
       },
       {
         "country": null,
@@ -47334,6 +47356,11 @@
         "country": null,
         "player_id": "504",
         "name": "Verwegen, Lotte"
+      },
+      {
+        "country": null,
+        "player_id": "516",
+        "name": "Vijfeijken, Isa van"
       },
       {
         "country": null,
