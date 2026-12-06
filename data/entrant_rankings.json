@@ -1149,6 +1149,7 @@
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:2": "833902",
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:3": "50022991",
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:4": "5007157",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:5": "4993950",
   "55B9AB89-A741-44C4-A9D3-C27FB78F4457:10": "5000671",
   "55B9AB89-A741-44C4-A9D3-C27FB78F4457:11": "5000670",
   "55B9AB89-A741-44C4-A9D3-C27FB78F4457:12": "618854",
@@ -26235,26 +26236,26 @@
    }
   },
   "4993950": {
-   "fetched_at": "2026-11-18T18:08:50+00:00",
+   "fetched_at": "2026-12-06T00:58:18+00:00",
    "guid": "8F88E2E8-A854-4ED8-B358-DCB158374A55",
    "ranking": {
     "doubles": {
      "points": 2664,
-     "rank": 252
+     "rank": 245
     },
     "mixed": {
-     "points": 1302,
-     "rank": 1198
+     "points": 1381,
+     "rank": 1076
     },
     "singles": {
-     "points": 1659,
-     "rank": 413
+     "points": 1606,
+     "rank": 423
     }
    },
    "stats": {
     "doubles": {
      "career": {
-      "losses": 108,
+      "losses": 109,
       "wins": 169
      },
      "thisYear": {
@@ -26264,17 +26265,17 @@
     },
     "mixed": {
      "career": {
-      "losses": 60,
+      "losses": 61,
       "wins": 78
      },
      "thisYear": {
-      "losses": 9,
+      "losses": 10,
       "wins": 11
      }
     },
     "singles": {
      "career": {
-      "losses": 100,
+      "losses": 101,
       "wins": 140
      },
      "thisYear": {
@@ -26284,33 +26285,33 @@
     },
     "total": {
      "career": {
-      "losses": 268,
+      "losses": 271,
       "wins": 387
      },
      "form": [
       {
-       "date": "2026-10-30",
+       "date": "2026-11-14",
+       "won": true
+      },
+      {
+       "date": "2026-11-14",
+       "won": true
+      },
+      {
+       "date": "2026-11-21",
        "won": false
       },
       {
-       "date": "2026-11-01",
-       "won": true
+       "date": "2026-11-27",
+       "won": false
       },
       {
-       "date": "2026-11-01",
-       "won": true
-      },
-      {
-       "date": "2026-11-14",
-       "won": true
-      },
-      {
-       "date": "2026-11-14",
-       "won": true
+       "date": "2026-11-27",
+       "won": false
       }
      ],
      "thisYear": {
-      "losses": 38,
+      "losses": 39,
       "wins": 43
      }
     }
