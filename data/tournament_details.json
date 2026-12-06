@@ -14117,14 +14117,18 @@
         "event_id": "8",
         "name": "Dubbel Zilver",
         "draws": 2,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "7",
             "18"
           ],
           [
-            "31"
+            "45",
+            "44"
+          ],
+          [
+            "46"
           ],
           [
             "6",
@@ -14141,33 +14145,10 @@
         ]
       },
       {
-        "event_id": "2",
-        "name": "Dubbel Goud",
-        "draws": 0,
-        "entries": 4,
-        "participants": [
-          [
-            "5",
-            "25"
-          ],
-          [
-            "16"
-          ],
-          [
-            "9",
-            "12"
-          ],
-          [
-            "26",
-            "27"
-          ]
-        ]
-      },
-      {
         "event_id": "3",
-        "name": "Dubbel Goud Recreant",
+        "name": "Dubbel Goud Poule 1",
         "draws": 2,
-        "entries": 6,
+        "entries": 5,
         "participants": [
           [
             "32",
@@ -14176,10 +14157,6 @@
           [
             "24",
             "29"
-          ],
-          [
-            "19",
-            "4"
           ],
           [
             "3",
@@ -14196,13 +14173,49 @@
         ]
       },
       {
+        "event_id": "2",
+        "name": "Dubbel Goud Poule 2",
+        "draws": 0,
+        "entries": 5,
+        "participants": [
+          [
+            "4",
+            "19"
+          ],
+          [
+            "16"
+          ],
+          [
+            "9",
+            "12"
+          ],
+          [
+            "26",
+            "27"
+          ],
+          [
+            "25",
+            "5"
+          ]
+        ]
+      },
+      {
         "event_id": "6",
         "name": "Dubbel D",
         "draws": 0,
-        "entries": 2,
+        "entries": 4,
         "participants": [
           [
-            "33"
+            "43",
+            "42"
+          ],
+          [
+            "41",
+            "40"
+          ],
+          [
+            "33",
+            "39"
           ],
           [
             "1",
@@ -14257,7 +14270,7 @@
       },
       {
         "draw_id": "4",
-        "name": "Dubbel Goud Recreant",
+        "name": "Dubbel Goud Poule 1 - Dubbel Goud Recreant",
         "size": 2,
         "type": "Afvalschema",
         "stage": "Extra",
@@ -14265,7 +14278,7 @@
       },
       {
         "draw_id": "3",
-        "name": "Dubbel Goud Recreant",
+        "name": "Dubbel Goud Poule 1 - Dubbel Goud Recreant",
         "size": 6,
         "type": "Poule",
         "stage": "Hoofdschema",
@@ -14273,6 +14286,11 @@
       }
     ],
     "entries": [
+      {
+        "country": null,
+        "player_id": "43",
+        "name": "-, Jomairo"
+      },
       {
         "country": null,
         "player_id": "8",
@@ -14310,13 +14328,18 @@
       },
       {
         "country": null,
+        "player_id": "42",
+        "name": "Bunschoten, Vajenne"
+      },
+      {
+        "country": null,
         "player_id": "24",
         "name": "Gracht, Cas vd"
       },
       {
         "country": null,
-        "player_id": "31",
-        "name": "Groot, Mees"
+        "player_id": "39",
+        "name": "Havelia, Katya"
       },
       {
         "country": null,
@@ -14325,8 +14348,18 @@
       },
       {
         "country": null,
+        "player_id": "41",
+        "name": "Jelgerhuis, Jayden"
+      },
+      {
+        "country": null,
         "player_id": "4",
         "name": "Jong, Jamie de"
+      },
+      {
+        "country": null,
+        "player_id": "44",
+        "name": "Klooster, Suzanne"
       },
       {
         "country": null,
@@ -14340,6 +14373,11 @@
       },
       {
         "country": null,
+        "player_id": "45",
+        "name": "Kramer, Matilda"
+      },
+      {
+        "country": null,
         "player_id": "21",
         "name": "Kunt, Ilayda"
       },
@@ -14347,6 +14385,11 @@
         "country": null,
         "player_id": "36",
         "name": "Le, Arya"
+      },
+      {
+        "country": null,
+        "player_id": "46",
+        "name": "Louter, Alicia"
       },
       {
         "country": null,
@@ -14432,6 +14475,11 @@
         "country": null,
         "player_id": "11",
         "name": "Sollie, Thomas"
+      },
+      {
+        "country": null,
+        "player_id": "40",
+        "name": "Stringer, Manou"
       },
       {
         "country": null,
