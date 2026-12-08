@@ -184474,6 +184474,178 @@
           "played_at": "zo 13-12-2026 16:05"
         }
       ]
+    },
+    "24": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "32",
+              "name": "Aniek De GEUS"
+            },
+            {
+              "player_id": "13",
+              "name": "Michelle TANG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "21",
+              "name": "Emmelie DROST"
+            },
+            {
+              "player_id": "22",
+              "name": "Nina DROST"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "42",
+              "name": "Mila de LANDGRAAF"
+            },
+            {
+              "player_id": "44",
+              "name": "Liv ZURK"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "548",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "21",
+                  "name": "Emmelie DROST"
+                },
+                {
+                  "player_id": "22",
+                  "name": "Nina DROST"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "42",
+                  "name": "Mila de LANDGRAAF"
+                },
+                {
+                  "player_id": "44",
+                  "name": "Liv ZURK"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 09:00"
+        },
+        {
+          "match_id": "545",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "32",
+                  "name": "Aniek De GEUS",
+                  "seed": 1
+                },
+                {
+                  "player_id": "13",
+                  "name": "Michelle TANG",
+                  "member_id": "22392"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "21",
+                  "name": "Emmelie DROST"
+                },
+                {
+                  "player_id": "22",
+                  "name": "Nina DROST"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 10:45"
+        },
+        {
+          "match_id": "547",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "32",
+                  "name": "Aniek De GEUS",
+                  "seed": 1
+                },
+                {
+                  "player_id": "13",
+                  "name": "Michelle TANG",
+                  "member_id": "22392"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "42",
+                  "name": "Mila de LANDGRAAF"
+                },
+                {
+                  "player_id": "44",
+                  "name": "Liv ZURK"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 12:30"
+        }
+      ]
     }
   },
   "50195A54-B89F-4FA5-9F9F-532CE2CE81D7": {
