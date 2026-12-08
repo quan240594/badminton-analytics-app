@@ -46189,20 +46189,30 @@
         "event_id": "20",
         "name": "Opstap Dubbel Maxi",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "53"
+          ],
+          [
+            "29"
+          ]
+        ]
       },
       {
         "event_id": "18",
         "name": "Opstap Enkel Maxi",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "37"
           ],
           [
             "6"
+          ],
+          [
+            "29"
           ]
         ]
       },
@@ -46210,7 +46220,7 @@
         "event_id": "17",
         "name": "Opstap Enkel Mini",
         "draws": 0,
-        "entries": 6,
+        "entries": 5,
         "participants": [
           [
             "48"
@@ -46225,9 +46235,6 @@
             "42"
           ],
           [
-            "29"
-          ],
-          [
             "23"
           ]
         ]
@@ -46236,7 +46243,7 @@
         "event_id": "19",
         "name": "Opstap Dubbel Mini",
         "draws": 0,
-        "entries": 5,
+        "entries": 4,
         "participants": [
           [
             "5",
@@ -46248,9 +46255,6 @@
           [
             "33",
             "42"
-          ],
-          [
-            "29"
           ],
           [
             "23"
@@ -46320,8 +46324,11 @@
         "event_id": "5",
         "name": "JE U15",
         "draws": 0,
-        "entries": 6,
+        "entries": 7,
         "participants": [
+          [
+            "49"
+          ],
           [
             "1"
           ],
@@ -46346,13 +46353,19 @@
         "event_id": "6",
         "name": "ME U15",
         "draws": 0,
-        "entries": 4,
+        "entries": 6,
         "participants": [
           [
             "38"
           ],
           [
+            "50"
+          ],
+          [
             "44"
+          ],
+          [
+            "52"
           ],
           [
             "28"
@@ -46398,10 +46411,14 @@
         "event_id": "8",
         "name": "MD U15",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "38"
+          ],
+          [
+            "50",
+            "52"
           ],
           [
             "44",
@@ -46538,11 +46555,15 @@
         "event_id": "15",
         "name": "JD U19",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "26",
             "40"
+          ],
+          [
+            "49",
+            "51"
           ],
           [
             "8",
@@ -46607,6 +46628,11 @@
       },
       {
         "country": null,
+        "player_id": "49",
+        "name": "Eijsink, Bram"
+      },
+      {
+        "country": null,
         "player_id": "24",
         "name": "Gateshka, Eva"
       },
@@ -46624,6 +46650,11 @@
         "country": null,
         "player_id": "38",
         "name": "Hayen, Hanne"
+      },
+      {
+        "country": null,
+        "player_id": "50",
+        "name": "Horsthuis, Iris"
       },
       {
         "country": null,
@@ -46702,6 +46733,11 @@
       },
       {
         "country": null,
+        "player_id": "53",
+        "name": "Rienks, Else"
+      },
+      {
+        "country": null,
         "player_id": "43",
         "name": "Ruitenberg, Cas"
       },
@@ -46712,8 +46748,18 @@
       },
       {
         "country": null,
+        "player_id": "51",
+        "name": "Schoonhoven, Jesper van"
+      },
+      {
+        "country": null,
         "player_id": "34",
         "name": "Schopbarteld, Esmee"
+      },
+      {
+        "country": null,
+        "player_id": "52",
+        "name": "Slots, Lynn"
       },
       {
         "country": null,
