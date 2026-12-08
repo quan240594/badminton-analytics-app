@@ -182928,6 +182928,238 @@
           "played_at": "zo 13-12-2026 13:05"
         }
       ]
+    },
+    "18": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "8",
+              "name": "Marcel van der LAAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "35",
+              "name": "Sietze LOOPSTRA"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "34",
+              "name": "Wouter KOOREVAAR"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "20",
+              "name": "Ronald van DIJK"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "431",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Sietze LOOPSTRA"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Wouter KOOREVAAR"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 10:10"
+        },
+        {
+          "match_id": "433",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Marcel van der LAAN",
+                  "seed": 4,
+                  "member_id": "2163"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "20",
+                  "name": "Ronald van DIJK"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 10:10"
+        },
+        {
+          "match_id": "427",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Marcel van der LAAN",
+                  "seed": 4,
+                  "member_id": "2163"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Sietze LOOPSTRA"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 11:55"
+        },
+        {
+          "match_id": "435",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Wouter KOOREVAAR"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "20",
+                  "name": "Ronald van DIJK"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 11:55"
+        },
+        {
+          "match_id": "430",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Marcel van der LAAN",
+                  "seed": 4,
+                  "member_id": "2163"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Wouter KOOREVAAR"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 13:40"
+        },
+        {
+          "match_id": "434",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Sietze LOOPSTRA"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "20",
+                  "name": "Ronald van DIJK"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "zo 13-12-2026 13:40"
+        }
+      ]
     }
   },
   "50195A54-B89F-4FA5-9F9F-532CE2CE81D7": {
