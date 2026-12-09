@@ -51207,29 +51207,69 @@
         "event_id": "1",
         "name": "ME 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "8"
+          ],
+          [
+            "4"
+          ]
+        ]
       },
       {
         "event_id": "6",
         "name": "ME 3",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "15"
+          ],
+          [
+            "19"
+          ],
+          [
+            "23"
+          ]
+        ]
       },
       {
         "event_id": "11",
         "name": "ME 5",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "16"
+          ],
+          [
+            "13"
+          ],
+          [
+            "9"
+          ]
+        ]
       },
       {
         "event_id": "17",
         "name": "ME 7",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 4,
+        "participants": [
+          [
+            "11"
+          ],
+          [
+            "18"
+          ],
+          [
+            "7"
+          ],
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "2",
@@ -51242,22 +51282,40 @@
         "event_id": "7",
         "name": "VE 3",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "17"
+          ]
+        ]
       },
       {
         "event_id": "12",
         "name": "VE 5",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "2"
+          ],
+          [
+            "10"
+          ]
+        ]
       },
       {
         "event_id": "18",
         "name": "VE 7",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "1"
+          ],
+          [
+            "6"
+          ]
+        ]
       },
       {
         "event_id": "3",
@@ -51270,22 +51328,43 @@
         "event_id": "8",
         "name": "MD 3",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "12"
+          ],
+          [
+            "19"
+          ]
+        ]
       },
       {
         "event_id": "13",
         "name": "MD 5",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "3",
+            "16"
+          ]
+        ]
       },
       {
         "event_id": "19",
         "name": "MD 7",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "11",
+            "18"
+          ],
+          [
+            "7",
+            "9"
+          ]
+        ]
       },
       {
         "event_id": "4",
@@ -51298,15 +51377,32 @@
         "event_id": "9",
         "name": "VD 3",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "17",
+            "21"
+          ],
+          [
+            "14",
+            "22"
+          ]
+        ]
       },
       {
         "event_id": "14",
         "name": "VD 5",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "2",
+            "20"
+          ],
+          [
+            "10"
+          ]
+        ]
       },
       {
         "event_id": "20",
@@ -51326,26 +51422,166 @@
         "event_id": "10",
         "name": "GD 3",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "8",
+            "21"
+          ],
+          [
+            "15",
+            "14"
+          ],
+          [
+            "12"
+          ]
+        ]
       },
       {
         "event_id": "15",
         "name": "GD 5",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "3"
+          ]
+        ]
       },
       {
         "event_id": "21",
         "name": "GD 7",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "1"
+          ],
+          [
+            "5",
+            "6"
+          ]
+        ]
       }
     ],
     "draws": [],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "1",
+        "name": "Akhylbek, Zere"
+      },
+      {
+        "country": null,
+        "player_id": "2",
+        "name": "Blaauw, Mariëlle"
+      },
+      {
+        "country": null,
+        "player_id": "3",
+        "name": "Chen, Maikel Jia"
+      },
+      {
+        "country": null,
+        "player_id": "4",
+        "name": "Cheung, Jun Lim"
+      },
+      {
+        "country": null,
+        "player_id": "5",
+        "name": "Eck, Flynn van"
+      },
+      {
+        "country": null,
+        "player_id": "6",
+        "name": "Gemerden, Renate van"
+      },
+      {
+        "country": null,
+        "player_id": "7",
+        "name": "Graaf, Dylan de"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Graaf, Jason de"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "Graaf, Paul de"
+      },
+      {
+        "country": null,
+        "player_id": "10",
+        "name": "Harsha, Aditi"
+      },
+      {
+        "country": null,
+        "player_id": "11",
+        "name": "Kleijwegt, Brian"
+      },
+      {
+        "country": null,
+        "player_id": "12",
+        "name": "Klink, Daan van"
+      },
+      {
+        "country": null,
+        "player_id": "13",
+        "name": "Kooijman, Kevin"
+      },
+      {
+        "country": null,
+        "player_id": "14",
+        "name": "Kuiper, Marieke"
+      },
+      {
+        "country": null,
+        "player_id": "15",
+        "name": "Lee, Remco van der"
+      },
+      {
+        "country": null,
+        "player_id": "16",
+        "name": "Li, Sunny Zi Cheng"
+      },
+      {
+        "country": null,
+        "player_id": "17",
+        "name": "Prabhudesai, Aditi"
+      },
+      {
+        "country": null,
+        "player_id": "18",
+        "name": "Rambelje, Quinten de la"
+      },
+      {
+        "country": null,
+        "player_id": "19",
+        "name": "Sankara Subramanian Lakshmi, Vishal"
+      },
+      {
+        "country": null,
+        "player_id": "20",
+        "name": "Tokromo, Ashton"
+      },
+      {
+        "country": null,
+        "player_id": "21",
+        "name": "Werf, Nienke van der"
+      },
+      {
+        "country": null,
+        "player_id": "22",
+        "name": "Westerink, Emma"
+      },
+      {
+        "country": null,
+        "player_id": "23",
+        "name": "Zhong, Zhi Wei"
+      }
+    ]
   },
   "79872BAD-5F16-414A-83CF-F518EE2F2D8E": {
     "events": [],
