@@ -52456,8 +52456,12 @@
         "event_id": "20",
         "name": "Goud-VE-O13-11",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "11"
+          ]
+        ]
       },
       {
         "event_id": "21",
@@ -52470,8 +52474,14 @@
         "event_id": "4",
         "name": "Categorie A- ME-O19",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
+          [
+            "8"
+          ],
+          [
+            "9"
+          ],
           [
             "5"
           ]
@@ -52481,13 +52491,16 @@
         "event_id": "9",
         "name": "Categorie B: ME-O19",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "3"
           ],
           [
             "4"
+          ],
+          [
+            "12"
           ]
         ]
       },
@@ -52502,8 +52515,12 @@
         "event_id": "16",
         "name": "Categorie D: ME-O19",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "6"
+          ]
+        ]
       },
       {
         "event_id": "8",
@@ -52520,8 +52537,12 @@
         "event_id": "10",
         "name": "Categorie B: VE-O19",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "13"
+          ]
+        ]
       },
       {
         "event_id": "14",
@@ -52534,15 +52555,22 @@
         "event_id": "17",
         "name": "Categorie D: VE-O19",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "2",
         "name": "Categorie A: MD-O19",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "8"
+          ],
           [
             "5"
           ]
@@ -52559,11 +52587,14 @@
         "event_id": "11",
         "name": "Categorie B: Dubbel-O19",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "3",
             "4"
+          ],
+          [
+            "13"
           ]
         ]
       },
@@ -52578,16 +52609,48 @@
         "event_id": "18",
         "name": "Categorie D: Dubbel-O19",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "6"
+          ],
+          [
+            "7"
+          ]
+        ]
       }
     ],
     "draws": [],
     "entries": [
       {
         "country": null,
+        "player_id": "6",
+        "name": "Baak, Bram van"
+      },
+      {
+        "country": null,
+        "player_id": "7",
+        "name": "Baak, Lotte Van"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "Cheung, Shinto"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Elangovan, Miruthve"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "K.Pathiranage, Isara Levmitha"
+      },
+      {
+        "country": null,
+        "player_id": "11",
+        "name": "Karunapathiranage, Siyathi Kivethma"
       },
       {
         "country": null,
@@ -52601,6 +52664,11 @@
       },
       {
         "country": null,
+        "player_id": "12",
+        "name": "Rajesh, Mukunth"
+      },
+      {
+        "country": null,
         "player_id": "5",
         "name": "Reichardt, Björn"
       },
@@ -52608,6 +52676,11 @@
         "country": null,
         "player_id": "1",
         "name": "Sharma, Dhriti"
+      },
+      {
+        "country": null,
+        "player_id": "13",
+        "name": "Waqas, Zaina"
       }
     ]
   },
