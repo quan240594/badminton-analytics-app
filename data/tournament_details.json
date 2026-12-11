@@ -53533,15 +53533,23 @@
         "event_id": "2",
         "name": "Goud enkel (O13)",
         "draws": 5,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "109"
+          ]
+        ]
       },
       {
         "event_id": "5",
         "name": "Goud dubbel (O13)",
         "draws": 4,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "109"
+          ]
+        ]
       },
       {
         "event_id": "6",
@@ -53575,15 +53583,26 @@
         "event_id": "13",
         "name": "C Enkel (O19)",
         "draws": 5,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "106"
+          ]
+        ]
       },
       {
         "event_id": "15",
         "name": "D Enkel (O19)",
         "draws": 5,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "107"
+          ],
+          [
+            "108"
+          ]
+        ]
       },
       {
         "event_id": "11",
@@ -53631,15 +53650,24 @@
         "event_id": "14",
         "name": "C Dubbel (O19)",
         "draws": 4,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "106"
+          ]
+        ]
       },
       {
         "event_id": "17",
         "name": "D Dubbel (O19)",
         "draws": 3,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "107",
+            "108"
+          ]
+        ]
       }
     ],
     "draws": [
@@ -53964,7 +53992,28 @@
         "loser_round": null
       }
     ],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "106",
+        "name": "Been, Elisa"
+      },
+      {
+        "country": null,
+        "player_id": "107",
+        "name": "Qijun, Huang"
+      },
+      {
+        "country": null,
+        "player_id": "108",
+        "name": "Ren, Xiuyun"
+      },
+      {
+        "country": null,
+        "player_id": "109",
+        "name": "Vlies, Kees van der"
+      }
+    ]
   },
   "0C3A822F-A37E-4DE8-8B9B-CB0F14253D79": {
     "events": [
