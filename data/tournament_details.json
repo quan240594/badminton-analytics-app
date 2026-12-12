@@ -14245,27 +14245,28 @@
         "entries": 6,
         "participants": [
           [
+            "8",
+            "15"
+          ],
+          [
             "7",
             "18"
           ],
           [
-            "45",
-            "44"
+            "48",
+            "46"
           ],
           [
-            "46"
+            "44",
+            "45"
           ],
           [
             "6",
             "17"
           ],
           [
-            "15",
-            "8"
-          ],
-          [
-            "30",
-            "11"
+            "11",
+            "30"
           ]
         ]
       },
@@ -14273,61 +14274,66 @@
         "event_id": "3",
         "name": "Dubbel Goud Poule 1",
         "draws": 2,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "32",
             "2"
           ],
           [
+            "50",
+            "51"
+          ],
+          [
             "24",
             "29"
           ],
           [
+            "36",
+            "20"
+          ],
+          [
+            "28",
+            "10"
+          ],
+          [
             "3",
             "23"
-          ],
-          [
-            "20",
-            "36"
-          ],
-          [
-            "10",
-            "28"
           ]
         ]
       },
       {
         "event_id": "2",
         "name": "Dubbel Goud Poule 2",
-        "draws": 0,
+        "draws": 2,
         "entries": 5,
         "participants": [
           [
-            "4",
-            "19"
+            "5",
+            "25"
           ],
           [
-            "16"
+            "19",
+            "4"
           ],
           [
-            "9",
-            "12"
+            "12",
+            "9"
           ],
           [
-            "26",
-            "27"
+            "16",
+            "47"
           ],
           [
-            "25",
-            "5"
+            "27",
+            "26"
           ]
         ]
       },
       {
         "event_id": "6",
         "name": "Dubbel D",
-        "draws": 0,
+        "draws": 2,
         "entries": 4,
         "participants": [
           [
@@ -14335,16 +14341,16 @@
             "42"
           ],
           [
+            "35",
+            "1"
+          ],
+          [
+            "39",
+            "33"
+          ],
+          [
             "41",
             "40"
-          ],
-          [
-            "33",
-            "39"
-          ],
-          [
-            "1",
-            "35"
           ]
         ]
       },
@@ -14358,7 +14364,7 @@
       {
         "event_id": "4",
         "name": "Dubbel C",
-        "draws": 0,
+        "draws": 2,
         "entries": 3,
         "participants": [
           [
@@ -14370,8 +14376,8 @@
             "14"
           ],
           [
-            "22",
-            "21"
+            "21",
+            "22"
           ]
         ]
       }
@@ -14386,26 +14392,74 @@
         "loser_round": null
       },
       {
-        "draw_id": "1",
+        "draw_id": "15",
         "name": "Dubbel Zilver",
-        "size": 4,
+        "size": 6,
         "type": "Poule",
         "stage": "Hoofdschema",
         "loser_round": null
       },
       {
-        "draw_id": "4",
-        "name": "Dubbel Goud Poule 1 - Dubbel Goud Recreant",
+        "draw_id": "11",
+        "name": "Dubbel Goud Poule 1",
         "size": 2,
         "type": "Afvalschema",
         "stage": "Extra",
         "loser_round": null
       },
       {
-        "draw_id": "3",
-        "name": "Dubbel Goud Poule 1 - Dubbel Goud Recreant",
+        "draw_id": "5",
+        "name": "Dubbel Goud Poule 1",
         "size": 6,
         "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "13",
+        "name": "Dubbel Goud Poule 2",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Extra",
+        "loser_round": null
+      },
+      {
+        "draw_id": "12",
+        "name": "Dubbel Goud Poule 2",
+        "size": 5,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "14",
+        "name": "Dubbel D",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Extra",
+        "loser_round": null
+      },
+      {
+        "draw_id": "6",
+        "name": "Dubbel D",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "16",
+        "name": "Dubbel C",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Extra",
+        "loser_round": null
+      },
+      {
+        "draw_id": "10",
+        "name": "Dubbel C",
+        "size": 3,
+        "type": "Poule - Thuis en Uit",
         "stage": "Hoofdschema",
         "loser_round": null
       }
@@ -14443,6 +14497,11 @@
       },
       {
         "country": null,
+        "player_id": "50",
+        "name": "Brugman, Noa"
+      },
+      {
+        "country": null,
         "player_id": "7",
         "name": "Buijsman, Julia"
       },
@@ -14455,6 +14514,16 @@
         "country": null,
         "player_id": "42",
         "name": "Bunschoten, Vajenne"
+      },
+      {
+        "country": null,
+        "player_id": "51",
+        "name": "Duys, Josefien"
+      },
+      {
+        "country": null,
+        "player_id": "48",
+        "name": "Eijk, Van Esmee"
       },
       {
         "country": null,
@@ -14530,6 +14599,11 @@
         "country": null,
         "player_id": "6",
         "name": "Mourik, Amber van"
+      },
+      {
+        "country": null,
+        "player_id": "47",
+        "name": "Ntb, Ntb"
       },
       {
         "country": null,
