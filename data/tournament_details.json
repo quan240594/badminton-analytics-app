@@ -48696,7 +48696,7 @@
         "event_id": "19",
         "name": "HE-B",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "509"
@@ -48706,6 +48706,9 @@
           ],
           [
             "512"
+          ],
+          [
+            "525"
           ]
         ]
       },
@@ -48744,10 +48747,16 @@
         "event_id": "18",
         "name": "DE-A",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "503"
+          ],
+          [
+            "523"
+          ],
+          [
+            "524"
           ]
         ]
       },
@@ -48808,7 +48817,8 @@
         "entries": 4,
         "participants": [
           [
-            "509"
+            "509",
+            "525"
           ],
           [
             "522",
@@ -48865,7 +48875,7 @@
         "event_id": "2",
         "name": "DD A",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "513",
@@ -48874,6 +48884,9 @@
           [
             "514",
             "516"
+          ],
+          [
+            "524"
           ]
         ]
       },
@@ -48928,7 +48941,7 @@
         "event_id": "3",
         "name": "GD A",
         "draws": 0,
-        "entries": 4,
+        "entries": 5,
         "participants": [
           [
             "513"
@@ -48940,6 +48953,9 @@
           [
             "510",
             "514"
+          ],
+          [
+            "523"
           ],
           [
             "515",
@@ -49137,6 +49153,16 @@
       },
       {
         "country": null,
+        "player_id": "523",
+        "name": "Tiem, Maarit van"
+      },
+      {
+        "country": null,
+        "player_id": "524",
+        "name": "Tilburg, Annabel van"
+      },
+      {
+        "country": null,
         "player_id": "520",
         "name": "Vandingelen, Jorg"
       },
@@ -49179,6 +49205,11 @@
         "country": null,
         "player_id": "512",
         "name": "Vondervoort, Jorg vd"
+      },
+      {
+        "country": null,
+        "player_id": "525",
+        "name": "Weijmans, Mike"
       }
     ]
   },
