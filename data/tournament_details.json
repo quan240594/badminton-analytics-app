@@ -41866,7 +41866,7 @@
         "event_id": "1",
         "name": "Categorie Zilver - Enkel",
         "draws": 0,
-        "entries": 9,
+        "entries": 10,
         "participants": [
           [
             "49"
@@ -41888,6 +41888,9 @@
           ],
           [
             "11"
+          ],
+          [
+            "21"
           ],
           [
             "69"
@@ -41925,7 +41928,7 @@
         "event_id": "3",
         "name": "Categorie Goud - Enkel",
         "draws": 0,
-        "entries": 22,
+        "entries": 20,
         "participants": [
           [
             "54"
@@ -41952,9 +41955,6 @@
             "44"
           ],
           [
-            "21"
-          ],
-          [
             "13"
           ],
           [
@@ -41962,9 +41962,6 @@
           ],
           [
             "3"
-          ],
-          [
-            "4"
           ],
           [
             "71"
@@ -42055,7 +42052,7 @@
         "event_id": "11",
         "name": "Categorie A+ - Heren enkel",
         "draws": 0,
-        "entries": 13,
+        "entries": 14,
         "participants": [
           [
             "51"
@@ -42068,6 +42065,9 @@
           ],
           [
             "62"
+          ],
+          [
+            "92"
           ],
           [
             "63"
@@ -42102,7 +42102,7 @@
         "event_id": "5",
         "name": "Categorie B - Heren enkel",
         "draws": 0,
-        "entries": 8,
+        "entries": 9,
         "participants": [
           [
             "52"
@@ -42115,6 +42115,9 @@
           ],
           [
             "81"
+          ],
+          [
+            "91"
           ],
           [
             "56"
@@ -42255,13 +42258,19 @@
         "event_id": "10",
         "name": "Categorie D - Dames enkel",
         "draws": 0,
-        "entries": 2,
+        "entries": 4,
         "participants": [
           [
             "7"
           ],
           [
             "42"
+          ],
+          [
+            "88"
+          ],
+          [
+            "4"
           ]
         ]
       },
@@ -42300,14 +42309,11 @@
         "event_id": "14",
         "name": "Categorie A+ - Dames dubbel",
         "draws": 0,
-        "entries": 3,
+        "entries": 2,
         "participants": [
           [
             "50",
             "73"
-          ],
-          [
-            "57"
           ],
           [
             "41",
@@ -42362,11 +42368,14 @@
         "event_id": "19",
         "name": "Categorie B - Gemengd dubbel",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "23",
             "24"
+          ],
+          [
+            "91"
           ]
         ]
       },
@@ -42511,6 +42520,11 @@
       },
       {
         "country": null,
+        "player_id": "91",
+        "name": "Creutzburg, Aeron"
+      },
+      {
+        "country": null,
         "player_id": "56",
         "name": "Dam, Michiel Van"
       },
@@ -42618,6 +42632,11 @@
         "country": null,
         "player_id": "62",
         "name": "Koster, Pepijn"
+      },
+      {
+        "country": null,
+        "player_id": "92",
+        "name": "Kota, Ricky"
       },
       {
         "country": null,
