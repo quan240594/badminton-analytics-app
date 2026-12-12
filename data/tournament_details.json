@@ -45480,8 +45480,11 @@
         "event_id": "27",
         "name": "Rol VE B",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "21"
+          ],
           [
             "4"
           ]
@@ -45519,10 +45522,19 @@
         "event_id": "47",
         "name": "Staand VE C",
         "draws": 0,
-        "entries": 1,
+        "entries": 4,
         "participants": [
           [
+            "12"
+          ],
+          [
             "7"
+          ],
+          [
+            "17"
+          ],
+          [
+            "15"
           ]
         ]
       },
@@ -45564,8 +45576,11 @@
         "event_id": "36",
         "name": "Staand ME A",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "16"
+          ],
           [
             "6"
           ]
@@ -45582,10 +45597,16 @@
         "event_id": "46",
         "name": "Staand ME C",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
+            "14"
+          ],
+          [
             "10"
+          ],
+          [
+            "13"
           ]
         ]
       },
@@ -45593,13 +45614,17 @@
         "event_id": "25",
         "name": "Rol GD A",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
+          [
+            "21",
+            "3"
+          ],
           [
             "2"
           ],
           [
-            "3"
+            "22"
           ],
           [
             "11"
@@ -45610,12 +45635,10 @@
         "event_id": "30",
         "name": "Rol GD B",
         "draws": 0,
-        "entries": 2,
+        "entries": 1,
         "participants": [
           [
-            "4"
-          ],
-          [
+            "4",
             "1"
           ]
         ]
@@ -45643,7 +45666,7 @@
         "event_id": "45",
         "name": "Staand GD B",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "7",
@@ -45651,6 +45674,10 @@
           ],
           [
             "9"
+          ],
+          [
+            "17",
+            "16"
           ]
         ]
       },
@@ -45658,8 +45685,20 @@
         "event_id": "56",
         "name": "Staand GD C",
         "draws": 0,
-        "entries": 1,
+        "entries": 4,
         "participants": [
+          [
+            "19",
+            "18"
+          ],
+          [
+            "12",
+            "13"
+          ],
+          [
+            "15",
+            "14"
+          ],
           [
             "10"
           ]
@@ -45670,13 +45709,38 @@
     "entries": [
       {
         "country": "NED",
+        "player_id": "21",
+        "name": "BAARSLAG, Maaike"
+      },
+      {
+        "country": "NED",
         "player_id": "5",
         "name": "BEELEN, Bart"
       },
       {
         "country": "NED",
+        "player_id": "19",
+        "name": "BROEKHUIZEN, Hanneke"
+      },
+      {
+        "country": "NED",
         "player_id": "4",
         "name": "BURGERING, Mariette"
+      },
+      {
+        "country": "NED",
+        "player_id": "14",
+        "name": "EEKTIMMERMAN, Jos"
+      },
+      {
+        "country": "NED",
+        "player_id": "12",
+        "name": "GOOSSENS, Kelly"
+      },
+      {
+        "country": "NED",
+        "player_id": "16",
+        "name": "HARMELINK, Jimmy"
       },
       {
         "country": "NED",
@@ -45700,6 +45764,11 @@
       },
       {
         "country": "NED",
+        "player_id": "17",
+        "name": "KONTER, Anne"
+      },
+      {
+        "country": "NED",
         "player_id": "3",
         "name": "MACDANIEL, Hans"
       },
@@ -45710,8 +45779,28 @@
       },
       {
         "country": "NED",
+        "player_id": "22",
+        "name": "STEMPHER, Jan"
+      },
+      {
+        "country": "NED",
+        "player_id": "18",
+        "name": "STRUIK, Han"
+      },
+      {
+        "country": "NED",
+        "player_id": "15",
+        "name": "TEMMINK, Mariska"
+      },
+      {
+        "country": "NED",
         "player_id": "10",
         "name": "VELLINGA, Patrick"
+      },
+      {
+        "country": "NED",
+        "player_id": "13",
+        "name": "VULINK, Jeroen"
       },
       {
         "country": "NED",
