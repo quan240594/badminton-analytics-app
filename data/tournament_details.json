@@ -43024,10 +43024,16 @@
         "event_id": "12",
         "name": "Enkel Goud U13",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "16"
+          ],
+          [
+            "20"
+          ],
+          [
+            "21"
           ]
         ]
       },
@@ -43035,8 +43041,13 @@
         "event_id": "13",
         "name": "Dubbel Goud U13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "20",
+            "21"
+          ]
+        ]
       },
       {
         "event_id": "1",
@@ -43059,13 +43070,16 @@
         "event_id": "3",
         "name": "Jongens Enkel B",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "1"
           ],
           [
             "12"
+          ],
+          [
+            "19"
           ]
         ]
       },
@@ -43230,8 +43244,18 @@
       },
       {
         "country": null,
+        "player_id": "19",
+        "name": "Kadali, Prathik"
+      },
+      {
+        "country": null,
         "player_id": "16",
         "name": "Nguyen, Jake"
+      },
+      {
+        "country": null,
+        "player_id": "20",
+        "name": "Reusen, Justin"
       },
       {
         "country": null,
@@ -43252,6 +43276,11 @@
         "country": null,
         "player_id": "3",
         "name": "Vijver, Elliot van de"
+      },
+      {
+        "country": null,
+        "player_id": "21",
+        "name": "Wong, Elyse"
       },
       {
         "country": null,
