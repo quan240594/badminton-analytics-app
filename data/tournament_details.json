@@ -49320,10 +49320,13 @@
         "event_id": "21",
         "name": "HE-C",
         "draws": 0,
-        "entries": 4,
+        "entries": 5,
         "participants": [
           [
             "492"
+          ],
+          [
+            "526"
           ],
           [
             "497"
@@ -49351,7 +49354,7 @@
         "event_id": "18",
         "name": "DE-A",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "503"
@@ -49361,6 +49364,9 @@
           ],
           [
             "524"
+          ],
+          [
+            "504"
           ]
         ]
       },
@@ -49368,12 +49374,8 @@
         "event_id": "20",
         "name": "DE-B",
         "draws": 0,
-        "entries": 1,
-        "participants": [
-          [
-            "504"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "22",
@@ -49443,11 +49445,12 @@
         "entries": 4,
         "participants": [
           [
-            "518"
-          ],
-          [
             "492",
             "493"
+          ],
+          [
+            "526",
+            "518"
           ],
           [
             "497",
@@ -49498,11 +49501,8 @@
         "event_id": "5",
         "name": "DD B",
         "draws": 0,
-        "entries": 3,
+        "entries": 2,
         "participants": [
-          [
-            "519"
-          ],
           [
             "496"
           ],
@@ -49515,8 +49515,12 @@
         "event_id": "8",
         "name": "DD C",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "519",
+            "527"
+          ],
           [
             "494",
             "499"
@@ -49571,11 +49575,8 @@
         "event_id": "6",
         "name": "GD B",
         "draws": 0,
-        "entries": 5,
+        "entries": 4,
         "participants": [
-          [
-            "519"
-          ],
           [
             "498",
             "496"
@@ -49595,10 +49596,14 @@
         "event_id": "16",
         "name": "GD C",
         "draws": 0,
-        "entries": 6,
+        "entries": 7,
         "participants": [
           [
-            "518"
+            "518",
+            "527"
+          ],
+          [
+            "519"
           ],
           [
             "497",
@@ -49682,6 +49687,11 @@
       },
       {
         "country": null,
+        "player_id": "527",
+        "name": "Hendrikx, Linda"
+      },
+      {
+        "country": null,
         "player_id": "514",
         "name": "Jacobs, Elin"
       },
@@ -49719,6 +49729,11 @@
         "country": null,
         "player_id": "492",
         "name": "Lubbers, Remco"
+      },
+      {
+        "country": null,
+        "player_id": "526",
+        "name": "Maas, Lucas"
       },
       {
         "country": null,
