@@ -54847,15 +54847,23 @@
         "event_id": "1",
         "name": "Zilver enkel (O11)",
         "draws": 5,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "114"
+          ]
+        ]
       },
       {
         "event_id": "4",
         "name": "Zilver dubbel (O11)",
         "draws": 1,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "114"
+          ]
+        ]
       },
       {
         "event_id": "2",
@@ -54911,10 +54919,22 @@
         "event_id": "13",
         "name": "C Enkel (O19)",
         "draws": 5,
-        "entries": 1,
+        "entries": 5,
         "participants": [
           [
             "106"
+          ],
+          [
+            "110"
+          ],
+          [
+            "111"
+          ],
+          [
+            "112"
+          ],
+          [
+            "113"
           ]
         ]
       },
@@ -54978,10 +54998,18 @@
         "event_id": "14",
         "name": "C Dubbel (O19)",
         "draws": 4,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "106"
+          ],
+          [
+            "110",
+            "112"
+          ],
+          [
+            "111",
+            "113"
           ]
         ]
       },
@@ -55328,8 +55356,33 @@
       },
       {
         "country": null,
+        "player_id": "110",
+        "name": "Blaasse, Chris"
+      },
+      {
+        "country": null,
+        "player_id": "111",
+        "name": "Buijs, Noa"
+      },
+      {
+        "country": null,
+        "player_id": "112",
+        "name": "Jong, Erik de"
+      },
+      {
+        "country": null,
         "player_id": "107",
         "name": "Qijun, Huang"
+      },
+      {
+        "country": null,
+        "player_id": "113",
+        "name": "Ram, Nova"
+      },
+      {
+        "country": null,
+        "player_id": "114",
+        "name": "Ratish, Ria"
       },
       {
         "country": null,
