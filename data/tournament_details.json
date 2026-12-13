@@ -55194,8 +55194,12 @@
         "event_id": "9",
         "name": "HE 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "14",
@@ -55285,8 +55289,12 @@
         "event_id": "11",
         "name": "HD 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "16",
@@ -55369,8 +55377,12 @@
         "event_id": "13",
         "name": "GD 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "18",
@@ -55416,6 +55428,12 @@
       }
     ],
     "draws": [],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "1",
+        "name": "Treffers, Jaimy"
+      }
+    ]
   }
 }
