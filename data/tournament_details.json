@@ -54100,15 +54100,22 @@
         "event_id": "4",
         "name": "ME U13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "5",
         "name": "VE U13",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "6"
+          ],
           [
             "4"
           ]
@@ -54118,8 +54125,12 @@
         "event_id": "6",
         "name": "MD U13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "7",
@@ -54132,8 +54143,12 @@
         "event_id": "8",
         "name": "GD U13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "9",
@@ -54233,6 +54248,11 @@
     "entries": [
       {
         "country": "NED",
+        "player_id": "6",
+        "name": "Anandkumar, Vedha"
+      },
+      {
+        "country": "NED",
         "player_id": "1",
         "name": "Feryanto, Dahmawati"
       },
@@ -54245,6 +54265,11 @@
         "country": "NED",
         "player_id": "3",
         "name": "Rajesh, Mukunth"
+      },
+      {
+        "country": "NED",
+        "player_id": "7",
+        "name": "Sharma, Ahaan"
       },
       {
         "country": "NED",
