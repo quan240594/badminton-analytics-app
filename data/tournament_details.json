@@ -14365,15 +14365,11 @@
         "event_id": "3",
         "name": "Dubbel Goud Poule 1",
         "draws": 2,
-        "entries": 6,
+        "entries": 5,
         "participants": [
           [
-            "32",
-            "2"
-          ],
-          [
-            "50",
-            "51"
+            "51",
+            "16"
           ],
           [
             "24",
@@ -14397,8 +14393,16 @@
         "event_id": "2",
         "name": "Dubbel Goud Poule 2",
         "draws": 2,
-        "entries": 5,
+        "entries": 6,
         "participants": [
+          [
+            "32",
+            "2"
+          ],
+          [
+            "54",
+            "55"
+          ],
           [
             "5",
             "25"
@@ -14410,10 +14414,6 @@
           [
             "12",
             "9"
-          ],
-          [
-            "16",
-            "47"
           ],
           [
             "27",
@@ -14499,9 +14499,9 @@
         "loser_round": null
       },
       {
-        "draw_id": "5",
+        "draw_id": "17",
         "name": "Dubbel Goud Poule 1",
-        "size": 6,
+        "size": 5,
         "type": "Poule",
         "stage": "Hoofdschema",
         "loser_round": null
@@ -14517,7 +14517,7 @@
       {
         "draw_id": "12",
         "name": "Dubbel Goud Poule 2",
-        "size": 5,
+        "size": 6,
         "type": "Poule",
         "stage": "Hoofdschema",
         "loser_round": null
@@ -14531,7 +14531,7 @@
         "loser_round": null
       },
       {
-        "draw_id": "6",
+        "draw_id": "21",
         "name": "Dubbel D",
         "size": 4,
         "type": "Poule",
@@ -14588,8 +14588,8 @@
       },
       {
         "country": null,
-        "player_id": "50",
-        "name": "Brugman, Noa"
+        "player_id": "54",
+        "name": "Borate, Maahi"
       },
       {
         "country": null,
@@ -14693,11 +14693,6 @@
       },
       {
         "country": null,
-        "player_id": "47",
-        "name": "Ntb, Ntb"
-      },
-      {
-        "country": null,
         "player_id": "28",
         "name": "Nueraihemaiti, Rahile"
       },
@@ -14785,6 +14780,11 @@
         "country": null,
         "player_id": "14",
         "name": "Wals, Anouk"
+      },
+      {
+        "country": null,
+        "player_id": "55",
+        "name": "Yati, Aarohi"
       },
       {
         "country": null,
