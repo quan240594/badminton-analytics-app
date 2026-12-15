@@ -56317,8 +56317,18 @@
         "event_id": "10",
         "name": "DE 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "2"
+          ],
+          [
+            "3"
+          ],
+          [
+            "4"
+          ]
+        ]
       },
       {
         "event_id": "15",
@@ -56412,15 +56422,24 @@
         "event_id": "12",
         "name": "DD 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "3",
+            "4"
+          ]
+        ]
       },
       {
         "event_id": "17",
         "name": "DD 2",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "2"
+          ]
+        ]
       },
       {
         "event_id": "22",
@@ -56454,8 +56473,14 @@
         "event_id": "13",
         "name": "GD 1",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
+          [
+            "3"
+          ],
+          [
+            "4"
+          ],
           [
             "1"
           ]
@@ -56465,8 +56490,12 @@
         "event_id": "18",
         "name": "GD 2",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "2"
+          ]
+        ]
       },
       {
         "event_id": "23",
@@ -56506,6 +56535,21 @@
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "2",
+        "name": "Imming, Leonie"
+      },
+      {
+        "country": null,
+        "player_id": "3",
+        "name": "Malonda, Fabiënne"
+      },
+      {
+        "country": null,
+        "player_id": "4",
+        "name": "Niewold, Ilse"
+      },
       {
         "country": null,
         "player_id": "1",
