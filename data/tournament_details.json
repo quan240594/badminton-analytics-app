@@ -57079,5 +57079,70 @@
     ],
     "draws": [],
     "entries": []
+  },
+  "E62C2F98-7BF9-4BFE-9136-68CEA969B6EE": {
+    "events": [
+      {
+        "event_id": "7",
+        "name": "HD 5e en 6e divisie",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "8",
+        "name": "HD 7e en 8e divisie",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "2",
+        "name": "DD 5e en 6e divisie",
+        "draws": 1,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "3",
+        "name": "DD 7e en 8e divisie",
+        "draws": 1,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "5",
+        "name": "GD 5e en 6e divisie",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "6",
+        "name": "GD 7e en 8e divisie",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      }
+    ],
+    "draws": [
+      {
+        "draw_id": "37",
+        "name": "DD 5e en 6e divisie",
+        "size": 6,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "38",
+        "name": "DD 7e en 8e divisie",
+        "size": 6,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      }
+    ],
+    "entries": []
   }
 }
