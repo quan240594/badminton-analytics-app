@@ -55467,15 +55467,26 @@
         "event_id": "2",
         "name": "ME 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "9"
+          ]
+        ]
       },
       {
         "event_id": "3",
         "name": "VE 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "5"
+          ],
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "4",
@@ -55488,19 +55499,32 @@
         "event_id": "5",
         "name": "VD 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "6",
         "name": "GD 1",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       }
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "5",
+        "name": "Bage, Nina"
+      },
       {
         "country": null,
         "player_id": "1",
@@ -55513,13 +55537,33 @@
       },
       {
         "country": null,
+        "player_id": "6",
+        "name": "Koster, Julie"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "Kumar, Abhishek"
       },
       {
         "country": null,
+        "player_id": "7",
+        "name": "Mohan Babu, Meenakshi"
+      },
+      {
+        "country": null,
         "player_id": "4",
         "name": "Sharma, Rakesh"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Tran-Gadellaa, Francisca"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "Van Bekkum, Dennis"
       }
     ]
   },
