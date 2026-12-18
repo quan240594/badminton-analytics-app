@@ -50056,11 +50056,21 @@
         "event_id": "2",
         "name": "HD A",
         "draws": 0,
-        "entries": 3,
+        "entries": 6,
         "participants": [
+          [
+            "315",
+            "317"
+          ],
           [
             "307",
             "311"
+          ],
+          [
+            "318"
+          ],
+          [
+            "316"
           ],
           [
             "310",
@@ -50104,11 +50114,14 @@
         "event_id": "6",
         "name": "GD A",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "308",
             "307"
+          ],
+          [
+            "317"
           ],
           [
             "309",
@@ -50120,8 +50133,11 @@
         "event_id": "5",
         "name": "GD B",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "318"
+          ],
           [
             "313",
             "314"
@@ -50131,6 +50147,11 @@
     ],
     "draws": [],
     "entries": [
+      {
+        "country": "NED",
+        "player_id": "315",
+        "name": "George, Akshay"
+      },
       {
         "country": "NED",
         "player_id": "307",
@@ -50145,6 +50166,21 @@
         "country": null,
         "player_id": "314",
         "name": "Lo, Tommy"
+      },
+      {
+        "country": "NED",
+        "player_id": "318",
+        "name": "Manuputty, Christofer Judy"
+      },
+      {
+        "country": "NED",
+        "player_id": "316",
+        "name": "Nieuwenhuyse, Axel"
+      },
+      {
+        "country": "NED",
+        "player_id": "317",
+        "name": "Saju, Manusankar"
       },
       {
         "country": "NED",
