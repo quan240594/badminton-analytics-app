@@ -57654,8 +57654,26 @@
         "event_id": "9",
         "name": "HE 1",
         "draws": 0,
-        "entries": 1,
+        "entries": 7,
         "participants": [
+          [
+            "7"
+          ],
+          [
+            "8"
+          ],
+          [
+            "10"
+          ],
+          [
+            "12"
+          ],
+          [
+            "13"
+          ],
+          [
+            "14"
+          ],
           [
             "1"
           ]
@@ -57665,8 +57683,12 @@
         "event_id": "14",
         "name": "HE 2",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "6"
+          ]
+        ]
       },
       {
         "event_id": "19",
@@ -57679,8 +57701,12 @@
         "event_id": "24",
         "name": "HE 4",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "29",
@@ -57700,13 +57726,16 @@
         "event_id": "10",
         "name": "DE 1",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "2"
           ],
           [
             "3"
+          ],
+          [
+            "11"
           ],
           [
             "4"
@@ -57759,8 +57788,24 @@
         "event_id": "11",
         "name": "HD 1",
         "draws": 0,
-        "entries": 1,
+        "entries": 6,
         "participants": [
+          [
+            "7"
+          ],
+          [
+            "8"
+          ],
+          [
+            "10"
+          ],
+          [
+            "12",
+            "13"
+          ],
+          [
+            "14"
+          ],
           [
             "1"
           ]
@@ -57770,8 +57815,12 @@
         "event_id": "16",
         "name": "HD 2",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "6"
+          ]
+        ]
       },
       {
         "event_id": "21",
@@ -57805,11 +57854,14 @@
         "event_id": "12",
         "name": "DD 1",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "3",
             "4"
+          ],
+          [
+            "11"
           ]
         ]
       },
@@ -57817,10 +57869,13 @@
         "event_id": "17",
         "name": "DD 2",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "2"
+          ],
+          [
+            "9"
           ]
         ]
       },
@@ -57856,16 +57911,25 @@
         "event_id": "13",
         "name": "GD 1",
         "draws": 0,
-        "entries": 3,
+        "entries": 5,
         "participants": [
           [
-            "3"
-          ],
-          [
+            "7",
             "4"
           ],
           [
-            "1"
+            "8",
+            "3"
+          ],
+          [
+            "10"
+          ],
+          [
+            "14"
+          ],
+          [
+            "1",
+            "11"
           ]
         ]
       },
@@ -57873,10 +57937,13 @@
         "event_id": "18",
         "name": "GD 2",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "2"
+          ],
+          [
+            "9"
           ]
         ]
       },
@@ -57891,8 +57958,12 @@
         "event_id": "28",
         "name": "GD 4",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "33",
@@ -57920,8 +57991,38 @@
     "entries": [
       {
         "country": null,
+        "player_id": "5",
+        "name": "Baaij, Corne"
+      },
+      {
+        "country": null,
+        "player_id": "6",
+        "name": "Bolsenbroek, Timo"
+      },
+      {
+        "country": null,
+        "player_id": "7",
+        "name": "Clemens, Rick"
+      },
+      {
+        "country": null,
         "player_id": "2",
         "name": "Imming, Leonie"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Jonker, Stijn"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "Kampen, Sanne Van"
+      },
+      {
+        "country": null,
+        "player_id": "10",
+        "name": "Keizer, Jasper"
       },
       {
         "country": null,
@@ -57930,8 +58031,28 @@
       },
       {
         "country": null,
+        "player_id": "11",
+        "name": "Mooij, Michaela de"
+      },
+      {
+        "country": null,
+        "player_id": "12",
+        "name": "Nieuwkoop, Martijn van"
+      },
+      {
+        "country": null,
         "player_id": "4",
         "name": "Niewold, Ilse"
+      },
+      {
+        "country": null,
+        "player_id": "13",
+        "name": "Reisen, Jeroen van"
+      },
+      {
+        "country": null,
+        "player_id": "14",
+        "name": "Rooij, Rinze de"
       },
       {
         "country": null,
