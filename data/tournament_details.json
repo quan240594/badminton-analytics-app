@@ -57141,8 +57141,11 @@
         "event_id": "1",
         "name": "Zilver enkel (O11)",
         "draws": 5,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "120"
+          ],
           [
             "114"
           ]
@@ -57163,10 +57166,16 @@
         "event_id": "2",
         "name": "Goud enkel (O13)",
         "draws": 5,
-        "entries": 2,
+        "entries": 4,
         "participants": [
           [
             "116"
+          ],
+          [
+            "121"
+          ],
+          [
+            "122"
           ],
           [
             "109"
@@ -57177,8 +57186,12 @@
         "event_id": "5",
         "name": "Goud dubbel (O13)",
         "draws": 4,
-        "entries": 2,
+        "entries": 3,
         "participants": [
+          [
+            "120",
+            "121"
+          ],
           [
             "116"
           ],
@@ -57198,12 +57211,8 @@
         "event_id": "10",
         "name": "B Jongens enkel (O19)",
         "draws": 3,
-        "entries": 1,
-        "participants": [
-          [
-            "119"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "8",
@@ -57249,8 +57258,11 @@
         "event_id": "15",
         "name": "D Enkel (O19)",
         "draws": 5,
-        "entries": 2,
+        "entries": 3,
         "participants": [
+          [
+            "119"
+          ],
           [
             "107"
           ],
@@ -57284,12 +57296,8 @@
         "event_id": "23",
         "name": "B Jongens dubbel (O19)",
         "draws": 0,
-        "entries": 1,
-        "participants": [
-          [
-            "119"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "9",
@@ -57329,8 +57337,11 @@
         "event_id": "17",
         "name": "D Dubbel (O19)",
         "draws": 3,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "119"
+          ],
           [
             "107",
             "108"
@@ -57668,6 +57679,11 @@
       },
       {
         "country": null,
+        "player_id": "120",
+        "name": "Bharadwaj, Aarav"
+      },
+      {
+        "country": null,
         "player_id": "110",
         "name": "Blaasse, Chris"
       },
@@ -57703,6 +57719,11 @@
       },
       {
         "country": null,
+        "player_id": "121",
+        "name": "Ramesh, Ruthveer R"
+      },
+      {
+        "country": null,
         "player_id": "114",
         "name": "Ratish, Ria"
       },
@@ -57710,6 +57731,11 @@
         "country": null,
         "player_id": "108",
         "name": "Ren, Xiuyun"
+      },
+      {
+        "country": null,
+        "player_id": "122",
+        "name": "Trigt, Maurits van"
       },
       {
         "country": null,
