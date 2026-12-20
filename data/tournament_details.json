@@ -59313,8 +59313,15 @@
         "event_id": "7",
         "name": "HD 5e en 6e divisie",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "194"
+          ],
+          [
+            "195"
+          ]
+        ]
       },
       {
         "event_id": "8",
@@ -59327,8 +59334,13 @@
         "event_id": "2",
         "name": "DD 5e en 6e divisie",
         "draws": 1,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "196",
+            "193"
+          ]
+        ]
       },
       {
         "event_id": "3",
@@ -59341,8 +59353,22 @@
         "event_id": "5",
         "name": "GD 5e en 6e divisie",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 4,
+        "participants": [
+          [
+            "194",
+            "193"
+          ],
+          [
+            "195"
+          ],
+          [
+            "196"
+          ],
+          [
+            "197"
+          ]
+        ]
       },
       {
         "event_id": "6",
@@ -59370,7 +59396,33 @@
         "loser_round": null
       }
     ],
-    "entries": []
+    "entries": [
+      {
+        "country": "NED",
+        "player_id": "194",
+        "name": "Baanvinger, Patrick"
+      },
+      {
+        "country": "NED",
+        "player_id": "195",
+        "name": "Gurp, Bart van"
+      },
+      {
+        "country": "NED",
+        "player_id": "196",
+        "name": "Jaspers, Birgit"
+      },
+      {
+        "country": "NED",
+        "player_id": "193",
+        "name": "Nijenhuis Van Tiel, Nicole"
+      },
+      {
+        "country": "NED",
+        "player_id": "197",
+        "name": "Ossenblok, Britt"
+      }
+    ]
   },
   "2B999527-6F7C-49A9-965B-3D574402F4CA": {
     "events": [
