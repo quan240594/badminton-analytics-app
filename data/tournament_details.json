@@ -57515,8 +57515,11 @@
         "event_id": "2",
         "name": "Goud enkel (O13)",
         "draws": 5,
-        "entries": 4,
+        "entries": 6,
         "participants": [
+          [
+            "125"
+          ],
           [
             "116"
           ],
@@ -57528,6 +57531,9 @@
           ],
           [
             "109"
+          ],
+          [
+            "123"
           ]
         ]
       },
@@ -57535,11 +57541,15 @@
         "event_id": "5",
         "name": "Goud dubbel (O13)",
         "draws": 4,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "120",
             "121"
+          ],
+          [
+            "125",
+            "123"
           ],
           [
             "116"
@@ -57581,7 +57591,7 @@
         "event_id": "13",
         "name": "C Enkel (O19)",
         "draws": 5,
-        "entries": 6,
+        "entries": 8,
         "participants": [
           [
             "106"
@@ -57591,6 +57601,12 @@
           ],
           [
             "111"
+          ],
+          [
+            "124"
+          ],
+          [
+            "126"
           ],
           [
             "112"
@@ -57666,7 +57682,7 @@
         "event_id": "14",
         "name": "C Dubbel (O19)",
         "draws": 4,
-        "entries": 3,
+        "entries": 5,
         "participants": [
           [
             "106",
@@ -57679,6 +57695,12 @@
           [
             "111",
             "113"
+          ],
+          [
+            "124"
+          ],
+          [
+            "126"
           ]
         ]
       },
@@ -58043,6 +58065,21 @@
       },
       {
         "country": null,
+        "player_id": "124",
+        "name": "Buwalda, Jente"
+      },
+      {
+        "country": null,
+        "player_id": "125",
+        "name": "Geuskens, Alex"
+      },
+      {
+        "country": null,
+        "player_id": "126",
+        "name": "Geuskens, Harvey"
+      },
+      {
+        "country": null,
         "player_id": "119",
         "name": "Groenewold, Martijn"
       },
@@ -58090,6 +58127,11 @@
         "country": null,
         "player_id": "109",
         "name": "Vlies, Kees van der"
+      },
+      {
+        "country": null,
+        "player_id": "123",
+        "name": "Wagenaar, Boas"
       },
       {
         "country": null,
