@@ -46805,8 +46805,15 @@
         "event_id": "42",
         "name": "Staand VE B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "25"
+          ],
+          [
+            "26"
+          ]
+        ]
       },
       {
         "event_id": "47",
@@ -46832,7 +46839,7 @@
         "event_id": "21",
         "name": "Rol ME A",
         "draws": 0,
-        "entries": 4,
+        "entries": 5,
         "participants": [
           [
             "11"
@@ -46845,6 +46852,9 @@
           ],
           [
             "1"
+          ],
+          [
+            "27"
           ]
         ]
       },
@@ -46904,12 +46914,13 @@
         "event_id": "25",
         "name": "Rol GD A",
         "draws": 0,
-        "entries": 4,
+        "entries": 5,
         "participants": [
           [
             "22"
           ],
           [
+            "28",
             "11"
           ],
           [
@@ -46918,6 +46929,9 @@
           ],
           [
             "2"
+          ],
+          [
+            "27"
           ]
         ]
       },
@@ -46956,7 +46970,7 @@
         "event_id": "45",
         "name": "Staand GD B",
         "draws": 0,
-        "entries": 3,
+        "entries": 5,
         "participants": [
           [
             "9"
@@ -46964,6 +46978,12 @@
           [
             "17",
             "24"
+          ],
+          [
+            "25"
+          ],
+          [
+            "26"
           ],
           [
             "7",
@@ -47059,8 +47079,23 @@
       },
       {
         "country": "BEL",
+        "player_id": "25",
+        "name": "MONDELAERS, Alexandra"
+      },
+      {
+        "country": "BEL",
+        "player_id": "26",
+        "name": "MONDELAERS, Alicia"
+      },
+      {
+        "country": "BEL",
         "player_id": "1",
         "name": "SEYS, Rudi"
+      },
+      {
+        "country": "NED",
+        "player_id": "27",
+        "name": "STAPELBROEK, Ronald"
       },
       {
         "country": "NED",
@@ -47076,6 +47111,11 @@
         "country": "NED",
         "player_id": "15",
         "name": "TEMMINK, Mariska"
+      },
+      {
+        "country": "NED",
+        "player_id": "28",
+        "name": "VEENHUIS, Saskia"
       },
       {
         "country": "NED",
