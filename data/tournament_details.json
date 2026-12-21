@@ -59478,8 +59478,14 @@
         "event_id": "1",
         "name": "ME",
         "draws": 2,
-        "entries": 5,
+        "entries": 9,
         "participants": [
+          [
+            "9"
+          ],
+          [
+            "10"
+          ],
           [
             "4"
           ],
@@ -59490,10 +59496,16 @@
             "2"
           ],
           [
+            "11"
+          ],
+          [
             "3"
           ],
           [
             "7"
+          ],
+          [
+            "19"
           ]
         ]
       },
@@ -59501,13 +59513,22 @@
         "event_id": "2",
         "name": "VE",
         "draws": 2,
-        "entries": 2,
+        "entries": 5,
         "participants": [
           [
             "5"
           ],
           [
+            "17"
+          ],
+          [
+            "12"
+          ],
+          [
             "6"
+          ],
+          [
+            "16"
           ]
         ]
       },
@@ -59515,11 +59536,17 @@
         "event_id": "3",
         "name": "MD",
         "draws": 2,
-        "entries": 2,
+        "entries": 4,
         "participants": [
+          [
+            "9"
+          ],
           [
             "1",
             "3"
+          ],
+          [
+            "14"
           ],
           [
             "8"
@@ -59530,17 +59557,47 @@
         "event_id": "4",
         "name": "VD",
         "draws": 2,
-        "entries": 0,
-        "participants": []
+        "entries": 6,
+        "participants": [
+          [
+            "18"
+          ],
+          [
+            "5",
+            "13"
+          ],
+          [
+            "17"
+          ],
+          [
+            "12"
+          ],
+          [
+            "15"
+          ],
+          [
+            "16"
+          ]
+        ]
       },
       {
         "event_id": "5",
         "name": "GD",
         "draws": 2,
-        "entries": 1,
+        "entries": 4,
         "participants": [
           [
+            "18"
+          ],
+          [
+            "11",
+            "15"
+          ],
+          [
             "3"
+          ],
+          [
+            "12"
           ]
         ]
       }
@@ -59590,6 +59647,21 @@
     "entries": [
       {
         "country": null,
+        "player_id": "9",
+        "name": "BERTENS, JONATHAN"
+      },
+      {
+        "country": null,
+        "player_id": "10",
+        "name": "BOKHORST, LARS"
+      },
+      {
+        "country": null,
+        "player_id": "18",
+        "name": "BREUKERS, CORINE"
+      },
+      {
+        "country": null,
         "player_id": "4",
         "name": "CHEUNG, JUN LIM"
       },
@@ -59597,6 +59669,11 @@
         "country": null,
         "player_id": "5",
         "name": "DIEMEL, VEDA"
+      },
+      {
+        "country": null,
+        "player_id": "17",
+        "name": "EVERSDIJK, ELINE"
       },
       {
         "country": null,
@@ -59610,8 +59687,18 @@
       },
       {
         "country": null,
+        "player_id": "11",
+        "name": "KEIJZER, JOP de"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "LAKERVELD, SVEN"
+      },
+      {
+        "country": null,
+        "player_id": "12",
+        "name": "MANENSCHIJN, LOTTE"
       },
       {
         "country": null,
@@ -59620,13 +59707,38 @@
       },
       {
         "country": null,
+        "player_id": "13",
+        "name": "NIJSSE, STEFANIE"
+      },
+      {
+        "country": null,
+        "player_id": "14",
+        "name": "OOSTENBRUG, JARNE"
+      },
+      {
+        "country": null,
+        "player_id": "15",
+        "name": "SCHWARTZ, TESS"
+      },
+      {
+        "country": null,
         "player_id": "7",
         "name": "SHAH, VIHAAN"
       },
       {
         "country": null,
+        "player_id": "19",
+        "name": "SINGH, JASPREET"
+      },
+      {
+        "country": null,
         "player_id": "8",
         "name": "STEFFERS, KAI"
+      },
+      {
+        "country": null,
+        "player_id": "16",
+        "name": "VERSTEEG, MEIKE"
       }
     ]
   },
