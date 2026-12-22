@@ -58048,11 +58048,8 @@
         "event_id": "1",
         "name": "Zilver enkel (O11)",
         "draws": 5,
-        "entries": 2,
+        "entries": 1,
         "participants": [
-          [
-            "120"
-          ],
           [
             "114"
           ]
@@ -58073,16 +58070,13 @@
         "event_id": "2",
         "name": "Goud enkel (O13)",
         "draws": 5,
-        "entries": 6,
+        "entries": 5,
         "participants": [
           [
             "125"
           ],
           [
             "116"
-          ],
-          [
-            "121"
           ],
           [
             "122"
@@ -58099,12 +58093,8 @@
         "event_id": "5",
         "name": "Goud dubbel (O13)",
         "draws": 4,
-        "entries": 4,
+        "entries": 3,
         "participants": [
-          [
-            "120",
-            "121"
-          ],
           [
             "125",
             "123"
@@ -58128,8 +58118,12 @@
         "event_id": "10",
         "name": "B Jongens enkel (O19)",
         "draws": 3,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "127"
+          ]
+        ]
       },
       {
         "event_id": "8",
@@ -58181,13 +58175,19 @@
         "event_id": "15",
         "name": "D Enkel (O19)",
         "draws": 5,
-        "entries": 3,
+        "entries": 5,
         "participants": [
+          [
+            "120"
+          ],
           [
             "119"
           ],
           [
             "107"
+          ],
+          [
+            "121"
           ],
           [
             "108"
@@ -58219,8 +58219,12 @@
         "event_id": "23",
         "name": "B Jongens dubbel (O19)",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "127"
+          ]
+        ]
       },
       {
         "event_id": "9",
@@ -58266,8 +58270,12 @@
         "event_id": "17",
         "name": "D Dubbel (O19)",
         "draws": 3,
-        "entries": 2,
+        "entries": 3,
         "participants": [
+          [
+            "120",
+            "121"
+          ],
           [
             "119"
           ],
@@ -58625,6 +58633,11 @@
         "country": null,
         "player_id": "124",
         "name": "Buwalda, Jente"
+      },
+      {
+        "country": null,
+        "player_id": "127",
+        "name": "Cheung, Shinto"
       },
       {
         "country": null,
