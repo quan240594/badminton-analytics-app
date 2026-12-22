@@ -59923,7 +59923,7 @@
         "event_id": "1",
         "name": "ME",
         "draws": 2,
-        "entries": 9,
+        "entries": 11,
         "participants": [
           [
             "9"
@@ -59951,6 +59951,12 @@
           ],
           [
             "19"
+          ],
+          [
+            "24"
+          ],
+          [
+            "25"
           ]
         ]
       },
@@ -59958,7 +59964,7 @@
         "event_id": "2",
         "name": "VE",
         "draws": 2,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "5"
@@ -59973,6 +59979,9 @@
             "6"
           ],
           [
+            "23"
+          ],
+          [
             "16"
           ]
         ]
@@ -59981,10 +59990,15 @@
         "event_id": "3",
         "name": "MD",
         "draws": 2,
-        "entries": 4,
+        "entries": 6,
         "participants": [
           [
-            "9"
+            "20",
+            "8"
+          ],
+          [
+            "9",
+            "22"
           ],
           [
             "1",
@@ -59994,7 +60008,10 @@
             "14"
           ],
           [
-            "8"
+            "21"
+          ],
+          [
+            "24"
           ]
         ]
       },
@@ -60002,7 +60019,7 @@
         "event_id": "4",
         "name": "VD",
         "draws": 2,
-        "entries": 6,
+        "entries": 7,
         "participants": [
           [
             "18"
@@ -60021,6 +60038,9 @@
             "15"
           ],
           [
+            "23"
+          ],
+          [
             "16"
           ]
         ]
@@ -60029,8 +60049,11 @@
         "event_id": "5",
         "name": "GD",
         "draws": 2,
-        "entries": 4,
+        "entries": 6,
         "participants": [
+          [
+            "20"
+          ],
           [
             "18"
           ],
@@ -60043,6 +60066,9 @@
           ],
           [
             "12"
+          ],
+          [
+            "23"
           ]
         ]
       }
@@ -60090,6 +60116,11 @@
       }
     ],
     "entries": [
+      {
+        "country": null,
+        "player_id": "20",
+        "name": "AALDERINK, RUBEN"
+      },
       {
         "country": null,
         "player_id": "9",
@@ -60162,6 +60193,11 @@
       },
       {
         "country": null,
+        "player_id": "21",
+        "name": "PHO, MARTIN"
+      },
+      {
+        "country": null,
         "player_id": "15",
         "name": "SCHWARTZ, TESS"
       },
@@ -60177,13 +60213,33 @@
       },
       {
         "country": null,
+        "player_id": "22",
+        "name": "SMITS, JAIMY"
+      },
+      {
+        "country": null,
+        "player_id": "23",
+        "name": "SPIERING, MARLOES"
+      },
+      {
+        "country": null,
         "player_id": "8",
         "name": "STEFFERS, KAI"
       },
       {
         "country": null,
+        "player_id": "24",
+        "name": "VENGATESH, NAGASHARAN PODALA"
+      },
+      {
+        "country": null,
         "player_id": "16",
         "name": "VERSTEEG, MEIKE"
+      },
+      {
+        "country": null,
+        "player_id": "25",
+        "name": "ZWART, EWAN"
       }
     ]
   },
