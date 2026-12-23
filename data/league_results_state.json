@@ -1,740 +1,983 @@
 {
   "attempts": {},
   "budget": {
-    "dayStart": "2026-12-22T08:00:00+00:00",
-    "workSeconds": 7796.445390972998
+    "dayStart": "2026-12-23T08:00:00+00:00",
+    "workSeconds": 323.838259445
   },
   "gaveUp": [],
-  "lastPoolCheck": "2026-12-22T15:43:55+00:00",
-  "pending": [],
+  "lastPoolCheck": "2026-12-23T15:38:27+00:00",
+  "pending": [
+    "1855",
+    "1856",
+    "1857",
+    "2301",
+    "2302",
+    "2303",
+    "2316",
+    "2336",
+    "2338",
+    "2344",
+    "2345",
+    "2346",
+    "2347",
+    "2348",
+    "2349",
+    "2392",
+    "2393",
+    "2394",
+    "2745",
+    "2746",
+    "2747",
+    "2749",
+    "2750",
+    "2751",
+    "2763",
+    "3525",
+    "3526",
+    "3527",
+    "3528",
+    "4125",
+    "4126",
+    "4127",
+    "4128",
+    "4129",
+    "5232",
+    "5233",
+    "5234",
+    "5235",
+    "5236",
+    "5237",
+    "5480",
+    "5506",
+    "5507",
+    "5508",
+    "5509",
+    "5510",
+    "5981",
+    "6094",
+    "6111",
+    "6290",
+    "6291",
+    "6528",
+    "63",
+    "64",
+    "65",
+    "66",
+    "71",
+    "284",
+    "285",
+    "286",
+    "2468",
+    "2469",
+    "2470",
+    "2471",
+    "2472",
+    "2473",
+    "2474",
+    "3003",
+    "3004",
+    "3005",
+    "3006",
+    "3007",
+    "3008",
+    "4746",
+    "4990",
+    "4991",
+    "4992",
+    "4993",
+    "5427",
+    "5428",
+    "5429",
+    "5430",
+    "5431",
+    "5432",
+    "5433",
+    "5434",
+    "5435",
+    "5613",
+    "5614",
+    "5615",
+    "5616",
+    "5916",
+    "6327",
+    "441",
+    "442",
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "2149",
+    "2150",
+    "2151",
+    "2152",
+    "2153",
+    "2154",
+    "2155",
+    "2156",
+    "2157",
+    "2158",
+    "2159",
+    "2160",
+    "2240",
+    "2241",
+    "2242",
+    "2243",
+    "2244",
+    "2249",
+    "2250",
+    "3529",
+    "3530",
+    "3531",
+    "3532",
+    "3533",
+    "3870",
+    "3871",
+    "3872",
+    "3873",
+    "3874",
+    "3875",
+    "3876",
+    "3877",
+    "4553",
+    "4554",
+    "4555",
+    "4556",
+    "4557",
+    "4562",
+    "4563",
+    "5997",
+    "5998",
+    "5999",
+    "6000",
+    "6006",
+    "6181",
+    "6228",
+    "6442",
+    "6660",
+    "3",
+    "379",
+    "380",
+    "381",
+    "382",
+    "860",
+    "873",
+    "874",
+    "875",
+    "876",
+    "2289",
+    "2290",
+    "2291",
+    "2292",
+    "2293",
+    "2294",
+    "2387",
+    "2388",
+    "2389",
+    "2390",
+    "2391",
+    "4093",
+    "4094",
+    "4095",
+    "4096",
+    "4631",
+    "4632",
+    "4633",
+    "4634",
+    "4635",
+    "4636",
+    "4639",
+    "5251",
+    "5255",
+    "5256",
+    "5257",
+    "5258",
+    "5259",
+    "5260",
+    "5918",
+    "5919",
+    "5920",
+    "5921",
+    "5922",
+    "5923",
+    "6122",
+    "6123",
+    "6184",
+    "6223",
+    "6287",
+    "6579",
+    "6700",
+    "6701",
+    "383",
+    "384",
+    "402",
+    "407",
+    "408",
+    "409",
+    "410",
+    "415",
+    "792",
+    "793",
+    "794",
+    "1090",
+    "1110",
+    "1111",
+    "1112",
+    "1113",
+    "1537",
+    "1538",
+    "1539",
+    "1541",
+    "1554",
+    "2188",
+    "3264",
+    "3265",
+    "3266",
+    "3489",
+    "3490",
+    "3491",
+    "3492",
+    "4001",
+    "6105",
+    "6124",
+    "6368",
+    "6370",
+    "6574",
+    "6575",
+    "6576",
+    "6577",
+    "6647",
+    "6717",
+    "6718"
+  ],
   "pools": {
     "1": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "4b6671fbc15b61a349d482e852d8360ff4ef5a36ef062a983d7d92565cdbf53c",
       "played": 42
     },
     "10": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "845575c7efd195e8f63e051e28cf928c2121f7c6e2ab242a9c15aa1f8870310c",
       "played": 38
     },
     "100": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "1c165cdfcee6d2fd58d0b3c6c7584cb8692dfe0ebd7a68ec66554981d279d460",
       "played": 31
     },
     "101": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2f56283bb508bfa3ede59357c7a4c93cc8ec21f7443656e283753138f3e7e904",
       "played": 39
     },
     "102": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7b8224ba9eb1b0dfdebdc33562afb59a66a02d84f8d3ec611ab632acc756574a",
       "played": 20
     },
     "103": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "541289d345f7d42b362779ce6aaee5e91b9dd70dbb08965e7ff0f662ab14d523",
       "played": 29
     },
     "104": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "43f2397e8b06ee39eb298fc5f1a1a70a3bd243a0b1d171fdd9ed06dcf07dd43d",
       "played": 39
     },
     "105": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "72eeb370c434d54b2876e1ac075358a07a374fe842b2157bffe12ae235ea836b",
       "played": 40
     },
     "106": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "f7ba03a82166c480af00e2aa91722db72acdbca647d7fa05dbbc1e1f4feb09aa",
       "played": 39
     },
     "107": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3807862227275a80a5f582c05fbaab3e0275333a8cb646d50482288c17d30836",
       "played": 29
     },
     "108": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "37bb085d2ded5c3bd9ed6b03ed7e45bf495d3be597e205e0be8397b52281c996",
       "played": 27
     },
     "109": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "faa5d793b60172be51f9457b488cff06d93becf5dc528001dd8823eb52642919",
       "played": 28
     },
     "11": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "58ffaf653f30fb386a67d2889a6f8005f16a5f44a62aee04f0e16554f72f10f0",
       "played": 39
     },
     "110": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "005b5719c1f72344391d80ba7e07a4b2732006066ba0926611d9b715eb680f5b",
       "played": 21
     },
     "111": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "8a417a5400aec9c302bd766261ef1b79f32d0903f4bc0cbece1b6b8fe5dae77b",
       "played": 29
     },
     "112": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "c524ce19f501121f0906f29f7fbe122bf89ab83b1807c5b1a5fc52250adef873",
       "played": 21
     },
     "113": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "da9bd42437ab3545449f5509b5f56daa2a55814a11fc53a3b73e1d2ac5071d94",
       "played": 21
     },
     "114": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "91c02a2f034e00ba71db486f28985446bedf7ca26009f9634dd82b0f3b5f59d2",
       "played": 22
     },
     "115": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "fdcf908e7633d4f0fa00459052eaf6a6c05b5cff6987b989fee5fc0948b1c482",
       "played": 30
     },
     "116": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6fa3a4edcb7c01d8161e70594a1c73a2d791c50c9914a297d73109a2a372f340",
       "played": 30
     },
     "117": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e680e4f414d0c6fa5b9559ae2cd9d137735417b314a08cd16a99d05c298e04c1",
       "played": 30
     },
     "118": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "5a24e9a9a17ff221dc01a5a827c08de61606c698c0ffb90391e867d46833ef87",
       "played": 29
     },
     "119": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "ead200e7df200f31376daa5501635bfa4f064a7af49266a9bd3fadf8341f457d",
       "played": 29
     },
     "12": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3aef3a8112f17a92367db0d15dcf1014c4760b634cb29adfab5d2556a19e08dd",
       "played": 40
     },
     "120": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3252e8d143d4c49fd437d76cbc2123b4fdcea054e5c39e3293e121ca2028d2cd",
       "played": 40
     },
     "121": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "820843950d6ccda66fdc67e66b7f28d6116396e8cc4d2742586360b5481c0fb5",
       "played": 39
     },
     "122": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "78f0f8ef1fe95d88829b89d3f650f9204faa7d7b517ecc426c0dcfdcdef6f312",
       "played": 30
     },
     "123": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
-      "fingerprint": "e270cf3b737d0209d3741c72c65b15897baef25fae49ad97775b8c1a968e01e7",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
+      "fingerprint": "4871afa4089940ee5411e46fc2916e61cb42852dd26fcaf1646a4bc709f96250",
       "played": 39
     },
     "124": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "4596d9a09c060bc4ec09e2604fad416dff5aa1ac28ff5e55363146a5ab44c9cc",
       "played": 30
     },
     "125": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "99e668e711ea91554093cae7942cac563c12f4276c83a49172ab22299f824b88",
       "played": 29
     },
     "126": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a83da3a341240f8f897030f1d656960be60111ba362ae5ffe04aa84860773f80",
       "played": 40
     },
     "127": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a57911db5a6ca970b101294b6783df5c3ff21deab80fed64a82f9487dbe328a9",
       "played": 30
     },
     "128": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "dfb382507f32cb4d873df174700896ff82aea05d9f0766a2430f00082bea29bf",
       "played": 30
     },
     "129": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "43dbcbddd16084f21e1a56444abb820156361dbb8056b701444b988574bee0f5",
       "played": 22
     },
     "13": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "1e6203b9a10c5bbd969abf461bfd66226271406bb9d39b4d3f456e7da979dce0",
       "played": 40
     },
     "130": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "eed388adc43f3e46969d9dd50fa95133d8cec1b9513fc69a99567e8c99187c1c",
       "played": 30
     },
     "131": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "97cf4d3b0efc48c7cf7565986963c481842db77cb59967161db7526b23dc2a44",
       "played": 30
     },
     "132": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "26fffc452b0428ce15e91d625e82bc8359d4b8dc0da40dd7c37d20080cefeaf5",
       "played": 38
     },
     "133": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
-      "fingerprint": "acc35030fa110c6c7b437eb32134c136224fafef623e25c2a1e906a0cdb4c4cd",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
+      "fingerprint": "638a800eedd4ab88d92f468f1fb610ef8344a178918487ae4af04a46bf475359",
       "played": 40
     },
     "134": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6fe3beee01964a778b1009ddf58179343b359e2c840dc29780a2e7860d6956dd",
       "played": 29
     },
     "135": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e19aa1c52fa0371b9b702ad15b310c46441b1922d76fa0e0e9f8ce19153582f3",
       "played": 40
     },
     "136": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "bdc4fdcc9ea42681243445222c313af9bcd6bb09d301f44803af9fe5caaac727",
       "played": 30
     },
     "137": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e58613feb4541b2c7a832f4068141420a8217c02dfac0b287cb0f319fbd12aa2",
       "played": 40
     },
     "138": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "30f09747de42c396c01f460951f07e81e826ad9d51c05c2e3e92fee7b3c582c0",
       "played": 31
     },
     "139": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "44474020571bf5645c4aba15b8d4fb32043e9b4f75c934be02032571d00f48fe",
       "played": 22
     },
     "14": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "93ee074e6be2982f47a1c4678c26dc1b5536f0a630d6f2c0c46ba606a7065166",
       "played": 41
     },
     "140": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "be4afa3af7b7f590379962489107bab0fd4793e5269c81b10a56a17947394668",
       "played": 29
     },
     "141": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "620fc622c9d39b2ccba6e10e460268be33b2996552c84b4b5b933a40d5727d08",
       "played": 30
     },
     "142": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6774132419aecd9e97b1af001649ca09fe6ecffcfdf5806c4d13927065e3fbfb",
       "played": 30
     },
     "143": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "63a5c13e98194adceb432d9286ec63e06b55b11dd62df26bdaf9d70ef68b3342",
       "played": 40
     },
     "144": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "9d7cfe5a532212f07aa17cd371bc08d427d6f7e049c0a6625066c56cba68ab09",
       "played": 38
     },
     "145": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
-      "fingerprint": "3b02129831262485b7ba08ac4b06bea7baef5ab44c2ea0690ce49c2ac368b1cf",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
+      "fingerprint": "6000926005398f9ca602eea26396aa7036e76e21b90b4300e22d6061a32a4da4",
       "played": 21
     },
     "146": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3bc2fa03ba057d9c86daee2d6c658bdb335323a693452e7e990dd01590f8d02f",
       "played": 30
     },
     "15": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "bf1cbe944a14efda4ea5507fa467dbc927bbd6f0d0ebccbbdb805260c237da93",
       "played": 41
     },
     "16": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "87971834307a1f4bf2d24565281b3f1724c391738ef7a915e34cd0b93e8d9b91",
       "played": 40
     },
     "17": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "4a6c5932fc63e27115e473e05cbf5ee1cdad66dd808ba19bc8740c8fc3f13f12",
       "played": 38
     },
     "18": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
-      "fingerprint": "ef8c71514f1e14853b8f58585a2c1df92667d8c1bbb5a3d4bbda4342467c3227",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
+      "fingerprint": "072c38958a757e0f0142e01dba777141602f00538085c7f0fb0073f9670bb2cb",
       "played": 40
     },
     "19": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6e848ad8616f75636886309c74653ed9e964ef9a5d339644c9364e09610c9df2",
       "played": 38
     },
     "2": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "8dd8eec93d4f4590a651976a0f5190a1320665ce5612580360d9bfe8934568d5",
       "played": 40
     },
     "20": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e46c6cf65c8e835718d6604ec8727c0834f8dd02ea804ab359c7c96370bfdd41",
       "played": 40
     },
     "21": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "950dbf451737a377db900ea13701db74111471583f8662f3211f668d8f07be96",
       "played": 40
     },
     "22": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "493ca6354a1446db788041befef0c8294b9c78f8aac94db0b5e1c67db397c2b3",
       "played": 40
     },
     "23": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a3792e0b40646a7cdeed1030a996a4b7ad19fade6a8c6aba22ba3a7ae8516e9d",
       "played": 39
     },
     "24": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "9e477ebdb9498f15736c1b4bd185472f6b58232c9121e10263daa70bcd170b4e",
       "played": 39
     },
     "25": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d7f878911cf48ab9a9e2a9f6080837482f3221497ad1798a2fa0c4d4a62d6d78",
       "played": 39
     },
     "26": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6e7f9c7422e4fb29eefab7700525ee60c603c12886db0e958000c4e3f14c1b5c",
       "played": 41
     },
     "27": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "eef0c6f3c03ca343c68b88d5bbb72a13e73ff0caee10a3bb4abdfb29a731848e",
       "played": 39
     },
     "28": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "1b156d9373a76c80706c4b0c6c340d7e4ec609906f99bb1879a2072878dacd69",
       "played": 37
     },
     "29": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "1e5bd3179ca5a93aa5eb7d8fe6faba3367fe5fbaa93614341e71a26ce6eb8b7d",
       "played": 42
     },
     "3": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "af4235371bbf5f2fe22f12a374da5a9e7cfd5a0c4d186430f16f8bea09b58a30",
       "played": 40
     },
     "30": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e80ec9ecf5f8ff12a238399364fe6f0a7395fac31b8522fb9fa817fc87152a22",
       "played": 40
     },
     "31": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "cd20bf5e6ce7706eda0f70c2fc32f7fd59a7d09a1e73ea30dfcdb415080b8276",
       "played": 40
     },
     "32": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
-      "fingerprint": "be327ef52bcd6fdea766c0ef452b6d079732fe2b1dd694fb874b5409806f6681",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
+      "fingerprint": "5532bb6d8e5132075fa185fb249a9bf9aec7b333896a5936fd3df54947a83395",
       "played": 30
     },
     "33": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a9003b80e71f5eaa3138a0c67ed356f404110b325c936e5893ccf1f46f6b3a9c",
       "played": 29
     },
     "34": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7548bd968e09a900e7ff8196e2af2e5b01be994af24f76ccfac8e230f6b5e927",
       "played": 30
     },
     "35": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "b4fe1f148fb11e0ace59117bc63d7958ad891687773a79adb70b40d9dc6f6bb1",
       "played": 37
     },
     "36": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "1e79d1c88361be5b39c6165a3e12fba8ccb601f74347eaff59a9342966c93d2a",
       "played": 30
     },
     "37": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7b96d9ea6c70c6d887b1bc6af8caf2fbea1117483cf59cd706a76ddefb905167",
       "played": 41
     },
     "38": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "5ba08a629ee0a2aaafd61d997c85cb16ccedb3d7d0c4800ab2d29dae86098dd6",
       "played": 40
     },
     "39": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "c485d67506b3e080a09db6d6d0fdfd42612be7a8f20e76378f0d105d84c6df70",
       "played": 40
     },
     "4": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3b8db7dc4ad332b545b6affb5ba266ddddb0354da2b0f913e65a220707352a7a",
       "played": 40
     },
     "40": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2d5ee5944f9eefa4c554c72b7938a7c8edafa465b6a3b50d6aff31c1ea6c3b80",
       "played": 40
     },
     "41": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "23754746a06392a80489952e870410a4eca8657884b45356f4b4504b5620ef11",
       "played": 30
     },
     "42": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "037605bf535b5c772794de5e31ca4b5db59e1bb58d42b8e4f6d4e89f0a2945f1",
       "played": 30
     },
     "43": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "f2dcdd3499d108ff85277571d4fb23474d51d01f99904e47b5246c831f7b8eb9",
       "played": 42
     },
     "44": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "987305f2d6170188b34c65298edeebe13bf284b4aad171efefa31a47c9d8d9d2",
       "played": 30
     },
     "45": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "ee2a3f1d157a20191933e2c2229243fc75c818230a0bf8196b248946f2dcbc02",
       "played": 40
     },
     "46": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "301bfa3853047f0e1f338697f7a55df17929dec7a303ed0af5d7b4a0730748d3",
       "played": 40
     },
     "47": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "4d8e54b69a26c2921952d6cacab48c4a08e7cd40b8cd09d5f84614e7598da400",
       "played": 28
     },
     "48": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "296da2e23bc43ce2c00d0a99f8ea39375553d1d2a0cb8f383ec74a4ab35e4b12",
       "played": 40
     },
     "49": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "668943535002c0b8a32b10797acef98226e25d482550e0cfd7ae534acbb3acc3",
       "played": 40
     },
     "5": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2e3e0b378263603e86fcab1b719d0a5fc94ba9e3c65188abda432e02098a11fb",
       "played": 40
     },
     "50": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "66ee91771c9ec03b437804b34a17bfa13df193f2d0eba325beed889c05ff7dd9",
       "played": 40
     },
     "51": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e45bd4f842b9b72330ae245683b8789fef62d427b3cd70c75e7543c24b77b761",
       "played": 30
     },
     "52": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7838eea0cb437c2306ce7ab9b443c61a4f824f19fe3f977ba59cbd04b8c25bfe",
       "played": 40
     },
     "53": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "98b51179d3b1dd9e2ca3e43001f733530cdea587141dc25edcc804c45499bf0b",
       "played": 39
     },
     "54": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "8ff454a6395bdc2cd001e33150f36b352d95b7d6413a346601718bf3c1ec791b",
       "played": 38
     },
     "55": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6fdde539ab0d623b01ff9c8e891e05021d13d8d3c0048064ce6964dc8b65c8df",
       "played": 28
     },
     "56": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "b7aeaba710bad0f39dd2cba6e0a61724e42662177844818a22ad7714b686db7c",
       "played": 37
     },
     "57": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "52823255e3cf8562c37a5777a11c079aefed2f541855765cdc459ecef9adc4b4",
       "played": 30
     },
     "58": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "37afead760d2fe8f17475db5842bc94b75ac50d3be5f13b93724cecd239fc251",
       "played": 29
     },
     "59": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2e379af3a9961d9cd7a5edf4dc1ccd42cb0b90dcbf7b70118dfe733e28609dfc",
       "played": 30
     },
     "6": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "532de120b2c7bee6eb5ae484aea45c300c4e8c2e5c29c1c8a453213bf56dd218",
       "played": 40
     },
     "60": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "bcd09b54b85a9ffbd38eff055639e1402e49271b66686c962e07325bbe6b5d82",
       "played": 38
     },
     "61": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2e8903c8effc0bc9a628f80592902d8e4f2c1281448710201587d6689a5656f0",
       "played": 29
     },
     "62": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3c4ed74aac7850ce012043dbf127609bf2ce8d9f9fd630053932e9d10215e55d",
       "played": 30
     },
     "63": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7906593ce2020a7b5a6f9f02ccb65544d4cc7ac68d679408838d03fd815592bf",
       "played": 41
     },
     "64": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "ccab2add8af212bcc1347e265992433d39d407a2adf4b1be739a9cd2efd7f744",
       "played": 30
     },
     "65": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "20326a1fac3cd86d8afbb145518cd543cef53385022240720eb178554ef68e9c",
       "played": 30
     },
     "66": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "39548ee0866bfabff2cf373f0ca40d52ecc0d3444cbd8f88fe391ae31ce81fd7",
       "played": 30
     },
     "67": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d78df95e90eea214d66a89ad625f7540a68af39ecda5a1ed3b8901f6f7edeccb",
       "played": 29
     },
     "68": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "7b2564e43a358b2b4651f1d847e22cc9e58512a0337871c6944d5047711bf04a",
       "played": 40
     },
     "69": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3b965608f5d446c6f0734627fb2c285121d6dd26a6736f74c26dfd396382ca36",
       "played": 39
     },
     "7": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "798f48396e040c56afd1eba1bd72a08d53bd42e143cee57daff6f81ef3cb45fa",
       "played": 40
     },
     "70": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3ba89b3096c748c66c695151bab39ac2530aa778534982e0d7c3180884fee513",
       "played": 28
     },
     "71": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "b7ec19d05741b5c3bb75b2b83349fd75d69ae9f40a8a13d4076e29e05e5cff83",
       "played": 40
     },
     "72": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "ac8972649d2559eb16974e2ee92eb1fbddeab1a304cd2642b88c22bf09bdcbeb",
       "played": 30
     },
     "73": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "6af775a3db4891fff27840b8fd08c1a5fe6c55070921888ad94fc7e07ca717e3",
       "played": 31
     },
     "74": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "287c06e692b5df8ebbf08df169bdfc8ae089f32fcfdf2b171b38e4d7de535ca6",
       "played": 40
     },
     "75": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3e943addb6fd040591eb3022c1fd69755326890d32bf81ba09273e61808d3475",
       "played": 30
     },
     "76": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d5213c7df7aadf445a68dcddbe6ec7edee1b66fd4a873413d2c93f8bd14f2d69",
       "played": 29
     },
     "77": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "5ed750adc4923d8ba498d46ab7ac17527699e37f042b9a6c7e54746609aa399b",
       "played": 30
     },
     "78": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "07269e0899a73a667b3ea4729392f6db32936bb27229fabb3c33696907a47346",
       "played": 38
     },
     "79": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "31d3320cc32fe202d6936bf2d0635c7aed822f417e1b9c7792e40fb2cba0a316",
       "played": 30
     },
     "8": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "450ddba39ddd92e6a9f95093a802650dc341498591acd7773222d46ca99d2cc4",
       "played": 40
     },
     "80": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2201ae2aef0ca16aab6672d6a423eab620e0eddc7c08dc85ba5bf64ec73e5545",
       "played": 29
     },
     "81": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3d0ee90780151deb53ac7db3ba7f9fa5df84d554d5366c6ecd74d5eba2220d26",
       "played": 31
     },
     "82": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e52abe99691d418077f720ba08be387f085752f41b1a42caf7db88a863b9a2b0",
       "played": 40
     },
     "83": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d277361a72d3f908dd07b4bea9aab755d5e136f2ad44d3a8e1efd7ac7fa1dc1b",
       "played": 30
     },
     "84": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d764c49789c96c6db6c1ce440e0b580aa12cfc2d76d4a560b9720b8ea4405c69",
       "played": 40
     },
     "85": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "0eeae3e343dea4047a167e6b6a011215e6bd215e772d01fe492bfe5427286459",
       "played": 39
     },
     "86": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "2adfb7a2fed64b35625914e0fa350911d2ec03f810d4c146550dfd33a863a42c",
       "played": 41
     },
     "87": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "cdebb7f50300aa5610f8d4384e490c42bda1d6b02a07ed89381b9950989c3292",
       "played": 39
     },
     "88": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "0b20abe1cb084c0ef1fae5ead68172cda24a560b6fcf2d45767e12b28358d844",
       "played": 40
     },
     "89": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3f4a05fbd319a50fbdb24d620677e2e8ee51b80d3bf03b7793060658041a182f",
       "played": 41
     },
     "9": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a7f2979a560f03bff6f8b9c7c8b1bc359f317d2a183880fc73575ee7fa661e9d",
       "played": 40
     },
     "90": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "a2dba1c3c79db437edfbe10b3c2a6930576bf3bd806fff197e27c139995abcbc",
       "played": 39
     },
     "91": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "f0035d39fb8ff135abe8bc8b3f2d62f04576a739b1707ff5873bb0f874ece69a",
       "played": 28
     },
     "92": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "ec3550f47164deea69f57c8ef5f301032f1709c74fee23c5267ea74a62c2f6e4",
       "played": 38
     },
     "93": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "8a399a020a41c5f9ac8aee2b591add5c979b2a20cb814eecea157399be222854",
       "played": 40
     },
     "94": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "d42cc51258a301f31307c1861d3d8f59d2e21a93fe8557cc875b409f6b85f017",
       "played": 40
     },
     "95": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "e7eb53232db3a4db5b3b44eb329a871fadfed00f7d6ff5c1876a143407ad63e8",
       "played": 29
     },
     "96": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "4f8bd59050279b560a291e9fda3878ddd526178b1586999dadef89cf47233caa",
       "played": 29
     },
     "97": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "3b005090e3249e6f07783b9e8c9b9abbd88b4143e25ba2e611504ba345f837e1",
       "played": 29
     },
     "98": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "b6bf05b69e6517ce66fffeb4297437b2fb537c15ce2abb875a540b1ff80ed85b",
       "played": 29
     },
     "99": {
-      "checkedAt": "2026-12-22T15:43:55+00:00",
+      "checkedAt": "2026-12-23T15:38:27+00:00",
       "fingerprint": "99b1e5577f3dbc61674e043ae616b66117c5b2b1fc4ef685766cbff36bc1e4d4",
       "played": 30
     }
