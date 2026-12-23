@@ -57180,8 +57180,13 @@
         "event_id": "3",
         "name": "Herendubbel C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "2",
+            "3"
+          ]
+        ]
       },
       {
         "event_id": "10",
@@ -57236,8 +57241,13 @@
         "event_id": "5",
         "name": "Damesdubbel D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "4",
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "14",
@@ -57278,8 +57288,17 @@
         "event_id": "8",
         "name": "Gemengd dubbel D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "3",
+            "4"
+          ]
+        ]
       },
       {
         "event_id": "17",
@@ -57304,7 +57323,28 @@
       }
     ],
     "draws": [],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "4",
+        "name": "Kooistra, Christine"
+      },
+      {
+        "country": null,
+        "player_id": "1",
+        "name": "Sassenburg-Spaargaren, Jennifer"
+      },
+      {
+        "country": null,
+        "player_id": "2",
+        "name": "Spaargaren-Sassenburg, Jacky"
+      },
+      {
+        "country": null,
+        "player_id": "3",
+        "name": "Storij, Frank"
+      }
+    ]
   },
   "87124F12-6214-4C12-95B0-40B8886F9434": {
     "events": [
