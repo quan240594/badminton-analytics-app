@@ -47038,13 +47038,13 @@
             "12"
           ],
           [
+            "7"
+          ],
+          [
             "17"
           ],
           [
             "15"
-          ],
-          [
-            "7"
           ]
         ]
       },
@@ -47075,8 +47075,12 @@
         "event_id": "26",
         "name": "Rol ME B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "29"
+          ]
+        ]
       },
       {
         "event_id": "31",
@@ -47152,11 +47156,14 @@
         "event_id": "30",
         "name": "Rol GD B",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "4",
             "1"
+          ],
+          [
+            "29"
           ]
         ]
       },
@@ -47186,6 +47193,10 @@
         "entries": 5,
         "participants": [
           [
+            "7",
+            "5"
+          ],
+          [
             "9"
           ],
           [
@@ -47197,10 +47208,6 @@
           ],
           [
             "26"
-          ],
-          [
-            "7",
-            "5"
           ]
         ]
       },
@@ -47267,6 +47274,11 @@
       },
       {
         "country": "NED",
+        "player_id": "7",
+        "name": "IJDEMA, Bridt"
+      },
+      {
+        "country": "NED",
         "player_id": "8",
         "name": "KLJAJIC, Sandra"
       },
@@ -47299,6 +47311,11 @@
         "country": "BEL",
         "player_id": "26",
         "name": "MONDELAERS, Alicia"
+      },
+      {
+        "country": "NED",
+        "player_id": "29",
+        "name": "RUNHART, Michel"
       },
       {
         "country": "BEL",
@@ -47334,11 +47351,6 @@
         "country": "NED",
         "player_id": "10",
         "name": "VELLINGA, Patrick"
-      },
-      {
-        "country": "NED",
-        "player_id": "7",
-        "name": "VERHOEVEN, Iris"
       },
       {
         "country": "NED",
