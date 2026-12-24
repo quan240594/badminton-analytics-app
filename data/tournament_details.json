@@ -59282,8 +59282,11 @@
         "event_id": "13",
         "name": "ME-A (3-5 divisie)",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "21"
+          ],
           [
             "2"
           ]
@@ -59346,17 +59349,24 @@
         "event_id": "3",
         "name": "JEUGD | Jongens enkel - A/B/C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "30"
+          ]
+        ]
       },
       {
         "event_id": "4",
         "name": "JEUGD | Jongens enkel - D",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "12"
+          ],
+          [
+            "35"
           ]
         ]
       },
@@ -59364,7 +59374,7 @@
         "event_id": "2",
         "name": "JEUGD | Jongens enkel - Goud",
         "draws": 0,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "1"
@@ -59379,6 +59389,9 @@
             "9"
           ],
           [
+            "33"
+          ],
+          [
             "15"
           ]
         ]
@@ -59387,8 +59400,11 @@
         "event_id": "1",
         "name": "JEUGD | Jongens enkel - Zilver",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
+          [
+            "24"
+          ],
           [
             "8"
           ],
@@ -59426,15 +59442,23 @@
         "event_id": "6",
         "name": "JEUGD | Meisjes enkel - Goud",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "28"
+          ]
+        ]
       },
       {
         "event_id": "5",
         "name": "JEUGD | Meisjes enkel - Zilver",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "27"
+          ]
+        ]
       },
       {
         "event_id": "21",
@@ -59443,6 +59467,7 @@
         "entries": 1,
         "participants": [
           [
+            "23",
             "17"
           ]
         ]
@@ -59454,6 +59479,7 @@
         "entries": 1,
         "participants": [
           [
+            "22",
             "16"
           ]
         ]
@@ -59468,6 +59494,7 @@
             "4"
           ],
           [
+            "31",
             "20"
           ]
         ]
@@ -59476,10 +59503,14 @@
         "event_id": "24",
         "name": "MD-D (recreanten - niet competitie)",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "13"
+          ],
+          [
+            "26",
+            "29"
           ]
         ]
       },
@@ -59498,8 +59529,15 @@
         "event_id": "26",
         "name": "VD-B (6 divisie)",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "34"
+          ],
+          [
+            "32"
+          ]
+        ]
       },
       {
         "event_id": "27",
@@ -59519,16 +59557,19 @@
         "event_id": "29",
         "name": "GD-A (3-5 divisie)",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
-            "2"
+            "17"
           ],
           [
             "3"
           ],
           [
-            "17"
+            "2"
+          ],
+          [
+            "21"
           ]
         ]
       },
@@ -59536,9 +59577,14 @@
         "event_id": "30",
         "name": "GD-B (6 divisie + mannencomp)",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
+            "34",
+            "22"
+          ],
+          [
+            "32",
             "16"
           ]
         ]
@@ -59547,8 +59593,11 @@
         "event_id": "31",
         "name": "GD-C (najaar/voorjaarcomp (recreanten))",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "31"
+          ],
           [
             "20"
           ]
@@ -59558,8 +59607,12 @@
         "event_id": "32",
         "name": "GD-D (recreanten - niet competitie)",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "29"
+          ]
+        ]
       },
       {
         "event_id": "11",
@@ -59583,7 +59636,8 @@
             "14"
           ],
           [
-            "12"
+            "12",
+            "35"
           ]
         ]
       },
@@ -59591,7 +59645,7 @@
         "event_id": "10",
         "name": "JEUGD | Dubbel - Goud",
         "draws": 0,
-        "entries": 3,
+        "entries": 5,
         "participants": [
           [
             "1",
@@ -59600,6 +59654,12 @@
           [
             "6",
             "7"
+          ],
+          [
+            "25"
+          ],
+          [
+            "28"
           ],
           [
             "15"
@@ -59635,6 +59695,11 @@
       },
       {
         "country": null,
+        "player_id": "21",
+        "name": "BAKKER, Stan"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "BELTMAN, Gerjanne"
       },
@@ -59660,8 +59725,53 @@
       },
       {
         "country": null,
+        "player_id": "22",
+        "name": "DOORN, Menno van"
+      },
+      {
+        "country": null,
+        "player_id": "23",
+        "name": "FLENTGE, Colin"
+      },
+      {
+        "country": null,
+        "player_id": "24",
+        "name": "FOO, Liam"
+      },
+      {
+        "country": null,
         "player_id": "8",
         "name": "GUPTA, Neymish"
+      },
+      {
+        "country": null,
+        "player_id": "25",
+        "name": "GUPTA, Riyanshi"
+      },
+      {
+        "country": null,
+        "player_id": "26",
+        "name": "HEUS, Martin"
+      },
+      {
+        "country": null,
+        "player_id": "27",
+        "name": "HOEBE, Marielle"
+      },
+      {
+        "country": null,
+        "player_id": "28",
+        "name": "HURK, Fenne van den"
+      },
+      {
+        "country": null,
+        "player_id": "29",
+        "name": "MAAS, Stephan"
+      },
+      {
+        "country": null,
+        "player_id": "30",
+        "name": "MEDIC, Jovan"
       },
       {
         "country": null,
@@ -59675,13 +59785,33 @@
       },
       {
         "country": null,
+        "player_id": "31",
+        "name": "NIEUWENHUIJS, Sandor"
+      },
+      {
+        "country": null,
+        "player_id": "32",
+        "name": "RIETVELT, Gwen"
+      },
+      {
+        "country": null,
         "player_id": "11",
         "name": "SAIL, Shlok"
       },
       {
         "country": null,
+        "player_id": "33",
+        "name": "SCHELLEBERGER, Auke"
+      },
+      {
+        "country": null,
         "player_id": "12",
         "name": "SHIV SHANKAR, Akshath"
+      },
+      {
+        "country": null,
+        "player_id": "34",
+        "name": "SIKMA, Harma"
       },
       {
         "country": null,
@@ -59697,6 +59827,11 @@
         "country": null,
         "player_id": "15",
         "name": "THAKUR, Rayansh"
+      },
+      {
+        "country": null,
+        "player_id": "35",
+        "name": "VIJAYAKUMAR, Shaurya"
       },
       {
         "country": null,
