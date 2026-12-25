@@ -200667,6 +200667,184 @@
           "played_at": "di 29-12-2026 15:00"
         }
       ]
+    },
+    "30": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "85",
+              "name": "Vajun Chintha"
+            },
+            {
+              "player_id": "89",
+              "name": "Aakrit Seth"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "1",
+              "name": "John Michael Singcay"
+            },
+            {
+              "player_id": "107",
+              "name": "Riley Wijaya"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "68",
+              "name": "Haricharan Mutyala"
+            },
+            {
+              "player_id": "72",
+              "name": "Sai Pranav Sukka"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "435",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "85",
+                  "name": "Vajun Chintha",
+                  "member_id": "5012927"
+                },
+                {
+                  "player_id": "89",
+                  "name": "Aakrit Seth",
+                  "member_id": "50012479"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "1",
+                  "name": "John Michael Singcay",
+                  "member_id": "50018162"
+                },
+                {
+                  "player_id": "107",
+                  "name": "Riley Wijaya"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:00"
+        },
+        {
+          "match_id": "437",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "85",
+                  "name": "Vajun Chintha",
+                  "member_id": "5012927"
+                },
+                {
+                  "player_id": "89",
+                  "name": "Aakrit Seth",
+                  "member_id": "50012479"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "68",
+                  "name": "Haricharan Mutyala",
+                  "member_id": "4991545"
+                },
+                {
+                  "player_id": "72",
+                  "name": "Sai Pranav Sukka",
+                  "member_id": "4987948"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        },
+        {
+          "match_id": "438",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "1",
+                  "name": "John Michael Singcay",
+                  "member_id": "50018162"
+                },
+                {
+                  "player_id": "107",
+                  "name": "Riley Wijaya"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "68",
+                  "name": "Haricharan Mutyala",
+                  "member_id": "4991545"
+                },
+                {
+                  "player_id": "72",
+                  "name": "Sai Pranav Sukka",
+                  "member_id": "4987948"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        }
+      ]
     }
   }
 }
