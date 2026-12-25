@@ -196480,6 +196480,210 @@
           "played_at": null
         }
       ]
+    },
+    "12": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "48",
+              "name": "Medina Syahal"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "46",
+              "name": "Sidhart Prasanth"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "13",
+              "name": "Isabella Panarello"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "188",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "46",
+                  "name": "Sidhart Prasanth",
+                  "member_id": "50019705"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "13",
+                  "name": "Isabella Panarello",
+                  "member_id": "5004873"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 08:30"
+        },
+        {
+          "match_id": "184",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "48",
+                  "name": "Medina Syahal",
+                  "member_id": "10001961"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "46",
+                  "name": "Sidhart Prasanth",
+                  "member_id": "50019705"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 10:30"
+        },
+        {
+          "match_id": "187",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "48",
+                  "name": "Medina Syahal",
+                  "member_id": "10001961"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "13",
+                  "name": "Isabella Panarello",
+                  "member_id": "5004873"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 11:30"
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "48",
+                  "name": "Medina Syahal"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            }
+          ],
+          "games": [],
+          "played_at": null
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "46",
+                  "name": "Sidhart Prasanth"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            }
+          ],
+          "games": [],
+          "played_at": null
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "13",
+                  "name": "Isabella Panarello"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            }
+          ],
+          "games": [],
+          "played_at": null
+        }
+      ]
     }
   }
 }
