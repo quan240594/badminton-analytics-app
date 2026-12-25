@@ -56986,8 +56986,12 @@
         "event_id": "7",
         "name": "ME-O13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "13",
@@ -57028,8 +57032,12 @@
         "event_id": "14",
         "name": "VE-O15",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "2"
+          ]
+        ]
       },
       {
         "event_id": "5",
@@ -57049,8 +57057,13 @@
         "event_id": "3",
         "name": "GD-O15",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1",
+            "2"
+          ]
+        ]
       },
       {
         "event_id": "9",
@@ -57124,7 +57137,18 @@
       }
     ],
     "draws": [],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "1",
+        "name": "Kadiyala, Kashyap"
+      },
+      {
+        "country": null,
+        "player_id": "2",
+        "name": "Meyarutchelvan, Amirtha"
+      }
+    ]
   },
   "58CB66DD-07EC-4B4A-B25A-3CECC119A4DF": {
     "events": [],
