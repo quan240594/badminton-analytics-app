@@ -199180,6 +199180,320 @@
           "played_at": null
         }
       ]
+    },
+    "24": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "18",
+              "name": "Maja Bak"
+            },
+            {
+              "player_id": "22",
+              "name": "Shevaliny Seetaram"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "37",
+              "name": "Jente Buwalda"
+            },
+            {
+              "player_id": "47",
+              "name": "Pramod Punyakoti"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "8",
+              "name": "Shresta Dinakaran"
+            },
+            {
+              "player_id": "30",
+              "name": "Bram den Haan"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "67",
+              "name": "Varsha Mithun"
+            },
+            {
+              "player_id": "82",
+              "name": "Anaira Sonare"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "365",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "18",
+                  "name": "Maja Bak",
+                  "member_id": "50021377"
+                },
+                {
+                  "player_id": "22",
+                  "name": "Shevaliny Seetaram",
+                  "member_id": "50019183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "67",
+                  "name": "Varsha Mithun",
+                  "member_id": "50008691"
+                },
+                {
+                  "player_id": "82",
+                  "name": "Anaira Sonare",
+                  "member_id": "50010770"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 08:30"
+        },
+        {
+          "match_id": "359",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "18",
+                  "name": "Maja Bak",
+                  "member_id": "50021377"
+                },
+                {
+                  "player_id": "22",
+                  "name": "Shevaliny Seetaram",
+                  "member_id": "50019183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "37",
+                  "name": "Jente Buwalda",
+                  "member_id": "50007037"
+                },
+                {
+                  "player_id": "47",
+                  "name": "Pramod Punyakoti",
+                  "member_id": "50010281"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:30"
+        },
+        {
+          "match_id": "367",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Shresta Dinakaran",
+                  "member_id": "10003164"
+                },
+                {
+                  "player_id": "30",
+                  "name": "Bram den Haan",
+                  "member_id": "50011455"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "67",
+                  "name": "Varsha Mithun",
+                  "member_id": "50008691"
+                },
+                {
+                  "player_id": "82",
+                  "name": "Anaira Sonare",
+                  "member_id": "50010770"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:30"
+        },
+        {
+          "match_id": "362",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "18",
+                  "name": "Maja Bak",
+                  "member_id": "50021377"
+                },
+                {
+                  "player_id": "22",
+                  "name": "Shevaliny Seetaram",
+                  "member_id": "50019183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Shresta Dinakaran",
+                  "member_id": "10003164"
+                },
+                {
+                  "player_id": "30",
+                  "name": "Bram den Haan",
+                  "member_id": "50011455"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        },
+        {
+          "match_id": "366",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "37",
+                  "name": "Jente Buwalda",
+                  "member_id": "50007037"
+                },
+                {
+                  "player_id": "47",
+                  "name": "Pramod Punyakoti",
+                  "member_id": "50010281"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "67",
+                  "name": "Varsha Mithun",
+                  "member_id": "50008691"
+                },
+                {
+                  "player_id": "82",
+                  "name": "Anaira Sonare",
+                  "member_id": "50010770"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        },
+        {
+          "match_id": "363",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "37",
+                  "name": "Jente Buwalda",
+                  "member_id": "50007037"
+                },
+                {
+                  "player_id": "47",
+                  "name": "Pramod Punyakoti",
+                  "member_id": "50010281"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "8",
+                  "name": "Shresta Dinakaran",
+                  "member_id": "10003164"
+                },
+                {
+                  "player_id": "30",
+                  "name": "Bram den Haan",
+                  "member_id": "50011455"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:30"
+        }
+      ]
     }
   }
 }
