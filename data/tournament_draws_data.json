@@ -197551,6 +197551,320 @@
           "played_at": null
         }
       ]
+    },
+    "17": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "2",
+              "name": "Finn van Kuik"
+            },
+            {
+              "player_id": "3",
+              "name": "Fabian Sanders"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "103",
+              "name": "Arya Le"
+            },
+            {
+              "player_id": "87",
+              "name": "Sarp Özdemir"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "59",
+              "name": "Elsa Lillian Dinh"
+            },
+            {
+              "player_id": "19",
+              "name": "Tanvi Pal Singh Kachhwaha"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "21",
+              "name": "Shawn Meng"
+            },
+            {
+              "player_id": "16",
+              "name": "Oliver Yu"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "267",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "103",
+                  "name": "Arya Le",
+                  "member_id": "50015012"
+                },
+                {
+                  "player_id": "87",
+                  "name": "Sarp Özdemir",
+                  "member_id": "5100221"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "59",
+                  "name": "Elsa Lillian Dinh",
+                  "member_id": "4262"
+                },
+                {
+                  "player_id": "19",
+                  "name": "Tanvi Pal Singh Kachhwaha",
+                  "member_id": "4586"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 09:30"
+        },
+        {
+          "match_id": "263",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Finn van Kuik",
+                  "member_id": "50016048"
+                },
+                {
+                  "player_id": "3",
+                  "name": "Fabian Sanders",
+                  "member_id": "50023671"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "103",
+                  "name": "Arya Le",
+                  "member_id": "50015012"
+                },
+                {
+                  "player_id": "87",
+                  "name": "Sarp Özdemir",
+                  "member_id": "5100221"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 10:00"
+        },
+        {
+          "match_id": "271",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "59",
+                  "name": "Elsa Lillian Dinh",
+                  "member_id": "4262"
+                },
+                {
+                  "player_id": "19",
+                  "name": "Tanvi Pal Singh Kachhwaha",
+                  "member_id": "4586"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "21",
+                  "name": "Shawn Meng",
+                  "member_id": "50026415"
+                },
+                {
+                  "player_id": "16",
+                  "name": "Oliver Yu",
+                  "member_id": "50019481"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 10:30"
+        },
+        {
+          "match_id": "269",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Finn van Kuik",
+                  "member_id": "50016048"
+                },
+                {
+                  "player_id": "3",
+                  "name": "Fabian Sanders",
+                  "member_id": "50023671"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "21",
+                  "name": "Shawn Meng",
+                  "member_id": "50026415"
+                },
+                {
+                  "player_id": "16",
+                  "name": "Oliver Yu",
+                  "member_id": "50019481"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 12:30"
+        },
+        {
+          "match_id": "266",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Finn van Kuik",
+                  "member_id": "50016048"
+                },
+                {
+                  "player_id": "3",
+                  "name": "Fabian Sanders",
+                  "member_id": "50023671"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "59",
+                  "name": "Elsa Lillian Dinh",
+                  "member_id": "4262"
+                },
+                {
+                  "player_id": "19",
+                  "name": "Tanvi Pal Singh Kachhwaha",
+                  "member_id": "4586"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 14:30"
+        },
+        {
+          "match_id": "270",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "103",
+                  "name": "Arya Le",
+                  "member_id": "50015012"
+                },
+                {
+                  "player_id": "87",
+                  "name": "Sarp Özdemir",
+                  "member_id": "5100221"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "21",
+                  "name": "Shawn Meng",
+                  "member_id": "50026415"
+                },
+                {
+                  "player_id": "16",
+                  "name": "Oliver Yu",
+                  "member_id": "50019481"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 15:30"
+        }
+      ]
     }
   }
 }
