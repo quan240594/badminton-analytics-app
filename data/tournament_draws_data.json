@@ -201709,6 +201709,244 @@
           "played_at": "di 29-12-2026 17:00"
         }
       ]
+    },
+    "38": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "50",
+              "name": "Zere Akhylbek"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "57",
+              "name": "Anushka Dash"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "41",
+              "name": "Kyra van den Haak"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "96",
+              "name": "Semmy Lim"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "514",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "50",
+                  "name": "Zere Akhylbek",
+                  "member_id": "5007201"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Semmy Lim",
+                  "member_id": "5003270"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "508",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "50",
+                  "name": "Zere Akhylbek",
+                  "member_id": "5007201"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "57",
+                  "name": "Anushka Dash",
+                  "member_id": "5010517"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "516",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "41",
+                  "name": "Kyra van den Haak",
+                  "member_id": "5005313"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Semmy Lim",
+                  "member_id": "5003270"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "511",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "50",
+                  "name": "Zere Akhylbek",
+                  "member_id": "5007201"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "41",
+                  "name": "Kyra van den Haak",
+                  "member_id": "5005313"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        },
+        {
+          "match_id": "515",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "57",
+                  "name": "Anushka Dash",
+                  "member_id": "5010517"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Semmy Lim",
+                  "member_id": "5003270"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "512",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "57",
+                  "name": "Anushka Dash",
+                  "member_id": "5010517"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "41",
+                  "name": "Kyra van den Haak",
+                  "member_id": "5005313"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 17:00"
+        }
+      ]
     }
   }
 }
