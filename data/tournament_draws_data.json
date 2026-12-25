@@ -198232,6 +198232,244 @@
           "played_at": "ma 28-12-2026 17:30"
         }
       ]
+    },
+    "20": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "6",
+              "name": "Bram van Baak"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "39",
+              "name": "Mads Fokko Geukes"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "38",
+              "name": "Dylan Fluit"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "43",
+              "name": "Kashyap Kadiyala"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "302",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Bram van Baak",
+                  "member_id": "10001932"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "39",
+                  "name": "Mads Fokko Geukes",
+                  "member_id": "50018539"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 09:00"
+        },
+        {
+          "match_id": "310",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "38",
+                  "name": "Dylan Fluit",
+                  "member_id": "50018535"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "43",
+                  "name": "Kashyap Kadiyala",
+                  "member_id": "50005811"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 09:00"
+        },
+        {
+          "match_id": "306",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "39",
+                  "name": "Mads Fokko Geukes",
+                  "member_id": "50018539"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "38",
+                  "name": "Dylan Fluit",
+                  "member_id": "50018535"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 11:00"
+        },
+        {
+          "match_id": "305",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Bram van Baak",
+                  "member_id": "10001932"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "38",
+                  "name": "Dylan Fluit",
+                  "member_id": "50018535"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 13:00"
+        },
+        {
+          "match_id": "309",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "39",
+                  "name": "Mads Fokko Geukes",
+                  "member_id": "50018539"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "43",
+                  "name": "Kashyap Kadiyala",
+                  "member_id": "50005811"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 13:30"
+        },
+        {
+          "match_id": "308",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Bram van Baak",
+                  "member_id": "10001932"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "43",
+                  "name": "Kashyap Kadiyala",
+                  "member_id": "50005811"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "ma 28-12-2026 15:30"
+        }
+      ]
     }
   }
 }
