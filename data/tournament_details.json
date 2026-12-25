@@ -42544,8 +42544,8 @@
       {
         "event_id": "1",
         "name": "Categorie Zilver - Enkel",
-        "draws": 0,
-        "entries": 12,
+        "draws": 5,
+        "entries": 13,
         "participants": [
           [
             "49"
@@ -42581,6 +42581,9 @@
             "69"
           ],
           [
+            "34"
+          ],
+          [
             "75"
           ]
         ]
@@ -42588,7 +42591,7 @@
       {
         "event_id": "2",
         "name": "Categorie Zilver - Dubbel",
-        "draws": 0,
+        "draws": 1,
         "entries": 5,
         "participants": [
           [
@@ -42604,7 +42607,8 @@
             "20"
           ],
           [
-            "94"
+            "94",
+            "34"
           ],
           [
             "64",
@@ -42615,7 +42619,7 @@
       {
         "event_id": "3",
         "name": "Categorie Goud - Enkel",
-        "draws": 0,
+        "draws": 8,
         "entries": 22,
         "participants": [
           [
@@ -42646,6 +42650,9 @@
             "97"
           ],
           [
+            "87"
+          ],
+          [
             "13"
           ],
           [
@@ -42673,9 +42680,6 @@
             "84"
           ],
           [
-            "34"
-          ],
-          [
             "5"
           ],
           [
@@ -42689,8 +42693,8 @@
       {
         "event_id": "4",
         "name": "Categorie Goud - Dubbel",
-        "draws": 0,
-        "entries": 15,
+        "draws": 5,
+        "entries": 14,
         "participants": [
           [
             "54",
@@ -42721,7 +42725,8 @@
             "3"
           ],
           [
-            "103"
+            "103",
+            "87"
           ],
           [
             "44",
@@ -42730,9 +42735,6 @@
           [
             "21",
             "16"
-          ],
-          [
-            "87"
           ],
           [
             "106",
@@ -42755,7 +42757,7 @@
       {
         "event_id": "11",
         "name": "Categorie A+ - Heren enkel",
-        "draws": 0,
+        "draws": 5,
         "entries": 13,
         "participants": [
           [
@@ -42802,8 +42804,8 @@
       {
         "event_id": "5",
         "name": "Categorie B - Heren enkel",
-        "draws": 0,
-        "entries": 9,
+        "draws": 4,
+        "entries": 10,
         "participants": [
           [
             "52"
@@ -42827,6 +42829,9 @@
             "61"
           ],
           [
+            "104"
+          ],
+          [
             "33"
           ],
           [
@@ -42837,7 +42842,7 @@
       {
         "event_id": "7",
         "name": "Categorie C - Heren enkel",
-        "draws": 0,
+        "draws": 3,
         "entries": 7,
         "participants": [
           [
@@ -42866,12 +42871,9 @@
       {
         "event_id": "9",
         "name": "Categorie D - Heren enkel",
-        "draws": 0,
-        "entries": 5,
+        "draws": 1,
+        "entries": 4,
         "participants": [
-          [
-            "102"
-          ],
           [
             "6"
           ],
@@ -42889,7 +42891,7 @@
       {
         "event_id": "12",
         "name": "Categorie A+ - Dames enkel",
-        "draws": 0,
+        "draws": 1,
         "entries": 4,
         "participants": [
           [
@@ -42909,7 +42911,7 @@
       {
         "event_id": "6",
         "name": "Categorie B - Dames enkel",
-        "draws": 0,
+        "draws": 1,
         "entries": 4,
         "participants": [
           [
@@ -42929,7 +42931,7 @@
       {
         "event_id": "8",
         "name": "Categorie C - Dames enkel",
-        "draws": 0,
+        "draws": 5,
         "entries": 12,
         "participants": [
           [
@@ -42973,7 +42975,7 @@
       {
         "event_id": "10",
         "name": "Categorie D - Dames enkel",
-        "draws": 0,
+        "draws": 1,
         "entries": 3,
         "participants": [
           [
@@ -42990,7 +42992,7 @@
       {
         "event_id": "13",
         "name": "Categorie A+ - Heren dubbel",
-        "draws": 0,
+        "draws": 3,
         "entries": 6,
         "participants": [
           [
@@ -43014,15 +43016,16 @@
             "72"
           ],
           [
-            "1"
+            "1",
+            "107"
           ]
         ]
       },
       {
         "event_id": "14",
         "name": "Categorie A+ - Dames dubbel",
-        "draws": 0,
-        "entries": 3,
+        "draws": 1,
+        "entries": 4,
         "participants": [
           [
             "50",
@@ -43035,6 +43038,10 @@
           [
             "95",
             "96"
+          ],
+          [
+            "29",
+            "77"
           ]
         ]
       },
@@ -43042,8 +43049,23 @@
         "event_id": "18",
         "name": "Categorie A+ - Gemengd dubbel",
         "draws": 0,
-        "entries": 1,
+        "entries": 0,
+        "participants": []
+      },
+      {
+        "event_id": "19",
+        "name": "Categorie A+/B - Gemengd dubbel",
+        "draws": 1,
+        "entries": 3,
         "participants": [
+          [
+            "101",
+            "107"
+          ],
+          [
+            "91",
+            "105"
+          ],
           [
             "29",
             "33"
@@ -43053,30 +43075,28 @@
       {
         "event_id": "15",
         "name": "Categorie B - Dubbel",
-        "draws": 0,
-        "entries": 7,
+        "draws": 1,
+        "entries": 6,
         "participants": [
           [
             "52",
             "61"
           ],
           [
-            "23"
+            "23",
+            "24"
+          ],
+          [
+            "81",
+            "104"
           ],
           [
             "56",
             "76"
           ],
           [
-            "104",
-            "81"
-          ],
-          [
             "90",
             "99"
-          ],
-          [
-            "77"
           ],
           [
             "78"
@@ -43084,28 +43104,9 @@
         ]
       },
       {
-        "event_id": "19",
-        "name": "Categorie B - Gemengd dubbel",
-        "draws": 0,
-        "entries": 3,
-        "participants": [
-          [
-            "23",
-            "24"
-          ],
-          [
-            "101"
-          ],
-          [
-            "105",
-            "91"
-          ]
-        ]
-      },
-      {
         "event_id": "16",
         "name": "Categorie C - Dubbel",
-        "draws": 0,
+        "draws": 3,
         "entries": 7,
         "participants": [
           [
@@ -43141,12 +43142,9 @@
       {
         "event_id": "17",
         "name": "Categorie D - Dubbel",
-        "draws": 0,
-        "entries": 5,
+        "draws": 1,
+        "entries": 4,
         "participants": [
-          [
-            "102"
-          ],
           [
             "7",
             "42"
@@ -43166,13 +43164,409 @@
         ]
       }
     ],
-    "draws": [],
-    "entries": [
+    "draws": [
       {
-        "country": null,
-        "player_id": "102",
-        "name": "Acholu, Thoshan"
+        "draw_id": "5",
+        "name": "Categorie Zilver - Enkel",
+        "size": 4,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
       },
+      {
+        "draw_id": "1",
+        "name": "Categorie Zilver - Enkel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "2",
+        "name": "Categorie Zilver - Enkel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "3",
+        "name": "Categorie Zilver - Enkel - Poule C",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "4",
+        "name": "Categorie Zilver - Enkel - Poule D",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "6",
+        "name": "Categorie Zilver - Dubbel",
+        "size": 5,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "14",
+        "name": "Categorie Goud - Enkel",
+        "size": 8,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "7",
+        "name": "Categorie Goud - Enkel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "8",
+        "name": "Categorie Goud - Enkel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "9",
+        "name": "Categorie Goud - Enkel - Poule C",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "10",
+        "name": "Categorie Goud - Enkel - Poule D",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "11",
+        "name": "Categorie Goud - Enkel - Poule E",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "12",
+        "name": "Categorie Goud - Enkel - Poule F",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "13",
+        "name": "Categorie Goud - Enkel - Poule G",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "19",
+        "name": "Categorie Goud - Dubbel",
+        "size": 4,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "15",
+        "name": "Categorie Goud - Dubbel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "16",
+        "name": "Categorie Goud - Dubbel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "17",
+        "name": "Categorie Goud - Dubbel - Poule C",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "18",
+        "name": "Categorie Goud - Dubbel - Poule D",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "50",
+        "name": "Categorie A+ - Heren enkel",
+        "size": 4,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "46",
+        "name": "Categorie A+ - Heren enkel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "47",
+        "name": "Categorie A+ - Heren enkel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "48",
+        "name": "Categorie A+ - Heren enkel - Poule C",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "49",
+        "name": "Categorie A+ - Heren enkel - Poule D",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "45",
+        "name": "Categorie B - Heren enkel",
+        "size": 4,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "42",
+        "name": "Categorie B - Heren enkel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "43",
+        "name": "Categorie B - Heren enkel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "44",
+        "name": "Categorie B - Heren enkel - Poule C",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "41",
+        "name": "Categorie C - Heren enkel",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "39",
+        "name": "Categorie C - Heren enkel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "40",
+        "name": "Categorie C - Heren enkel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "20",
+        "name": "Categorie D - Heren enkel",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "38",
+        "name": "Categorie A+ - Dames enkel",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "37",
+        "name": "Categorie B - Dames enkel",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "36",
+        "name": "Categorie C - Dames enkel",
+        "size": 4,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "32",
+        "name": "Categorie C - Dames enkel - Poule A",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "33",
+        "name": "Categorie C - Dames enkel - Poule B",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "34",
+        "name": "Categorie C - Dames enkel - Poule C",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "35",
+        "name": "Categorie C - Dames enkel - Poule D",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "21",
+        "name": "Categorie D - Dames enkel",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "31",
+        "name": "Categorie A+ - Heren dubbel",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "29",
+        "name": "Categorie A+ - Heren dubbel - Poule A",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "30",
+        "name": "Categorie A+ - Heren dubbel - Poule B",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "28",
+        "name": "Categorie A+ - Dames dubbel",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "26",
+        "name": "Categorie A+/B - Gemengd dubbel - Categorie B - Gemengd dubbel",
+        "size": 3,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "27",
+        "name": "Categorie B - Dubbel",
+        "size": 5,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "25",
+        "name": "Categorie C - Dubbel",
+        "size": 2,
+        "type": "Afvalschema",
+        "stage": "Playoff",
+        "loser_round": null
+      },
+      {
+        "draw_id": "23",
+        "name": "Categorie C - Dubbel - Poule A",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "24",
+        "name": "Categorie C - Dubbel - Poule B",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      },
+      {
+        "draw_id": "22",
+        "name": "Categorie D - Dubbel",
+        "size": 4,
+        "type": "Poule",
+        "stage": "Hoofdschema",
+        "loser_round": null
+      }
+    ],
+    "entries": [
       {
         "country": null,
         "player_id": "49",
@@ -43657,6 +44051,11 @@
         "country": null,
         "player_id": "15",
         "name": "Widjaja, Benjamin"
+      },
+      {
+        "country": null,
+        "player_id": "107",
+        "name": "Wijaya, Riley"
       },
       {
         "country": null,
