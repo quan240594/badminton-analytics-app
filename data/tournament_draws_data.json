@@ -203108,6 +203108,210 @@
           "played_at": "di 29-12-2026 17:30"
         }
       ]
+    },
+    "46": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "51",
+              "name": "Floris Andrea"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "85",
+              "name": "Vajun Chintha"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "72",
+              "name": "Sai Pranav Sukka"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "614",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "51",
+                  "name": "Floris Andrea",
+                  "member_id": "5000469"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "85",
+                  "name": "Vajun Chintha",
+                  "member_id": "5012927"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 08:30"
+        },
+        {
+          "match_id": "621",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "85",
+                  "name": "Vajun Chintha",
+                  "member_id": "5012927"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "72",
+                  "name": "Sai Pranav Sukka",
+                  "member_id": "4987948"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "620",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "51",
+                  "name": "Floris Andrea",
+                  "member_id": "5000469"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "72",
+                  "name": "Sai Pranav Sukka",
+                  "member_id": "4987948"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "51",
+                  "name": "Floris Andrea"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            }
+          ],
+          "games": [],
+          "played_at": null
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "85",
+                  "name": "Vajun Chintha"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            }
+          ],
+          "games": [],
+          "played_at": null
+        },
+        {
+          "match_id": "0",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "72",
+                  "name": "Sai Pranav Sukka"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": null
+        }
+      ]
     }
   }
 }
