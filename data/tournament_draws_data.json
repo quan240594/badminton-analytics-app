@@ -232986,6 +232986,144 @@
           "played_at": "di 29-12-2026 16:00"
         }
       ]
+    },
+    "20": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "214",
+              "name": "DHRITI SHARMA"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "226",
+              "name": "LINA LELEU"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "224",
+              "name": "JULIE NGUYEN KIM PHUNG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "248",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "226",
+                  "name": "LINA LELEU",
+                  "member_id": "07446970"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "224",
+                  "name": "JULIE NGUYEN KIM PHUNG",
+                  "member_id": "7588299"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:30"
+        },
+        {
+          "match_id": "245",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "214",
+                  "name": "DHRITI SHARMA",
+                  "member_id": "50018529"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "226",
+                  "name": "LINA LELEU",
+                  "member_id": "07446970"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "247",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "214",
+                  "name": "DHRITI SHARMA",
+                  "member_id": "50018529"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "224",
+                  "name": "JULIE NGUYEN KIM PHUNG",
+                  "member_id": "7588299"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:00"
+        }
+      ]
     }
   }
 }
