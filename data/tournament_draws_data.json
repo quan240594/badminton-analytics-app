@@ -242326,6 +242326,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "57": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "357",
+              "name": "LISHA TIMMANAGOUDAR"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "333",
+              "name": "CHENXIN CAI"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "355",
+              "name": "LILY CROCHELET"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "986",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "333",
+                  "name": "CHENXIN CAI",
+                  "member_id": "07743976"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "355",
+                  "name": "LILY CROCHELET",
+                  "member_id": "30092870"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:30"
+        },
+        {
+          "match_id": "983",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "357",
+                  "name": "LISHA TIMMANAGOUDAR",
+                  "member_id": "10001416"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "333",
+                  "name": "CHENXIN CAI",
+                  "member_id": "07743976"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        },
+        {
+          "match_id": "985",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "357",
+                  "name": "LISHA TIMMANAGOUDAR",
+                  "member_id": "10001416"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "355",
+                  "name": "LILY CROCHELET",
+                  "member_id": "30092870"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        }
+      ]
     }
   }
 }
