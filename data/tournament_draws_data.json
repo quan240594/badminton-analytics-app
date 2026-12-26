@@ -239915,6 +239915,144 @@
           "played_at": "di 29-12-2026 12:00"
         }
       ]
+    },
+    "46": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "290",
+              "name": "KIAAN BELLAD"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "317",
+              "name": "SIMON DENES"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "289",
+              "name": "JULIAN DU BOIS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "769",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "317",
+                  "name": "SIMON DENES",
+                  "member_id": "07446546"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "289",
+                  "name": "JULIAN DU BOIS",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:30"
+        },
+        {
+          "match_id": "766",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "290",
+                  "name": "KIAAN BELLAD",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "317",
+                  "name": "SIMON DENES",
+                  "member_id": "07446546"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:30"
+        },
+        {
+          "match_id": "768",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "290",
+                  "name": "KIAAN BELLAD",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "289",
+                  "name": "JULIAN DU BOIS",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:30"
+        }
+      ]
     }
   }
 }
