@@ -243016,6 +243016,144 @@
           "played_at": "di 29-12-2026 14:30"
         }
       ]
+    },
+    "62": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "339",
+              "name": "ELISA DENG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "369",
+              "name": "NYLEA EVE IN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "341",
+              "name": "ESTER LIND EFFERSØE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "1031",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "369",
+                  "name": "NYLEA EVE IN",
+                  "member_id": "07371812"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "341",
+                  "name": "ESTER LIND EFFERSØE",
+                  "member_id": "11111114"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "1028",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "339",
+                  "name": "ELISA DENG",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "369",
+                  "name": "NYLEA EVE IN",
+                  "member_id": "07371812"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "1030",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "339",
+                  "name": "ELISA DENG",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "341",
+                  "name": "ESTER LIND EFFERSØE",
+                  "member_id": "11111114"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        }
+      ]
     }
   }
 }
