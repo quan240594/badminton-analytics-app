@@ -239363,6 +239363,144 @@
           "played_at": "di 29-12-2026 12:30"
         }
       ]
+    },
+    "42": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "260",
+              "name": "AREN NEERINCKX"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "269",
+              "name": "DAVID CHIOVINI"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "286",
+              "name": "JIMMY HOANG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "733",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "269",
+                  "name": "DAVID CHIOVINI",
+                  "member_id": "35201917"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "286",
+                  "name": "JIMMY HOANG",
+                  "member_id": "7496964"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:00"
+        },
+        {
+          "match_id": "730",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "260",
+                  "name": "AREN NEERINCKX",
+                  "member_id": "2011"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "269",
+                  "name": "DAVID CHIOVINI",
+                  "member_id": "35201917"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "732",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "260",
+                  "name": "AREN NEERINCKX",
+                  "member_id": "2011"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "286",
+                  "name": "JIMMY HOANG",
+                  "member_id": "7496964"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        }
+      ]
     }
   }
 }
