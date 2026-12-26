@@ -230705,6 +230705,144 @@
           "played_at": "di 29-12-2026 11:30"
         }
       ]
+    },
+    "8": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "156",
+              "name": "COLIN FOUCAULT SHIROWJAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "160",
+              "name": "ELIAS NEERINCKX"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "178",
+              "name": "MAËL HALAIS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "72",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "160",
+                  "name": "ELIAS NEERINCKX",
+                  "member_id": "1012"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "178",
+                  "name": "MAËL HALAIS",
+                  "member_id": "07564644"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "69",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "156",
+                  "name": "COLIN FOUCAULT SHIROWJAN",
+                  "member_id": "7419210"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "160",
+                  "name": "ELIAS NEERINCKX",
+                  "member_id": "1012"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        },
+        {
+          "match_id": "71",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "156",
+                  "name": "COLIN FOUCAULT SHIROWJAN",
+                  "member_id": "7419210"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "178",
+                  "name": "MAËL HALAIS",
+                  "member_id": "07564644"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        }
+      ]
     }
   }
 }
