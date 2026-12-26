@@ -233674,6 +233674,144 @@
           "played_at": "di 29-12-2026 16:00"
         }
       ]
+    },
+    "25": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "237",
+              "name": "MANON ORBAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "240",
+              "name": "MIA KRÜGER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "218",
+              "name": "HÉLÈNA COQUELET"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "293",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "240",
+                  "name": "MIA KRÜGER",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "218",
+                  "name": "HÉLÈNA COQUELET",
+                  "member_id": "7368148"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        },
+        {
+          "match_id": "290",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "237",
+                  "name": "MANON ORBAN",
+                  "member_id": "30077694"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "240",
+                  "name": "MIA KRÜGER",
+                  "member_id": "02"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "292",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "237",
+                  "name": "MANON ORBAN",
+                  "member_id": "30077694"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "218",
+                  "name": "HÉLÈNA COQUELET",
+                  "member_id": "7368148"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:00"
+        }
+      ]
     }
   }
 }
