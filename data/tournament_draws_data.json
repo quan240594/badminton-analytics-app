@@ -232848,6 +232848,144 @@
           "played_at": "di 29-12-2026 16:00"
         }
       ]
+    },
+    "19": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "244",
+              "name": "PAULINE JUNG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "248",
+              "name": "SOFIA KEHLHOFFNER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "232",
+              "name": "LOUNA FONTENELLE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "239",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "248",
+                  "name": "SOFIA KEHLHOFFNER",
+                  "member_id": "07630049"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "232",
+                  "name": "LOUNA FONTENELLE",
+                  "member_id": "7356466"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:30"
+        },
+        {
+          "match_id": "236",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "244",
+                  "name": "PAULINE JUNG",
+                  "member_id": "01166373"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "248",
+                  "name": "SOFIA KEHLHOFFNER",
+                  "member_id": "07630049"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "238",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "244",
+                  "name": "PAULINE JUNG",
+                  "member_id": "01166373"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "232",
+                  "name": "LOUNA FONTENELLE",
+                  "member_id": "7356466"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:00"
+        }
+      ]
     }
   }
 }
