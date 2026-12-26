@@ -233812,6 +233812,144 @@
           "played_at": "di 29-12-2026 16:00"
         }
       ]
+    },
+    "26": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "223",
+              "name": "JESSICA SHEK"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "243",
+              "name": "OPHELIA SMOLAREK"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "233",
+              "name": "MAELANN BLOUTIN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "302",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "243",
+                  "name": "OPHELIA SMOLAREK",
+                  "member_id": "10"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "233",
+                  "name": "MAELANN BLOUTIN",
+                  "member_id": "07407207"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        },
+        {
+          "match_id": "299",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "223",
+                  "name": "JESSICA SHEK",
+                  "member_id": "1382126"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "243",
+                  "name": "OPHELIA SMOLAREK",
+                  "member_id": "10"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:30"
+        },
+        {
+          "match_id": "301",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "223",
+                  "name": "JESSICA SHEK",
+                  "member_id": "1382126"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "233",
+                  "name": "MAELANN BLOUTIN",
+                  "member_id": "07407207"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:30"
+        }
+      ]
     }
   }
 }
