@@ -231257,6 +231257,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "12": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "165",
+              "name": "FINN PAREDIS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "195",
+              "name": "RAFE ROBERTS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "191",
+              "name": "PAUL THOMAS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "108",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "195",
+                  "name": "RAFE ROBERTS",
+                  "member_id": "1395454"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "191",
+                  "name": "PAUL THOMAS",
+                  "member_id": "7388314"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:30"
+        },
+        {
+          "match_id": "105",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "165",
+                  "name": "FINN PAREDIS",
+                  "member_id": "1011"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "195",
+                  "name": "RAFE ROBERTS",
+                  "member_id": "1395454"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "107",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "165",
+                  "name": "FINN PAREDIS",
+                  "member_id": "1011"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "191",
+                  "name": "PAUL THOMAS",
+                  "member_id": "7388314"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        }
+      ]
     }
   }
 }
