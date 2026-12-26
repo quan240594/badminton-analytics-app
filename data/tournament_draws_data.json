@@ -233536,6 +233536,144 @@
           "played_at": "di 29-12-2026 15:00"
         }
       ]
+    },
+    "24": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "213",
+              "name": "BERTILLE PORTEMER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "229",
+              "name": "LISA DE CUYPER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "222",
+              "name": "JANA VAN LIESHOUT"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "284",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "229",
+                  "name": "LISA DE CUYPER",
+                  "member_id": "1016"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "222",
+                  "name": "JANA VAN LIESHOUT",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "281",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "213",
+                  "name": "BERTILLE PORTEMER",
+                  "member_id": "07631066"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "229",
+                  "name": "LISA DE CUYPER",
+                  "member_id": "1016"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "283",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "213",
+                  "name": "BERTILLE PORTEMER",
+                  "member_id": "07631066"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "222",
+                  "name": "JANA VAN LIESHOUT",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:00"
+        }
+      ]
     }
   }
 }
