@@ -239501,6 +239501,144 @@
           "played_at": "di 29-12-2026 12:00"
         }
       ]
+    },
+    "43": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "265",
+              "name": "CHARLES MOISE EL TABACH"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "302",
+              "name": "MUKUNTH RAJESH"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "312",
+              "name": "RYAN TSANG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "742",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "302",
+                  "name": "MUKUNTH RAJESH",
+                  "member_id": "50008695"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "312",
+                  "name": "RYAN TSANG",
+                  "member_id": "5100761"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "739",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "265",
+                  "name": "CHARLES MOISE EL TABACH",
+                  "member_id": "07351566"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "302",
+                  "name": "MUKUNTH RAJESH",
+                  "member_id": "50008695"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "741",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "265",
+                  "name": "CHARLES MOISE EL TABACH",
+                  "member_id": "07351566"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "312",
+                  "name": "RYAN TSANG",
+                  "member_id": "5100761"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        }
+      ]
     }
   }
 }
