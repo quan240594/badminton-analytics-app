@@ -242602,6 +242602,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "59": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "334",
+              "name": "CHLOE ESPARGILLIERE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "338",
+              "name": "ELIN DIEHL"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "349",
+              "name": "JULIA AL EIDO"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "1004",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "338",
+                  "name": "ELIN DIEHL",
+                  "member_id": "01"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "349",
+                  "name": "JULIA AL EIDO",
+                  "member_id": "50023081"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "1001",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "334",
+                  "name": "CHLOE ESPARGILLIERE",
+                  "member_id": "7327851"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "338",
+                  "name": "ELIN DIEHL",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "1003",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "334",
+                  "name": "CHLOE ESPARGILLIERE",
+                  "member_id": "7327851"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "349",
+                  "name": "JULIA AL EIDO",
+                  "member_id": "50023081"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        }
+      ]
     }
   }
 }
