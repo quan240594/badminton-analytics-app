@@ -230843,6 +230843,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "9": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "163",
+              "name": "FABIAN NGUYEN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "190",
+              "name": "OLE KRÜGER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "151",
+              "name": "AUGUSTIN VIRE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "81",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "190",
+                  "name": "OLE KRÜGER",
+                  "member_id": "02"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "151",
+                  "name": "AUGUSTIN VIRE",
+                  "member_id": "07357883"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "78",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "163",
+                  "name": "FABIAN NGUYEN",
+                  "member_id": "7982845"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "190",
+                  "name": "OLE KRÜGER",
+                  "member_id": "02"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        },
+        {
+          "match_id": "80",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "163",
+                  "name": "FABIAN NGUYEN",
+                  "member_id": "7982845"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "151",
+                  "name": "AUGUSTIN VIRE",
+                  "member_id": "07357883"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        }
+      ]
     }
   }
 }
