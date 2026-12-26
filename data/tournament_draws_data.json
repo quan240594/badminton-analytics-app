@@ -240329,6 +240329,144 @@
           "played_at": "di 29-12-2026 12:30"
         }
       ]
+    },
+    "49": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "266",
+              "name": "CLEMENT CHAN HIN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "287",
+              "name": "JOHAN BERGER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "306",
+              "name": "NOHR HERMANSEN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "796",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "287",
+                  "name": "JOHAN BERGER",
+                  "member_id": "401124"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "306",
+                  "name": "NOHR HERMANSEN",
+                  "member_id": "150718"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "793",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "266",
+                  "name": "CLEMENT CHAN HIN",
+                  "member_id": "7333711"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "287",
+                  "name": "JOHAN BERGER",
+                  "member_id": "401124"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "795",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "266",
+                  "name": "CLEMENT CHAN HIN",
+                  "member_id": "7333711"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "306",
+                  "name": "NOHR HERMANSEN",
+                  "member_id": "150718"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        }
+      ]
     }
   }
 }
