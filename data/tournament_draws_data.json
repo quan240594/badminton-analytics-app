@@ -233124,6 +233124,144 @@
           "played_at": "di 29-12-2026 16:00"
         }
       ]
+    },
+    "21": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "251",
+              "name": "TESS CUKIERMAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "216",
+              "name": "ELLIE NOLS"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "230",
+              "name": "LOTTA LIEBER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "257",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "216",
+                  "name": "ELLIE NOLS",
+                  "member_id": "30086397"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "230",
+                  "name": "LOTTA LIEBER",
+                  "member_id": "10"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "254",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "251",
+                  "name": "TESS CUKIERMAN",
+                  "member_id": "07338793"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "216",
+                  "name": "ELLIE NOLS",
+                  "member_id": "30086397"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:00"
+        },
+        {
+          "match_id": "256",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "251",
+                  "name": "TESS CUKIERMAN",
+                  "member_id": "07338793"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "230",
+                  "name": "LOTTA LIEBER",
+                  "member_id": "10"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:00"
+        }
+      ]
     }
   }
 }
