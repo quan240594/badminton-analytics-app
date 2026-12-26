@@ -229877,6 +229877,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "2": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "168",
+              "name": "HENRIK LENNARTZ"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "174",
+              "name": "LEO XUAN DAT DINH"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "175",
+              "name": "LÉON CARRE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "15",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "168",
+                  "name": "HENRIK LENNARTZ",
+                  "member_id": "01"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "174",
+                  "name": "LEO XUAN DAT DINH",
+                  "member_id": "07377461"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:00"
+        },
+        {
+          "match_id": "18",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "174",
+                  "name": "LEO XUAN DAT DINH",
+                  "member_id": "07377461"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "175",
+                  "name": "LÉON CARRE",
+                  "member_id": "7411539"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "17",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "168",
+                  "name": "HENRIK LENNARTZ",
+                  "member_id": "01"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "175",
+                  "name": "LÉON CARRE",
+                  "member_id": "7411539"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        }
+      ]
     }
   }
 }
