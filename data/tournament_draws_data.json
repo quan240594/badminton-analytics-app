@@ -239777,6 +239777,144 @@
           "played_at": "di 29-12-2026 12:30"
         }
       ]
+    },
+    "45": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "270",
+              "name": "DYLAN de GRAAF"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "298",
+              "name": "MATEO COISY"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "279",
+              "name": "HANNES LEHNER"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "760",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "298",
+                  "name": "MATEO COISY",
+                  "member_id": "07276373"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "279",
+                  "name": "HANNES LEHNER",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:00"
+        },
+        {
+          "match_id": "757",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "270",
+                  "name": "DYLAN de GRAAF",
+                  "member_id": "5008992"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "298",
+                  "name": "MATEO COISY",
+                  "member_id": "07276373"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "759",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "270",
+                  "name": "DYLAN de GRAAF",
+                  "member_id": "5008992"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "279",
+                  "name": "HANNES LEHNER",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        }
+      ]
     }
   }
 }
