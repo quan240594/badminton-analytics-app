@@ -242188,6 +242188,144 @@
           "played_at": "di 29-12-2026 14:00"
         }
       ]
+    },
+    "56": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "361",
+              "name": "MIA DONNY"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "343",
+              "name": "FRIDA DAVIDSEN KANNEGARD"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "332",
+              "name": "CÉLIA GUITTON"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "977",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "343",
+                  "name": "FRIDA DAVIDSEN KANNEGARD",
+                  "member_id": "11111113"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "332",
+                  "name": "CÉLIA GUITTON",
+                  "member_id": "07458360"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:00"
+        },
+        {
+          "match_id": "974",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "361",
+                  "name": "MIA DONNY",
+                  "member_id": "30065640"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "343",
+                  "name": "FRIDA DAVIDSEN KANNEGARD",
+                  "member_id": "11111113"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:00"
+        },
+        {
+          "match_id": "976",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "361",
+                  "name": "MIA DONNY",
+                  "member_id": "30065640"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "332",
+                  "name": "CÉLIA GUITTON",
+                  "member_id": "07458360"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:00"
+        }
+      ]
     }
   }
 }
