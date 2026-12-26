@@ -242740,6 +242740,144 @@
           "played_at": "di 29-12-2026 14:30"
         }
       ]
+    },
+    "60": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "336",
+              "name": "CLÉMENCE ISAMBERT COURREGE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "346",
+              "name": "HUYEN MINH THU TRAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "368",
+              "name": "NORMA MERCELOT NUNES"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "1013",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "346",
+                  "name": "HUYEN MINH THU TRAN",
+                  "member_id": "50006504"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "368",
+                  "name": "NORMA MERCELOT NUNES",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "1010",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "336",
+                  "name": "CLÉMENCE ISAMBERT COURREGE",
+                  "member_id": "07350924"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "346",
+                  "name": "HUYEN MINH THU TRAN",
+                  "member_id": "50006504"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "1012",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "336",
+                  "name": "CLÉMENCE ISAMBERT COURREGE",
+                  "member_id": "07350924"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "368",
+                  "name": "NORMA MERCELOT NUNES",
+                  "member_id": "01"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        }
+      ]
     }
   }
 }
