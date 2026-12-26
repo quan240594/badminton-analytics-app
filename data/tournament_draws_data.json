@@ -242878,6 +242878,144 @@
           "played_at": "di 29-12-2026 14:30"
         }
       ]
+    },
+    "61": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "331",
+              "name": "BENARD VILLA HEIDI"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "370",
+              "name": "OPHÉLIE NAN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "350",
+              "name": "JULIA POLICHT"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "1022",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "370",
+                  "name": "OPHÉLIE NAN",
+                  "member_id": "30007648"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "350",
+                  "name": "JULIA POLICHT",
+                  "member_id": "50005873"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:00"
+        },
+        {
+          "match_id": "1019",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "331",
+                  "name": "BENARD VILLA HEIDI",
+                  "member_id": "07449545"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "370",
+                  "name": "OPHÉLIE NAN",
+                  "member_id": "30007648"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 13:30"
+        },
+        {
+          "match_id": "1021",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "331",
+                  "name": "BENARD VILLA HEIDI",
+                  "member_id": "07449545"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "350",
+                  "name": "JULIA POLICHT",
+                  "member_id": "50005873"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        }
+      ]
     }
   }
 }
