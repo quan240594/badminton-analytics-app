@@ -238949,6 +238949,144 @@
           "played_at": "di 29-12-2026 12:30"
         }
       ]
+    },
+    "39": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "281",
+              "name": "HUGO SWINNEN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "308",
+              "name": "PAUL PHILIPPE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "326",
+              "name": "YOGAN ASHWIN"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "706",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "308",
+                  "name": "PAUL PHILIPPE",
+                  "member_id": "07425431"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "326",
+                  "name": "YOGAN ASHWIN",
+                  "member_id": "10000742"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:30"
+        },
+        {
+          "match_id": "703",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "281",
+                  "name": "HUGO SWINNEN",
+                  "member_id": "30076458"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "308",
+                  "name": "PAUL PHILIPPE",
+                  "member_id": "07425431"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 11:30"
+        },
+        {
+          "match_id": "705",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "281",
+                  "name": "HUGO SWINNEN",
+                  "member_id": "30076458"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "326",
+                  "name": "YOGAN ASHWIN",
+                  "member_id": "10000742"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 12:30"
+        }
+      ]
     }
   }
 }
