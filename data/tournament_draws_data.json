@@ -234226,6 +234226,244 @@
           "played_at": "di 29-12-2026 16:30"
         }
       ]
+    },
+    "29": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "225",
+              "name": "LINA KANG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "250",
+              "name": "SVEA NG"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "234",
+              "name": "MAËLLE GRAILLOT"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "246",
+              "name": "SÉRÉNA LABRUYERE"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "397",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "225",
+                  "name": "LINA KANG",
+                  "member_id": "07436412"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "246",
+                  "name": "SÉRÉNA LABRUYERE",
+                  "member_id": "07527137"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 10:00"
+        },
+        {
+          "match_id": "329",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "250",
+                  "name": "SVEA NG",
+                  "member_id": "12212"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "234",
+                  "name": "MAËLLE GRAILLOT",
+                  "member_id": "7416880"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 14:30"
+        },
+        {
+          "match_id": "326",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "225",
+                  "name": "LINA KANG",
+                  "member_id": "07436412"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "250",
+                  "name": "SVEA NG",
+                  "member_id": "12212"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:30"
+        },
+        {
+          "match_id": "399",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "234",
+                  "name": "MAËLLE GRAILLOT",
+                  "member_id": "7416880"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "246",
+                  "name": "SÉRÉNA LABRUYERE",
+                  "member_id": "07527137"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 15:30"
+        },
+        {
+          "match_id": "328",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "225",
+                  "name": "LINA KANG",
+                  "member_id": "07436412"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "234",
+                  "name": "MAËLLE GRAILLOT",
+                  "member_id": "7416880"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:30"
+        },
+        {
+          "match_id": "398",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "250",
+                  "name": "SVEA NG",
+                  "member_id": "12212"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "246",
+                  "name": "SÉRÉNA LABRUYERE",
+                  "member_id": "07527137"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "di 29-12-2026 16:30"
+        }
+      ]
     }
   }
 }
