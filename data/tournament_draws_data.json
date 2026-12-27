@@ -249690,6 +249690,146 @@
           "played_at": "za 2-1-2027 15:40"
         }
       ]
+    },
+    "17": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "14",
+              "name": "Sepp Kruiswijk"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "22",
+              "name": "Glenn Reuver"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "64",
+              "name": "Thijs van Asperen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "157",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "22",
+                  "name": "Glenn Reuver",
+                  "member_id": "50011057"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "64",
+                  "name": "Thijs van Asperen",
+                  "member_id": "50020272"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 09:00"
+        },
+        {
+          "match_id": "154",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "14",
+                  "name": "Sepp Kruiswijk",
+                  "seed": 1,
+                  "member_id": "50010265"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "22",
+                  "name": "Glenn Reuver",
+                  "member_id": "50011057"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 09:50"
+        },
+        {
+          "match_id": "156",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "14",
+                  "name": "Sepp Kruiswijk",
+                  "seed": 1,
+                  "member_id": "50010265"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "64",
+                  "name": "Thijs van Asperen",
+                  "member_id": "50020272"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:40"
+        }
+      ]
     }
   }
 }
