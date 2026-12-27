@@ -45996,14 +45996,10 @@
         "event_id": "3",
         "name": "Dubbel U9",
         "draws": 0,
-        "entries": 2,
+        "entries": 1,
         "participants": [
           [
             "71"
-          ],
-          [
-            "114",
-            "115"
           ]
         ]
       },
@@ -46064,11 +46060,8 @@
         "event_id": "23",
         "name": "ME U11",
         "draws": 0,
-        "entries": 7,
+        "entries": 6,
         "participants": [
-          [
-            "31"
-          ],
           [
             "15"
           ],
@@ -46093,16 +46086,18 @@
         "event_id": "2",
         "name": "Dubbel U11",
         "draws": 0,
-        "entries": 13,
+        "entries": 12,
         "participants": [
           [
             "72",
             "131"
           ],
           [
-            "73"
+            "114",
+            "115"
           ],
           [
+            "73",
             "69"
           ],
           [
@@ -46130,7 +46125,8 @@
             "80"
           ],
           [
-            "48"
+            "48",
+            "29"
           ],
           [
             "50",
@@ -46139,9 +46135,6 @@
           [
             "54",
             "59"
-          ],
-          [
-            "29"
           ]
         ]
       },
@@ -46280,29 +46273,15 @@
         "event_id": "5",
         "name": "JD U13 NYLON",
         "draws": 0,
-        "entries": 3,
-        "participants": [
-          [
-            "1"
-          ],
-          [
-            "27"
-          ],
-          [
-            "37",
-            "40"
-          ]
-        ]
-      },
-      {
-        "event_id": "6",
-        "name": "JD U13 VEREN",
-        "draws": 0,
-        "entries": 6,
+        "entries": 8,
         "participants": [
           [
             "107",
             "108"
+          ],
+          [
+            "1",
+            "27"
           ],
           [
             "117",
@@ -46317,6 +46296,10 @@
             "109"
           ],
           [
+            "37",
+            "40"
+          ],
+          [
             "57",
             "61"
           ],
@@ -46327,32 +46310,29 @@
         ]
       },
       {
+        "event_id": "6",
+        "name": "JD U13 VEREN",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      },
+      {
         "event_id": "18",
         "name": "MD U13 NYLON",
         "draws": 0,
-        "entries": 3,
-        "participants": [
-          [
-            "24"
-          ],
-          [
-            "45",
-            "53"
-          ],
-          [
-            "132"
-          ]
-        ]
-      },
-      {
-        "event_id": "19",
-        "name": "MD U13 VEREN",
-        "draws": 0,
-        "entries": 2,
+        "entries": 4,
         "participants": [
           [
             "21",
             "56"
+          ],
+          [
+            "24",
+            "132"
+          ],
+          [
+            "45",
+            "53"
           ],
           [
             "77",
@@ -46361,16 +46341,26 @@
         ]
       },
       {
+        "event_id": "19",
+        "name": "MD U13 VEREN",
+        "draws": 0,
+        "entries": 0,
+        "participants": []
+      },
+      {
         "event_id": "14",
         "name": "JE U15 NYLON",
         "draws": 0,
-        "entries": 11,
+        "entries": 12,
         "participants": [
           [
             "23"
           ],
           [
             "64"
+          ],
+          [
+            "148"
           ],
           [
             "91"
@@ -46458,13 +46448,19 @@
         "event_id": "26",
         "name": "ME U15 NYLON",
         "draws": 0,
-        "entries": 3,
+        "entries": 5,
         "participants": [
+          [
+            "102"
+          ],
           [
             "123"
           ],
           [
             "76"
+          ],
+          [
+            "106"
           ],
           [
             "129"
@@ -46475,15 +46471,8 @@
         "event_id": "27",
         "name": "ME U15 VEREN",
         "draws": 0,
-        "entries": 2,
-        "participants": [
-          [
-            "102"
-          ],
-          [
-            "106"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "7",
@@ -46500,15 +46489,16 @@
             "60"
           ],
           [
+            "148",
+            "92"
+          ],
+          [
             "91",
             "94"
           ],
           [
-            "144",
-            "143"
-          ],
-          [
-            "92"
+            "143",
+            "144"
           ],
           [
             "6",
@@ -46520,7 +46510,7 @@
         "event_id": "8",
         "name": "JD U15 VEREN",
         "draws": 0,
-        "entries": 7,
+        "entries": 6,
         "participants": [
           [
             "105",
@@ -46543,9 +46533,7 @@
             "140"
           ],
           [
-            "9"
-          ],
-          [
+            "9",
             "85"
           ]
         ]
@@ -46565,33 +46553,21 @@
         "event_id": "21",
         "name": "MD U15 VEREN",
         "draws": 0,
-        "entries": 1,
-        "participants": [
-          [
-            "102",
-            "106"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "16",
         "name": "JE U18 NYLON",
         "draws": 0,
-        "entries": 2,
-        "participants": [
-          [
-            "133"
-          ],
-          [
-            "22"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "17",
         "name": "JE U18 VEREN",
         "draws": 0,
-        "entries": 29,
+        "entries": 30,
         "participants": [
           [
             "137"
@@ -46604,6 +46580,9 @@
           ],
           [
             "74"
+          ],
+          [
+            "133"
           ],
           [
             "14"
@@ -46706,8 +46685,11 @@
         "event_id": "29",
         "name": "ME U18 VEREN",
         "draws": 0,
-        "entries": 9,
+        "entries": 11,
         "participants": [
+          [
+            "146"
+          ],
           [
             "122"
           ],
@@ -46722,6 +46704,9 @@
           ],
           [
             "124"
+          ],
+          [
+            "147"
           ],
           [
             "56"
@@ -46741,24 +46726,14 @@
         "event_id": "9",
         "name": "JD U18 NYLON",
         "draws": 0,
-        "entries": 3,
-        "participants": [
-          [
-            "137"
-          ],
-          [
-            "133"
-          ],
-          [
-            "22"
-          ]
-        ]
+        "entries": 0,
+        "participants": []
       },
       {
         "event_id": "10",
         "name": "JD U18 VEREN",
         "draws": 0,
-        "entries": 14,
+        "entries": 15,
         "participants": [
           [
             "137",
@@ -46815,6 +46790,9 @@
           [
             "58",
             "119"
+          ],
+          [
+            "133"
           ]
         ]
       },
@@ -46822,20 +46800,19 @@
         "event_id": "22",
         "name": "MD U18 NYLON",
         "draws": 0,
-        "entries": 4,
+        "entries": 3,
         "participants": [
+          [
+            "146",
+            "76"
+          ],
           [
             "97",
             "55"
           ],
           [
-            "63"
-          ],
-          [
+            "63",
             "123"
-          ],
-          [
-            "76"
           ]
         ]
       },
@@ -46850,14 +46827,16 @@
             "124"
           ],
           [
-            "97"
-          ],
-          [
+            "97",
             "130"
           ],
           [
             "116",
             "84"
+          ],
+          [
+            "102",
+            "106"
           ],
           [
             "100",
@@ -46900,6 +46879,11 @@
       },
       {
         "country": null,
+        "player_id": "146",
+        "name": "Arun Balaji, Varshini"
+      },
+      {
+        "country": null,
         "player_id": "137",
         "name": "Arunbal, Jeev Pragalath"
       },
@@ -46917,11 +46901,6 @@
         "country": null,
         "player_id": "97",
         "name": "Bak, Maja"
-      },
-      {
-        "country": null,
-        "player_id": "31",
-        "name": "Bandaru, Ishika"
       },
       {
         "country": null,
@@ -46987,6 +46966,11 @@
         "country": null,
         "player_id": "1",
         "name": "Celario, Kyle Maurus Espiritu"
+      },
+      {
+        "country": null,
+        "player_id": "148",
+        "name": "Chawla, Ritvik"
       },
       {
         "country": null,
@@ -47280,6 +47264,11 @@
       },
       {
         "country": null,
+        "player_id": "147",
+        "name": "Prakash, Aadya"
+      },
+      {
+        "country": null,
         "player_id": "35",
         "name": "Prykhodko, Dmytro"
       },
@@ -47457,11 +47446,6 @@
         "country": null,
         "player_id": "29",
         "name": "Tromp, Dide"
-      },
-      {
-        "country": null,
-        "player_id": "22",
-        "name": "Tromp, Pieter"
       },
       {
         "country": null,
