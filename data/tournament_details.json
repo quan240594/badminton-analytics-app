@@ -65097,8 +65097,11 @@
         "event_id": "1",
         "name": "Rol ME A",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "3"
+          ],
           [
             "1"
           ]
@@ -65189,8 +65192,12 @@
         "event_id": "4",
         "name": "Rol MD A",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "3"
+          ]
+        ]
       },
       {
         "event_id": "5",
@@ -65234,6 +65241,11 @@
     ],
     "draws": [],
     "entries": [
+      {
+        "country": "NED",
+        "player_id": "3",
+        "name": "MACDANIEL, Hans"
+      },
       {
         "country": "BEL",
         "player_id": "1",
