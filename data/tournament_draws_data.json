@@ -255442,6 +255442,186 @@
           "played_at": "za 2-1-2027 16:40"
         }
       ]
+    },
+    "15": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "44",
+              "name": "Advik Doggalli"
+            },
+            {
+              "player_id": "83",
+              "name": "You-Jie(Hugo) Shau"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "72",
+              "name": "Vedha Anandkumar"
+            },
+            {
+              "player_id": "131",
+              "name": "Siddhesh Bharath Kumar"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "54",
+              "name": "Dex De Ruijter"
+            },
+            {
+              "player_id": "59",
+              "name": "Joris Van Van Schijndel"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "157",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "72",
+                  "name": "Vedha Anandkumar",
+                  "member_id": "50016896"
+                },
+                {
+                  "player_id": "131",
+                  "name": "Siddhesh Bharath Kumar",
+                  "member_id": "50024060"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "54",
+                  "name": "Dex De Ruijter",
+                  "member_id": "50018124"
+                },
+                {
+                  "player_id": "59",
+                  "name": "Joris Van Van Schijndel",
+                  "member_id": "50022680"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:25"
+        },
+        {
+          "match_id": "154",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "44",
+                  "name": "Advik Doggalli",
+                  "member_id": "50020310"
+                },
+                {
+                  "player_id": "83",
+                  "name": "You-Jie(Hugo) Shau",
+                  "member_id": "50019686"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "72",
+                  "name": "Vedha Anandkumar",
+                  "member_id": "50016896"
+                },
+                {
+                  "player_id": "131",
+                  "name": "Siddhesh Bharath Kumar",
+                  "member_id": "50024060"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:15"
+        },
+        {
+          "match_id": "156",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "44",
+                  "name": "Advik Doggalli",
+                  "member_id": "50020310"
+                },
+                {
+                  "player_id": "83",
+                  "name": "You-Jie(Hugo) Shau",
+                  "member_id": "50019686"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "54",
+                  "name": "Dex De Ruijter",
+                  "member_id": "50018124"
+                },
+                {
+                  "player_id": "59",
+                  "name": "Joris Van Van Schijndel",
+                  "member_id": "50022680"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:40"
+        }
+      ]
     }
   }
 }
