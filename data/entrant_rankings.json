@@ -1372,6 +1372,14 @@
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:89": "10001554",
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:9": "986248",
   "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:90": "50021010",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:91": "739078",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:92": "992186",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:93": "5007199",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:94": "4985515",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:95": "891105",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:96": "866729",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:97": "853589",
+  "4C6E435D-F3A4-4B6F-971D-E4C5129F3900:98": "50026822",
   "50195A54-B89F-4FA5-9F9F-532CE2CE81D7:1": "50011658",
   "50195A54-B89F-4FA5-9F9F-532CE2CE81D7:17": "50020802",
   "50195A54-B89F-4FA5-9F9F-532CE2CE81D7:21": "50007079",
@@ -18864,6 +18872,84 @@
      "thisYear": {
       "losses": 31,
       "wins": 36
+     }
+    }
+   }
+  },
+  "4985515": {
+   "fetched_at": "2026-12-30T04:49:44+00:00",
+   "guid": "F4998B51-D85A-424D-BA00-C0A6EED8380C",
+   "ranking": {
+    "doubles": {
+     "points": 99,
+     "rank": 4662
+    },
+    "mixed": {
+     "points": 89,
+     "rank": 5971
+    }
+   },
+   "stats": {
+    "doubles": {
+     "career": {
+      "losses": 10,
+      "wins": 15
+     },
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
+     }
+    },
+    "mixed": {
+     "career": {
+      "losses": 5,
+      "wins": 4
+     },
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
+     }
+    },
+    "singles": {
+     "career": {
+      "losses": 3,
+      "wins": 4
+     },
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
+     }
+    },
+    "total": {
+     "career": {
+      "losses": 18,
+      "wins": 23
+     },
+     "form": [
+      {
+       "date": "2026-10-30",
+       "won": false
+      },
+      {
+       "date": "2026-11-29",
+       "won": true
+      },
+      {
+       "date": "2026-11-29",
+       "won": false
+      },
+      {
+       "date": "2026-12-13",
+       "won": true
+      },
+      {
+       "date": "2026-12-13",
+       "won": false
+      }
+     ],
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
      }
     }
    }
@@ -103093,6 +103179,88 @@
     }
    }
   },
+  "5007199": {
+   "fetched_at": "2026-12-30T04:49:44+00:00",
+   "guid": "F227A826-90B5-4B4D-B3AA-55C45D805DE1",
+   "ranking": {
+    "doubles": {
+     "points": 542,
+     "rank": 172
+    },
+    "mixed": {
+     "points": 174,
+     "rank": 621
+    },
+    "singles": {
+     "points": 451,
+     "rank": 201
+    }
+   },
+   "stats": {
+    "doubles": {
+     "career": {
+      "losses": 40,
+      "wins": 39
+     },
+     "thisYear": {
+      "losses": 7,
+      "wins": 14
+     }
+    },
+    "mixed": {
+     "career": {
+      "losses": 4,
+      "wins": 1
+     },
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
+     }
+    },
+    "singles": {
+     "career": {
+      "losses": 26,
+      "wins": 24
+     },
+     "thisYear": {
+      "losses": 7,
+      "wins": 8
+     }
+    },
+    "total": {
+     "career": {
+      "losses": 70,
+      "wins": 64
+     },
+     "form": [
+      {
+       "date": "2026-11-15",
+       "won": true
+      },
+      {
+       "date": "2026-11-29",
+       "won": false
+      },
+      {
+       "date": "2026-11-29",
+       "won": false
+      },
+      {
+       "date": "2026-12-12",
+       "won": false
+      },
+      {
+       "date": "2026-12-12",
+       "won": true
+      }
+     ],
+     "thisYear": {
+      "losses": 14,
+      "wins": 22
+     }
+    }
+   }
+  },
   "5007201": {
    "fetched_at": "2026-12-26T07:04:23+00:00",
    "guid": "B88329F5-1E84-44F5-AFD6-889B75C6F154",
@@ -129709,83 +129877,83 @@
    }
   },
   "739078": {
-   "fetched_at": "2026-11-18T18:08:50+00:00",
+   "fetched_at": "2026-12-30T04:49:44+00:00",
    "guid": "BFEBFFF9-17ED-4D45-A4AF-7D009DC314C0",
    "ranking": {
     "doubles": {
-     "points": 969,
-     "rank": 1296
+     "points": 873,
+     "rank": 1535
     },
     "mixed": {
-     "points": 2671,
-     "rank": 376
+     "points": 2923,
+     "rank": 322
     },
     "singles": {
-     "points": 1609,
-     "rank": 430
+     "points": 1421,
+     "rank": 520
     }
    },
    "stats": {
     "doubles": {
      "career": {
-      "losses": 142,
-      "wins": 271
+      "losses": 143,
+      "wins": 274
      },
      "thisYear": {
-      "losses": 6,
-      "wins": 10
+      "losses": 7,
+      "wins": 13
      }
     },
     "mixed": {
      "career": {
-      "losses": 141,
-      "wins": 193
+      "losses": 142,
+      "wins": 199
      },
      "thisYear": {
       "losses": 6,
-      "wins": 17
+      "wins": 21
      }
     },
     "singles": {
      "career": {
-      "losses": 193,
-      "wins": 230
+      "losses": 197,
+      "wins": 231
      },
      "thisYear": {
-      "losses": 8,
-      "wins": 11
+      "losses": 9,
+      "wins": 12
      }
     },
     "total": {
      "career": {
-      "losses": 476,
-      "wins": 694
+      "losses": 482,
+      "wins": 704
      },
      "form": [
       {
-       "date": "2026-11-01",
-       "won": true
-      },
-      {
-       "date": "2026-11-07",
-       "won": true
-      },
-      {
-       "date": "2026-11-07",
+       "date": "2026-11-28",
        "won": false
       },
       {
-       "date": "2026-11-15",
+       "date": "2026-11-28",
        "won": false
       },
       {
-       "date": "2026-11-15",
+       "date": "2026-12-13",
+       "won": true
+      },
+      {
+       "date": "2026-12-13",
+       "won": false
+      },
+      {
+       "date": "2026-12-20",
        "won": false
       }
      ],
      "thisYear": {
-      "losses": 20,
-      "wins": 38
+      "losses": 22,
+      "wins": 46
      }
     }
    }
@@ -152827,7 +152995,7 @@
    }
   },
   "853589": {
-   "fetched_at": "2026-12-22T02:18:18+00:00",
+   "fetched_at": "2026-12-30T04:49:44+00:00",
    "guid": "A5E420DE-B393-45EE-933B-1B66743413A8",
    "ranking": {
     "doubles": {
@@ -159674,6 +159842,75 @@
      "thisYear": {
       "losses": 34,
       "wins": 44
+     }
+    }
+   }
+  },
+  "866729": {
+   "fetched_at": "2026-12-30T04:49:44+00:00",
+   "guid": "3DD02BBA-F191-4161-9569-909A8D35B400",
+   "ranking": {},
+   "stats": {
+    "doubles": {
+     "career": {
+      "losses": 39,
+      "wins": 73
+     },
+     "thisYear": {
+      "losses": 1,
+      "wins": 1
+     }
+    },
+    "mixed": {
+     "career": {
+      "losses": 24,
+      "wins": 31
+     },
+     "thisYear": {
+      "losses": 1,
+      "wins": 1
+     }
+    },
+    "singles": {
+     "career": {
+      "losses": 29,
+      "wins": 39
+     },
+     "thisYear": {
+      "losses": 0,
+      "wins": 0
+     }
+    },
+    "total": {
+     "career": {
+      "losses": 92,
+      "wins": 143
+     },
+     "form": [
+      {
+       "date": "2025-04-05",
+       "won": false
+      },
+      {
+       "date": "2026-03-28",
+       "won": true
+      },
+      {
+       "date": "2026-03-28",
+       "won": false
+      },
+      {
+       "date": "2026-03-28",
+       "won": true
+      },
+      {
+       "date": "2026-03-28",
+       "won": false
+      }
+     ],
+     "thisYear": {
+      "losses": 2,
+      "wins": 2
      }
     }
    }
@@ -182804,83 +183041,83 @@
    }
   },
   "891105": {
-   "fetched_at": "2026-11-18T17:56:46+00:00",
+   "fetched_at": "2026-12-30T04:49:44+00:00",
    "guid": "25342E14-CE9E-4710-AF8B-E334D460552B",
    "ranking": {
     "doubles": {
-     "points": 2527,
-     "rank": 226
+     "points": 2685,
+     "rank": 204
     },
     "mixed": {
-     "points": 885,
-     "rank": 1901
+     "points": 739,
+     "rank": 2292
     },
     "singles": {
-     "points": 2351,
-     "rank": 200
+     "points": 2352,
+     "rank": 194
     }
    },
    "stats": {
     "doubles": {
      "career": {
-      "losses": 96,
-      "wins": 147
+      "losses": 99,
+      "wins": 151
      },
      "thisYear": {
-      "losses": 5,
-      "wins": 19
+      "losses": 6,
+      "wins": 22
      }
     },
     "mixed": {
      "career": {
-      "losses": 63,
-      "wins": 64
+      "losses": 64,
+      "wins": 65
      },
      "thisYear": {
-      "losses": 5,
-      "wins": 7
+      "losses": 6,
+      "wins": 8
      }
     },
     "singles": {
      "career": {
-      "losses": 94,
-      "wins": 122
+      "losses": 96,
+      "wins": 128
      },
      "thisYear": {
       "losses": 8,
-      "wins": 17
+      "wins": 22
      }
     },
     "total": {
      "career": {
-      "losses": 253,
-      "wins": 333
+      "losses": 259,
+      "wins": 344
      },
      "form": [
       {
-       "date": "2026-11-01",
+       "date": "2026-11-28",
        "won": false
       },
       {
-       "date": "2026-11-07",
-       "won": false
-      },
-      {
-       "date": "2026-11-07",
+       "date": "2026-12-13",
        "won": true
       },
       {
-       "date": "2026-11-15",
+       "date": "2026-12-13",
+       "won": true
+      },
+      {
+       "date": "2026-12-20",
        "won": false
       },
       {
-       "date": "2026-11-15",
-       "won": true
+       "date": "2026-12-20",
+       "won": false
       }
      ],
      "thisYear": {
-      "losses": 18,
-      "wins": 43
+      "losses": 20,
+      "wins": 52
      }
     }
    }
