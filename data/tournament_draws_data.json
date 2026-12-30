@@ -259123,6 +259123,144 @@
           "played_at": "za 2-1-2027 17:55"
         }
       ]
+    },
+    "35": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "148",
+              "name": "Ritvik Chawla"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "6",
+              "name": "Ruby Nguyen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "64",
+              "name": "Kevin Biju"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "413",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Ruby Nguyen",
+                  "member_id": "50019270"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "64",
+                  "name": "Kevin Biju"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:00"
+        },
+        {
+          "match_id": "410",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "148",
+                  "name": "Ritvik Chawla",
+                  "seed": 1,
+                  "member_id": "10002752"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Ruby Nguyen",
+                  "member_id": "50019270"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:50"
+        },
+        {
+          "match_id": "412",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "148",
+                  "name": "Ritvik Chawla",
+                  "seed": 1,
+                  "member_id": "10002752"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "64",
+                  "name": "Kevin Biju"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 12:55"
+        }
+      ]
     }
   }
 }
