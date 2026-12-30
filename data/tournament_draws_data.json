@@ -257072,6 +257072,244 @@
           "played_at": "za 2-1-2027 13:20"
         }
       ]
+    },
+    "24": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "108",
+              "name": "Tim Eikelenboom"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "35",
+              "name": "Dmytro Prykhodko"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "70",
+              "name": "Ishan Mukherjee"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "32",
+              "name": "Ryan Divekar"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "272",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Dmytro Prykhodko",
+                  "member_id": "50010023"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "70",
+                  "name": "Ishan Mukherjee",
+                  "member_id": "5008958"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:25"
+        },
+        {
+          "match_id": "274",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "108",
+                  "name": "Tim Eikelenboom",
+                  "member_id": "50009183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "32",
+                  "name": "Ryan Divekar",
+                  "member_id": "50017595"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:25"
+        },
+        {
+          "match_id": "268",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "108",
+                  "name": "Tim Eikelenboom",
+                  "member_id": "50009183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Dmytro Prykhodko",
+                  "member_id": "50010023"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 11:40"
+        },
+        {
+          "match_id": "276",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "70",
+                  "name": "Ishan Mukherjee",
+                  "member_id": "5008958"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "32",
+                  "name": "Ryan Divekar",
+                  "member_id": "50017595"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 11:40"
+        },
+        {
+          "match_id": "271",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "108",
+                  "name": "Tim Eikelenboom",
+                  "member_id": "50009183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "70",
+                  "name": "Ishan Mukherjee",
+                  "member_id": "5008958"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 13:20"
+        },
+        {
+          "match_id": "275",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "35",
+                  "name": "Dmytro Prykhodko",
+                  "member_id": "50010023"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "32",
+                  "name": "Ryan Divekar",
+                  "member_id": "50017595"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 13:20"
+        }
+      ]
     }
   }
 }
