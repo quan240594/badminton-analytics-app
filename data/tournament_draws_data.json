@@ -266179,6 +266179,190 @@
           "played_at": "za 2-1-2027 18:20"
         }
       ]
+    },
+    "71": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "63",
+              "name": "Elaine Draaijer"
+            },
+            {
+              "player_id": "123",
+              "name": "Audrey Herben"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "97",
+              "name": "Maja Bak"
+            },
+            {
+              "player_id": "55",
+              "name": "Shevaliny Seetaram"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "146",
+              "name": "Varshini Arun Balaji"
+            },
+            {
+              "player_id": "76",
+              "name": "Sanne van de Kerkhof"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "886",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "63",
+                  "name": "Elaine Draaijer",
+                  "seed": 1,
+                  "member_id": "5010355"
+                },
+                {
+                  "player_id": "123",
+                  "name": "Audrey Herben",
+                  "member_id": "5001280"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "146",
+                  "name": "Varshini Arun Balaji",
+                  "member_id": "10002117"
+                },
+                {
+                  "player_id": "76",
+                  "name": "Sanne van de Kerkhof",
+                  "member_id": "5004035"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:15"
+        },
+        {
+          "match_id": "887",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "97",
+                  "name": "Maja Bak",
+                  "seed": 2,
+                  "member_id": "50021377"
+                },
+                {
+                  "player_id": "55",
+                  "name": "Shevaliny Seetaram",
+                  "member_id": "50019183"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "146",
+                  "name": "Varshini Arun Balaji",
+                  "member_id": "10002117"
+                },
+                {
+                  "player_id": "76",
+                  "name": "Sanne van de Kerkhof",
+                  "member_id": "5004035"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:05"
+        },
+        {
+          "match_id": "884",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "63",
+                  "name": "Elaine Draaijer",
+                  "seed": 1,
+                  "member_id": "5010355"
+                },
+                {
+                  "player_id": "123",
+                  "name": "Audrey Herben",
+                  "member_id": "5001280"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "97",
+                  "name": "Maja Bak",
+                  "seed": 2,
+                  "member_id": "50021377"
+                },
+                {
+                  "player_id": "55",
+                  "name": "Shevaliny Seetaram",
+                  "member_id": "50019183"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:55"
+        }
+      ]
     }
   }
 }
