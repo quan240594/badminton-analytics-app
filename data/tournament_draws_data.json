@@ -261720,6 +261720,188 @@
           "played_at": "za 2-1-2027 16:40"
         }
       ]
+    },
+    "50": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "75",
+              "name": "Tibbe Kamerman"
+            },
+            {
+              "player_id": "118",
+              "name": "Hugo Mulkens"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "105",
+              "name": "Tijn van Adrichem"
+            },
+            {
+              "player_id": "104",
+              "name": "Djayden de Hoon"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "3",
+              "name": "Bolin Huang"
+            },
+            {
+              "player_id": "20",
+              "name": "Aleksei Zyrianov"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "586",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "105",
+                  "name": "Tijn van Adrichem",
+                  "member_id": "5002752"
+                },
+                {
+                  "player_id": "104",
+                  "name": "Djayden de Hoon",
+                  "member_id": "5007125"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "3",
+                  "name": "Bolin Huang",
+                  "member_id": "10002582"
+                },
+                {
+                  "player_id": "20",
+                  "name": "Aleksei Zyrianov",
+                  "member_id": "50007040"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:25"
+        },
+        {
+          "match_id": "583",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "75",
+                  "name": "Tibbe Kamerman",
+                  "seed": 2,
+                  "member_id": "50015043"
+                },
+                {
+                  "player_id": "118",
+                  "name": "Hugo Mulkens",
+                  "member_id": "5010683"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "105",
+                  "name": "Tijn van Adrichem",
+                  "member_id": "5002752"
+                },
+                {
+                  "player_id": "104",
+                  "name": "Djayden de Hoon",
+                  "member_id": "5007125"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:50"
+        },
+        {
+          "match_id": "585",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "75",
+                  "name": "Tibbe Kamerman",
+                  "seed": 2,
+                  "member_id": "50015043"
+                },
+                {
+                  "player_id": "118",
+                  "name": "Hugo Mulkens",
+                  "member_id": "5010683"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "3",
+                  "name": "Bolin Huang",
+                  "member_id": "10002582"
+                },
+                {
+                  "player_id": "20",
+                  "name": "Aleksei Zyrianov",
+                  "member_id": "50007040"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:40"
+        }
+      ]
     }
   }
 }
