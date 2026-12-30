@@ -254184,6 +254184,244 @@
           "played_at": "za 2-1-2027 13:20"
         }
       ]
+    },
+    "7": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "44",
+              "name": "Advik Doggalli"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "96",
+              "name": "Raghav Udupi"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "113",
+              "name": "Max Werner"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "131",
+              "name": "Siddhesh Bharath Kumar"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "78",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Raghav Udupi",
+                  "member_id": "50028425"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "113",
+                  "name": "Max Werner",
+                  "member_id": "15276"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:50"
+        },
+        {
+          "match_id": "80",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "44",
+                  "name": "Advik Doggalli",
+                  "member_id": "50020310"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "131",
+                  "name": "Siddhesh Bharath Kumar",
+                  "member_id": "50024060"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 10:50"
+        },
+        {
+          "match_id": "74",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "44",
+                  "name": "Advik Doggalli",
+                  "member_id": "50020310"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Raghav Udupi",
+                  "member_id": "50028425"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 12:30"
+        },
+        {
+          "match_id": "82",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "113",
+                  "name": "Max Werner",
+                  "member_id": "15276"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "131",
+                  "name": "Siddhesh Bharath Kumar",
+                  "member_id": "50024060"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 12:30"
+        },
+        {
+          "match_id": "77",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "44",
+                  "name": "Advik Doggalli",
+                  "member_id": "50020310"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "113",
+                  "name": "Max Werner",
+                  "member_id": "15276"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 13:20"
+        },
+        {
+          "match_id": "81",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "96",
+                  "name": "Raghav Udupi",
+                  "member_id": "50028425"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "131",
+                  "name": "Siddhesh Bharath Kumar",
+                  "member_id": "50024060"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 13:20"
+        }
+      ]
     }
   }
 }
