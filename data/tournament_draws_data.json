@@ -266363,6 +266363,326 @@
           "played_at": "za 2-1-2027 17:55"
         }
       ]
+    },
+    "73": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "116",
+              "name": "Lana Cremers"
+            },
+            {
+              "player_id": "84",
+              "name": "Sanjana Sureshkumar"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "102",
+              "name": "Anna van Falier"
+            },
+            {
+              "player_id": "106",
+              "name": "Evi Krijnen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "122",
+              "name": "Maren Baar"
+            },
+            {
+              "player_id": "124",
+              "name": "Joni Meens"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "100",
+              "name": "Lize Graumans"
+            },
+            {
+              "player_id": "101",
+              "name": "Suus Verwegen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "924",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "102",
+                  "name": "Anna van Falier",
+                  "seed": 2,
+                  "member_id": "50006509"
+                },
+                {
+                  "player_id": "106",
+                  "name": "Evi Krijnen",
+                  "member_id": "5010452"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "122",
+                  "name": "Maren Baar",
+                  "member_id": "4995003"
+                },
+                {
+                  "player_id": "124",
+                  "name": "Joni Meens",
+                  "member_id": "4989818"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:15"
+        },
+        {
+          "match_id": "926",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "116",
+                  "name": "Lana Cremers",
+                  "seed": 1,
+                  "member_id": "4993994"
+                },
+                {
+                  "player_id": "84",
+                  "name": "Sanjana Sureshkumar",
+                  "member_id": "50012181"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "100",
+                  "name": "Lize Graumans",
+                  "member_id": "50012830"
+                },
+                {
+                  "player_id": "101",
+                  "name": "Suus Verwegen",
+                  "member_id": "4999196"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:15"
+        },
+        {
+          "match_id": "920",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "116",
+                  "name": "Lana Cremers",
+                  "seed": 1,
+                  "member_id": "4993994"
+                },
+                {
+                  "player_id": "84",
+                  "name": "Sanjana Sureshkumar",
+                  "member_id": "50012181"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "102",
+                  "name": "Anna van Falier",
+                  "seed": 2,
+                  "member_id": "50006509"
+                },
+                {
+                  "player_id": "106",
+                  "name": "Evi Krijnen",
+                  "member_id": "5010452"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:30"
+        },
+        {
+          "match_id": "928",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "122",
+                  "name": "Maren Baar",
+                  "member_id": "4995003"
+                },
+                {
+                  "player_id": "124",
+                  "name": "Joni Meens",
+                  "member_id": "4989818"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "100",
+                  "name": "Lize Graumans",
+                  "member_id": "50012830"
+                },
+                {
+                  "player_id": "101",
+                  "name": "Suus Verwegen",
+                  "member_id": "4999196"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:30"
+        },
+        {
+          "match_id": "923",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "116",
+                  "name": "Lana Cremers",
+                  "seed": 1,
+                  "member_id": "4993994"
+                },
+                {
+                  "player_id": "84",
+                  "name": "Sanjana Sureshkumar",
+                  "member_id": "50012181"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "122",
+                  "name": "Maren Baar",
+                  "member_id": "4995003"
+                },
+                {
+                  "player_id": "124",
+                  "name": "Joni Meens",
+                  "member_id": "4989818"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 18:20"
+        },
+        {
+          "match_id": "927",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "102",
+                  "name": "Anna van Falier",
+                  "seed": 2,
+                  "member_id": "50006509"
+                },
+                {
+                  "player_id": "106",
+                  "name": "Evi Krijnen",
+                  "member_id": "5010452"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "100",
+                  "name": "Lize Graumans",
+                  "member_id": "50012830"
+                },
+                {
+                  "player_id": "101",
+                  "name": "Suus Verwegen",
+                  "member_id": "4999196"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 18:20"
+        }
+      ]
     }
   }
 }
