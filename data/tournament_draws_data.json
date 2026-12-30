@@ -261291,6 +261291,184 @@
           "played_at": "za 2-1-2027 16:15"
         }
       ]
+    },
+    "47": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "91",
+              "name": "Teun van Gerwen"
+            },
+            {
+              "player_id": "94",
+              "name": "Ruben Rietbergen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "143",
+              "name": "Ferry Jejanan"
+            },
+            {
+              "player_id": "144",
+              "name": "Jesse de Jong"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "6",
+              "name": "Ruby Nguyen"
+            },
+            {
+              "player_id": "18",
+              "name": "Bram Stolk"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "561",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "143",
+                  "name": "Ferry Jejanan"
+                },
+                {
+                  "player_id": "144",
+                  "name": "Jesse de Jong"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Ruby Nguyen",
+                  "member_id": "50019270"
+                },
+                {
+                  "player_id": "18",
+                  "name": "Bram Stolk",
+                  "member_id": "10002534"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:00"
+        },
+        {
+          "match_id": "558",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "91",
+                  "name": "Teun van Gerwen",
+                  "seed": 2,
+                  "member_id": "4994429"
+                },
+                {
+                  "player_id": "94",
+                  "name": "Ruben Rietbergen",
+                  "member_id": "4991933"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "143",
+                  "name": "Ferry Jejanan"
+                },
+                {
+                  "player_id": "144",
+                  "name": "Jesse de Jong"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:50"
+        },
+        {
+          "match_id": "560",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "91",
+                  "name": "Teun van Gerwen",
+                  "seed": 2,
+                  "member_id": "4994429"
+                },
+                {
+                  "player_id": "94",
+                  "name": "Ruben Rietbergen",
+                  "member_id": "4991933"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "6",
+                  "name": "Ruby Nguyen",
+                  "member_id": "50019270"
+                },
+                {
+                  "player_id": "18",
+                  "name": "Bram Stolk",
+                  "member_id": "10002534"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:15"
+        }
+      ]
     }
   }
 }
