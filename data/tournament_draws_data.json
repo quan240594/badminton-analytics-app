@@ -261538,6 +261538,188 @@
           "played_at": "za 2-1-2027 17:55"
         }
       ]
+    },
+    "49": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "25",
+              "name": "Maarten Geels"
+            },
+            {
+              "player_id": "51",
+              "name": "Björn Reichardt"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "139",
+              "name": "Ricky Kota"
+            },
+            {
+              "player_id": "140",
+              "name": "Joaquin Patel"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "9",
+              "name": "Ahaan Sharma"
+            },
+            {
+              "player_id": "85",
+              "name": "Ryan Tsang"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "577",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "139",
+                  "name": "Ricky Kota",
+                  "member_id": "50010570"
+                },
+                {
+                  "player_id": "140",
+                  "name": "Joaquin Patel",
+                  "member_id": "50019429"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "9",
+                  "name": "Ahaan Sharma",
+                  "member_id": "50006049"
+                },
+                {
+                  "player_id": "85",
+                  "name": "Ryan Tsang",
+                  "member_id": "5100761"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:25"
+        },
+        {
+          "match_id": "574",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "25",
+                  "name": "Maarten Geels",
+                  "seed": 1,
+                  "member_id": "5001991"
+                },
+                {
+                  "player_id": "51",
+                  "name": "Björn Reichardt",
+                  "member_id": "5003136"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "139",
+                  "name": "Ricky Kota",
+                  "member_id": "50010570"
+                },
+                {
+                  "player_id": "140",
+                  "name": "Joaquin Patel",
+                  "member_id": "50019429"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:50"
+        },
+        {
+          "match_id": "576",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "25",
+                  "name": "Maarten Geels",
+                  "seed": 1,
+                  "member_id": "5001991"
+                },
+                {
+                  "player_id": "51",
+                  "name": "Björn Reichardt",
+                  "member_id": "5003136"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "9",
+                  "name": "Ahaan Sharma",
+                  "member_id": "50006049"
+                },
+                {
+                  "player_id": "85",
+                  "name": "Ryan Tsang",
+                  "member_id": "5100761"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 16:40"
+        }
+      ]
     }
   }
 }
