@@ -265796,6 +265796,320 @@
           "played_at": "za 2-1-2027 17:05"
         }
       ]
+    },
+    "69": {
+      "standings": [
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "58",
+              "name": "Owen Tang"
+            },
+            {
+              "player_id": "119",
+              "name": "Max Van Den Berg"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "99",
+              "name": "Sonam Kamp"
+            },
+            {
+              "player_id": "103",
+              "name": "Tom Smits"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "2",
+              "name": "Winston de Groot"
+            },
+            {
+              "player_id": "7",
+              "name": "Gijs Peelen"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        },
+        {
+          "rank": 1,
+          "players": [
+            {
+              "player_id": "34",
+              "name": "Reyansh Kwatra"
+            },
+            {
+              "player_id": "128",
+              "name": "Gyano Verbrugge"
+            }
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "match_record": "0-0",
+          "game_record": "0-0",
+          "points_record": "0-0"
+        }
+      ],
+      "matches": [
+        {
+          "match_id": "867",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "99",
+                  "name": "Sonam Kamp",
+                  "member_id": "4997422"
+                },
+                {
+                  "player_id": "103",
+                  "name": "Tom Smits",
+                  "member_id": "4998645"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Winston de Groot",
+                  "member_id": "4996388"
+                },
+                {
+                  "player_id": "7",
+                  "name": "Gijs Peelen",
+                  "member_id": "4992713"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:00"
+        },
+        {
+          "match_id": "869",
+          "round": "Ronde 1",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "58",
+                  "name": "Owen Tang",
+                  "member_id": "5001911"
+                },
+                {
+                  "player_id": "119",
+                  "name": "Max Van Den Berg",
+                  "member_id": "4992483"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Reyansh Kwatra",
+                  "member_id": "10000199"
+                },
+                {
+                  "player_id": "128",
+                  "name": "Gyano Verbrugge",
+                  "member_id": "4989819"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:00"
+        },
+        {
+          "match_id": "863",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "58",
+                  "name": "Owen Tang",
+                  "member_id": "5001911"
+                },
+                {
+                  "player_id": "119",
+                  "name": "Max Van Den Berg",
+                  "member_id": "4992483"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "99",
+                  "name": "Sonam Kamp",
+                  "member_id": "4997422"
+                },
+                {
+                  "player_id": "103",
+                  "name": "Tom Smits",
+                  "member_id": "4998645"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:50"
+        },
+        {
+          "match_id": "871",
+          "round": "Ronde 2",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Winston de Groot",
+                  "member_id": "4996388"
+                },
+                {
+                  "player_id": "7",
+                  "name": "Gijs Peelen",
+                  "member_id": "4992713"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Reyansh Kwatra",
+                  "member_id": "10000199"
+                },
+                {
+                  "player_id": "128",
+                  "name": "Gyano Verbrugge",
+                  "member_id": "4989819"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 15:50"
+        },
+        {
+          "match_id": "866",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "58",
+                  "name": "Owen Tang",
+                  "member_id": "5001911"
+                },
+                {
+                  "player_id": "119",
+                  "name": "Max Van Den Berg",
+                  "member_id": "4992483"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "2",
+                  "name": "Winston de Groot",
+                  "member_id": "4996388"
+                },
+                {
+                  "player_id": "7",
+                  "name": "Gijs Peelen",
+                  "member_id": "4992713"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:05"
+        },
+        {
+          "match_id": "870",
+          "round": "Ronde 3",
+          "sides": [
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "99",
+                  "name": "Sonam Kamp",
+                  "member_id": "4997422"
+                },
+                {
+                  "player_id": "103",
+                  "name": "Tom Smits",
+                  "member_id": "4998645"
+                }
+              ]
+            },
+            {
+              "won": false,
+              "players": [
+                {
+                  "player_id": "34",
+                  "name": "Reyansh Kwatra",
+                  "member_id": "10000199"
+                },
+                {
+                  "player_id": "128",
+                  "name": "Gyano Verbrugge",
+                  "member_id": "4989819"
+                }
+              ]
+            }
+          ],
+          "games": [],
+          "played_at": "za 2-1-2027 17:05"
+        }
+      ]
     }
   }
 }
