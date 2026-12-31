@@ -62105,8 +62105,17 @@
         "event_id": "2",
         "name": "Herendubbel D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "11",
+            "12"
+          ],
+          [
+            "15",
+            "13"
+          ]
+        ]
       },
       {
         "event_id": "11",
@@ -62203,8 +62212,16 @@
         "event_id": "8",
         "name": "Gemengd dubbel D",
         "draws": 0,
-        "entries": 2,
+        "entries": 4,
         "participants": [
+          [
+            "9",
+            "10"
+          ],
+          [
+            "15",
+            "16"
+          ],
           [
             "2",
             "1"
@@ -62246,6 +62263,26 @@
     "entries": [
       {
         "country": null,
+        "player_id": "11",
+        "name": "Djarkasi, Eddy"
+      },
+      {
+        "country": null,
+        "player_id": "9",
+        "name": "Elst, Marco van"
+      },
+      {
+        "country": null,
+        "player_id": "12",
+        "name": "Haisma, Luuk"
+      },
+      {
+        "country": null,
+        "player_id": "15",
+        "name": "Huynh, Tien-Phat"
+      },
+      {
+        "country": null,
         "player_id": "4",
         "name": "Kooistra, Christine"
       },
@@ -62253,6 +62290,16 @@
         "country": null,
         "player_id": "6",
         "name": "Mesman, Lisanne"
+      },
+      {
+        "country": null,
+        "player_id": "13",
+        "name": "Onderwater, Rik"
+      },
+      {
+        "country": null,
+        "player_id": "16",
+        "name": "Paardekoper, Marieke"
       },
       {
         "country": null,
@@ -62283,6 +62330,11 @@
         "country": null,
         "player_id": "8",
         "name": "Struik, Nancy"
+      },
+      {
+        "country": null,
+        "player_id": "10",
+        "name": "Vreeken, Bianca"
       }
     ]
   },
