@@ -71742,8 +71742,12 @@
         "event_id": "30",
         "name": "JE/ME U13",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "11"
+          ]
+        ]
       },
       {
         "event_id": "35",
@@ -71860,8 +71864,18 @@
       },
       {
         "country": null,
+        "player_id": "10",
+        "name": "Schut, Nelie"
+      },
+      {
+        "country": null,
         "player_id": "9",
         "name": "Sipma, Alex"
+      },
+      {
+        "country": null,
+        "player_id": "11",
+        "name": "Stalman, Dyllan"
       }
     ]
   },
