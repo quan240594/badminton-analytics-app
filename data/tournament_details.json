@@ -45758,13 +45758,16 @@
         "event_id": "14",
         "name": "Enkel Zilver U11",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "34"
           ],
           [
             "35"
+          ],
+          [
+            "48"
           ]
         ]
       },
@@ -45772,10 +45775,13 @@
         "event_id": "15",
         "name": "Dubbel Zilver U11",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "34"
+          ],
+          [
+            "48"
           ]
         ]
       },
@@ -45838,8 +45844,14 @@
         "event_id": "3",
         "name": "Jongens Enkel B",
         "draws": 0,
-        "entries": 5,
+        "entries": 8,
         "participants": [
+          [
+            "40"
+          ],
+          [
+            "42"
+          ],
           [
             "29"
           ],
@@ -45851,6 +45863,9 @@
           ],
           [
             "19"
+          ],
+          [
+            "44"
           ],
           [
             "24"
@@ -45875,10 +45890,16 @@
         "event_id": "8",
         "name": "Enkel C",
         "draws": 0,
-        "entries": 4,
+        "entries": 7,
         "participants": [
           [
             "2"
+          ],
+          [
+            "43"
+          ],
+          [
+            "46"
           ],
           [
             "8"
@@ -45888,6 +45909,9 @@
           ],
           [
             "38"
+          ],
+          [
+            "47"
           ]
         ]
       },
@@ -45895,13 +45919,19 @@
         "event_id": "10",
         "name": "Enkel D",
         "draws": 0,
-        "entries": 10,
+        "entries": 13,
         "participants": [
           [
             "5"
           ],
           [
+            "39"
+          ],
+          [
             "11"
+          ],
+          [
+            "41"
           ],
           [
             "6"
@@ -45911,6 +45941,9 @@
           ],
           [
             "31"
+          ],
+          [
+            "45"
           ],
           [
             "13"
@@ -45962,11 +45995,17 @@
         "event_id": "5",
         "name": "Dubbel B",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
+          [
+            "40"
+          ],
           [
             "29",
             "24"
+          ],
+          [
+            "44"
           ]
         ]
       },
@@ -45974,8 +46013,16 @@
         "event_id": "9",
         "name": "Dubbel C",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
+          [
+            "42",
+            "46"
+          ],
+          [
+            "43",
+            "47"
+          ],
           [
             "25",
             "38"
@@ -45986,22 +46033,26 @@
         "event_id": "11",
         "name": "Dubbel D",
         "draws": 0,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "5",
             "31"
           ],
           [
+            "39"
+          ],
+          [
             "11",
             "13"
           ],
           [
-            "6",
-            "3"
+            "41",
+            "30"
           ],
           [
-            "30"
+            "6",
+            "3"
           ],
           [
             "9",
@@ -46019,6 +46070,16 @@
       },
       {
         "country": null,
+        "player_id": "39",
+        "name": "Bergh, Ryan v.d."
+      },
+      {
+        "country": null,
+        "player_id": "40",
+        "name": "Besems, Yannick"
+      },
+      {
+        "country": null,
         "player_id": "34",
         "name": "Bhide, Swayam"
       },
@@ -46026,6 +46087,16 @@
         "country": null,
         "player_id": "11",
         "name": "Boehlé, Roos"
+      },
+      {
+        "country": null,
+        "player_id": "41",
+        "name": "Borneman, Sam"
+      },
+      {
+        "country": null,
+        "player_id": "42",
+        "name": "Buwalda, Jente"
       },
       {
         "country": null,
@@ -46081,6 +46152,26 @@
         "country": null,
         "player_id": "36",
         "name": "Kranenburg, Jonathan van"
+      },
+      {
+        "country": null,
+        "player_id": "43",
+        "name": "Laanen, Loek van"
+      },
+      {
+        "country": null,
+        "player_id": "44",
+        "name": "Lee, Chen-Chance"
+      },
+      {
+        "country": null,
+        "player_id": "45",
+        "name": "Liefkens, Bart"
+      },
+      {
+        "country": null,
+        "player_id": "46",
+        "name": "Meer, Thomas van der"
       },
       {
         "country": null,
@@ -46166,6 +46257,16 @@
         "country": null,
         "player_id": "10",
         "name": "Yan, Hengjie"
+      },
+      {
+        "country": null,
+        "player_id": "47",
+        "name": "Yu, Eva"
+      },
+      {
+        "country": null,
+        "player_id": "48",
+        "name": "Yu, Muyan"
       }
     ]
   },
