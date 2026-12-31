@@ -61905,8 +61905,13 @@
         "event_id": "7",
         "name": "Gemengd dubbel E",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7",
+            "8"
+          ]
+        ]
       },
       {
         "event_id": "18",
@@ -61945,8 +61950,18 @@
       },
       {
         "country": null,
+        "player_id": "7",
+        "name": "Stolte, Ernst"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "Storij, Frank"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Struik, Nancy"
       }
     ]
   },
