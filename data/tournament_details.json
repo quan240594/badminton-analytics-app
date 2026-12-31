@@ -66566,8 +66566,12 @@
         "event_id": "1",
         "name": "ME competitie senioren",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "2"
+          ]
+        ]
       },
       {
         "event_id": "6",
@@ -66594,8 +66598,12 @@
         "event_id": "11",
         "name": "Jongens enkel jeugd",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "12",
@@ -66657,8 +66665,12 @@
         "event_id": "13",
         "name": "Jongens dubbel jeugd",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "1"
+          ]
+        ]
       },
       {
         "event_id": "14",
@@ -66669,7 +66681,18 @@
       }
     ],
     "draws": [],
-    "entries": []
+    "entries": [
+      {
+        "country": null,
+        "player_id": "1",
+        "name": "Trigt, Maurits van"
+      },
+      {
+        "country": null,
+        "player_id": "2",
+        "name": "Van Bekkum, Dennis"
+      }
+    ]
   },
   "3423F79D-52ED-43B1-825D-BBFA01BB8CF0": {
     "events": [
