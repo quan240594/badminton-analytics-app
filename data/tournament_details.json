@@ -54109,7 +54109,7 @@
         "event_id": "17",
         "name": "HE-A",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "502"
@@ -54119,6 +54119,9 @@
           ],
           [
             "515"
+          ],
+          [
+            "549"
           ]
         ]
       },
@@ -54126,13 +54129,16 @@
         "event_id": "19",
         "name": "HE-B",
         "draws": 0,
-        "entries": 6,
+        "entries": 7,
         "participants": [
           [
             "509"
           ],
           [
             "530"
+          ],
+          [
+            "544"
           ],
           [
             "520"
@@ -54222,8 +54228,11 @@
         "event_id": "22",
         "name": "DE-C",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "545"
+          ],
           [
             "511"
           ]
@@ -54233,8 +54242,11 @@
         "event_id": "24",
         "name": "DE-D",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "543"
+          ],
           [
             "496"
           ]
@@ -54244,10 +54256,15 @@
         "event_id": "1",
         "name": "HD A",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
-            "502"
+            "502",
+            "549"
+          ],
+          [
+            "544",
+            "548"
           ],
           [
             "510"
@@ -54367,6 +54384,7 @@
             "541"
           ],
           [
+            "547",
             "504"
           ]
         ]
@@ -54375,7 +54393,7 @@
         "event_id": "8",
         "name": "DD C",
         "draws": 0,
-        "entries": 6,
+        "entries": 7,
         "participants": [
           [
             "519",
@@ -54386,7 +54404,11 @@
             "499"
           ],
           [
+            "543",
             "535"
+          ],
+          [
+            "545"
           ],
           [
             "536"
@@ -54425,15 +54447,16 @@
         "entries": 6,
         "participants": [
           [
-            "513"
-          ],
-          [
             "502",
             "503"
           ],
           [
             "510",
             "514"
+          ],
+          [
+            "548",
+            "541"
           ],
           [
             "528",
@@ -54444,7 +54467,8 @@
             "516"
           ],
           [
-            "541"
+            "549",
+            "513"
           ]
         ]
       },
@@ -54469,7 +54493,8 @@
             "504"
           ],
           [
-            "512"
+            "512",
+            "547"
           ]
         ]
       },
@@ -54477,7 +54502,7 @@
         "event_id": "16",
         "name": "GD C",
         "draws": 0,
-        "entries": 13,
+        "entries": 14,
         "participants": [
           [
             "518",
@@ -54487,7 +54512,8 @@
             "519"
           ],
           [
-            "531"
+            "531",
+            "543"
           ],
           [
             "529",
@@ -54496,6 +54522,10 @@
           [
             "532",
             "535"
+          ],
+          [
+            "546",
+            "545"
           ],
           [
             "497",
@@ -54596,6 +54626,11 @@
       },
       {
         "country": null,
+        "player_id": "543",
+        "name": "Hanegraaf, Inge"
+      },
+      {
+        "country": null,
         "player_id": "529",
         "name": "Haverlag, Milan"
       },
@@ -54641,8 +54676,18 @@
       },
       {
         "country": null,
+        "player_id": "544",
+        "name": "Langewouters, Dion"
+      },
+      {
+        "country": null,
         "player_id": "532",
         "name": "Lau, Weiliang"
+      },
+      {
+        "country": null,
+        "player_id": "545",
+        "name": "Leuken, Femke Van"
       },
       {
         "country": null,
@@ -54668,6 +54713,16 @@
         "country": null,
         "player_id": "533",
         "name": "Meijer, Riske"
+      },
+      {
+        "country": null,
+        "player_id": "546",
+        "name": "Meulendijks, Wilco"
+      },
+      {
+        "country": null,
+        "player_id": "547",
+        "name": "Nooyen, Iris"
       },
       {
         "country": null,
@@ -54708,6 +54763,11 @@
         "country": null,
         "player_id": "511",
         "name": "Rijzewijk, Evelien van"
+      },
+      {
+        "country": null,
+        "player_id": "548",
+        "name": "Rijzewijk, Patrick van"
       },
       {
         "country": null,
@@ -54798,6 +54858,11 @@
         "country": null,
         "player_id": "541",
         "name": "Vrande, Hanneke van de"
+      },
+      {
+        "country": null,
+        "player_id": "549",
+        "name": "Vrande, Joris van de"
       },
       {
         "country": null,
