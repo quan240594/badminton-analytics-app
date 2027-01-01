@@ -266803,6 +266803,32 @@
           "played_at": null
         }
       ]
+    },
+    "58": {
+      "standings": [],
+      "matches": [
+        {
+          "match_id": "678",
+          "round": "Finale",
+          "sides": [
+            {
+              "won": false,
+              "players": [],
+              "bye": true
+            },
+            {
+              "won": false,
+              "players": [],
+              "qualifier": {
+                "group": "B",
+                "rank": 1
+              }
+            }
+          ],
+          "games": [],
+          "played_at": null
+        }
+      ]
     }
   }
 }
