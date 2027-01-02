@@ -55554,8 +55554,18 @@
         "event_id": "6",
         "name": "Rol VE B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 3,
+        "participants": [
+          [
+            "7"
+          ],
+          [
+            "9"
+          ],
+          [
+            "12"
+          ]
+        ]
       },
       {
         "event_id": "10",
@@ -55596,10 +55606,13 @@
         "event_id": "1",
         "name": "Rol ME A",
         "draws": 0,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "5"
+          ],
+          [
+            "10"
           ],
           [
             "6"
@@ -55634,15 +55647,23 @@
         "event_id": "17",
         "name": "Staand ME B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "11"
+          ]
+        ]
       },
       {
         "event_id": "21",
         "name": "Staand ME C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "13"
+          ]
+        ]
       },
       {
         "event_id": "4",
@@ -55655,8 +55676,17 @@
         "event_id": "8",
         "name": "Rol VD B",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 2,
+        "participants": [
+          [
+            "7",
+            "12"
+          ],
+          [
+            "8",
+            "9"
+          ]
+        ]
       },
       {
         "event_id": "12",
@@ -55695,10 +55725,13 @@
         "event_id": "3",
         "name": "Rol MD A",
         "draws": 0,
-        "entries": 2,
+        "entries": 3,
         "participants": [
           [
             "5"
+          ],
+          [
+            "10"
           ],
           [
             "6"
@@ -55741,16 +55774,36 @@
         "event_id": "23",
         "name": "Staand MD C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "11",
+            "13"
+          ]
+        ]
       }
     ],
     "draws": [],
     "entries": [
       {
         "country": "NED",
+        "player_id": "7",
+        "name": "BAARSLAG, Maaike"
+      },
+      {
+        "country": "NED",
         "player_id": "1",
         "name": "BEELEN, Bart"
+      },
+      {
+        "country": "NED",
+        "player_id": "8",
+        "name": "BREKOO, Rini"
+      },
+      {
+        "country": "NED",
+        "player_id": "9",
+        "name": "BURGERING, Mariette"
       },
       {
         "country": "NED",
@@ -55764,6 +55817,16 @@
       },
       {
         "country": "NED",
+        "player_id": "10",
+        "name": "KOEKOEK, Erik Jan"
+      },
+      {
+        "country": "NED",
+        "player_id": "11",
+        "name": "LIEMBURG, Marthijs"
+      },
+      {
+        "country": "NED",
         "player_id": "6",
         "name": "MACDANIEL, Hans"
       },
@@ -55774,8 +55837,18 @@
       },
       {
         "country": "NED",
+        "player_id": "12",
+        "name": "VOORHORST, Sylvia"
+      },
+      {
+        "country": "NED",
         "player_id": "5",
         "name": "WIGINK, Mike"
+      },
+      {
+        "country": "NED",
+        "player_id": "13",
+        "name": "WOUD, Sander"
       }
     ]
   },
