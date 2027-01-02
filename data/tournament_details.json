@@ -13283,7 +13283,7 @@
         "entries": 1,
         "participants": [
           [
-            "2"
+            "4"
           ]
         ]
       },
@@ -13291,17 +13291,24 @@
         "event_id": "6",
         "name": "Jongens Enkel Goud",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "5"
+          ]
+        ]
       },
       {
         "event_id": "5",
         "name": "Meisjes Enkel Goud",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
           [
             "1"
+          ],
+          [
+            "8"
           ]
         ]
       },
@@ -13309,10 +13316,16 @@
         "event_id": "7",
         "name": "Dubbel Goud",
         "draws": 0,
-        "entries": 1,
+        "entries": 3,
         "participants": [
           [
             "1"
+          ],
+          [
+            "8"
+          ],
+          [
+            "5"
           ]
         ]
       },
@@ -13334,8 +13347,11 @@
         "event_id": "13",
         "name": "Jongens Enkel C",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "6"
+          ],
           [
             "3"
           ]
@@ -13366,8 +13382,12 @@
         "event_id": "14",
         "name": "Meisjes Enkel C",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       },
       {
         "event_id": "11",
@@ -13394,8 +13414,11 @@
         "event_id": "15",
         "name": "Dubbel C",
         "draws": 0,
-        "entries": 1,
+        "entries": 2,
         "participants": [
+          [
+            "6"
+          ],
           [
             "3"
           ]
@@ -13405,12 +13428,26 @@
         "event_id": "12",
         "name": "Dubbel D",
         "draws": 0,
-        "entries": 0,
-        "participants": []
+        "entries": 1,
+        "participants": [
+          [
+            "7"
+          ]
+        ]
       }
     ],
     "draws": [],
     "entries": [
+      {
+        "country": null,
+        "player_id": "6",
+        "name": "Baak, Bram van"
+      },
+      {
+        "country": null,
+        "player_id": "7",
+        "name": "Baak, Lotte Van"
+      },
       {
         "country": null,
         "player_id": "1",
@@ -13423,8 +13460,23 @@
       },
       {
         "country": null,
+        "player_id": "4",
+        "name": "Schagen, Zoë"
+      },
+      {
+        "country": null,
+        "player_id": "8",
+        "name": "Schie, Lisa Van"
+      },
+      {
+        "country": null,
         "player_id": "3",
         "name": "Schreuder, Beau"
+      },
+      {
+        "country": null,
+        "player_id": "5",
+        "name": "Warmerdam, Brandon"
       }
     ]
   },
