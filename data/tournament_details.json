@@ -63868,8 +63868,11 @@
         "event_id": "1",
         "name": "Zilver enkel (O11)",
         "draws": 5,
-        "entries": 2,
+        "entries": 3,
         "participants": [
+          [
+            "134"
+          ],
           [
             "114"
           ],
@@ -63893,7 +63896,7 @@
         "event_id": "2",
         "name": "Goud enkel (O13)",
         "draws": 5,
-        "entries": 5,
+        "entries": 6,
         "participants": [
           [
             "125"
@@ -63909,6 +63912,9 @@
           ],
           [
             "123"
+          ],
+          [
+            "135"
           ]
         ]
       },
@@ -63916,7 +63922,7 @@
         "event_id": "5",
         "name": "Goud dubbel (O13)",
         "draws": 4,
-        "entries": 3,
+        "entries": 4,
         "participants": [
           [
             "125",
@@ -63927,6 +63933,9 @@
           ],
           [
             "109"
+          ],
+          [
+            "135"
           ]
         ]
       },
@@ -63966,8 +63975,11 @@
         "event_id": "13",
         "name": "C Enkel (O19)",
         "draws": 5,
-        "entries": 10,
+        "entries": 11,
         "participants": [
+          [
+            "132"
+          ],
           [
             "106"
           ],
@@ -64004,8 +64016,11 @@
         "event_id": "15",
         "name": "D Enkel (O19)",
         "draws": 5,
-        "entries": 6,
+        "entries": 7,
         "participants": [
+          [
+            "133"
+          ],
           [
             "120"
           ],
@@ -64107,8 +64122,12 @@
         "event_id": "17",
         "name": "D Dubbel (O19)",
         "draws": 3,
-        "entries": 4,
+        "entries": 5,
         "participants": [
+          [
+            "132",
+            "133"
+          ],
           [
             "120",
             "121"
@@ -64451,6 +64470,16 @@
     "entries": [
       {
         "country": null,
+        "player_id": "132",
+        "name": "Baak, Bram van"
+      },
+      {
+        "country": null,
+        "player_id": "133",
+        "name": "Baak, Lotte Van"
+      },
+      {
+        "country": null,
         "player_id": "106",
         "name": "Been, Elisa"
       },
@@ -64503,6 +64532,11 @@
         "country": null,
         "player_id": "130",
         "name": "Meer, Thomas van der"
+      },
+      {
+        "country": null,
+        "player_id": "134",
+        "name": "Naveen, Viyaan"
       },
       {
         "country": null,
@@ -64568,6 +64602,11 @@
         "country": null,
         "player_id": "128",
         "name": "Xia, Ryan (Yunxiang)"
+      },
+      {
+        "country": null,
+        "player_id": "135",
+        "name": "Zhang, Tanya Tingan"
       }
     ]
   },
